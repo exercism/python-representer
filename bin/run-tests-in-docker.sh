@@ -16,7 +16,7 @@
 set -e
 
 # Build the Docker image
-docker build --rm -t exercism/python-representer .
+docker build --build-arg REQ_FILE=dev-requirements.txt -t exercism/python-representer .
 
 # Run the Docker image using the settings mimicking the production environment
 docker run \
@@ -27,6 +27,4 @@ docker run \
     --mount type=tmpfs,dst=/tmp \
     --workdir /opt/representer \
     --entrypoint pytest \
-    exercism/python-representer -vv  --disable-warnings
-
-    
+    exercism/python-representer -v  --disable-warnings
