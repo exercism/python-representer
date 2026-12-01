@@ -39,7 +39,6 @@ Module(
                 col_offset=34,
                 end_lineno=1,
                 end_col_offset=35)],
-            Load(),
             lineno=1,
             col_offset=33,
             end_lineno=1,
@@ -49,7 +48,6 @@ Module(
           Compare(
             Name(
               'row_count',
-              Load(),
               lineno=2,
               col_offset=7,
               end_lineno=2,
@@ -72,7 +70,6 @@ Module(
               Call(
                 Name(
                   'ValueError',
-                  Load(),
                   lineno=3,
                   col_offset=14,
                   end_lineno=3,
@@ -97,7 +94,6 @@ Module(
               Compare(
                 Name(
                   'row_count',
-                  Load(),
                   lineno=4,
                   col_offset=9,
                   end_lineno=4,
@@ -118,8 +114,6 @@ Module(
               [
                 Return(
                   List(
-                    [],
-                    Load(),
                     lineno=5,
                     col_offset=15,
                     end_lineno=5,
@@ -148,7 +142,6 @@ Module(
           BinOp(
             Name(
               'previous_row',
-              Load(),
               lineno=6,
               col_offset=15,
               end_lineno=6,
@@ -162,7 +155,6 @@ Module(
                   col_offset=31,
                   end_lineno=6,
                   end_col_offset=32)],
-              Load(),
               lineno=6,
               col_offset=30,
               end_lineno=6,
@@ -187,7 +179,6 @@ Module(
           Call(
             Name(
               'list',
-              Load(),
               lineno=7,
               col_offset=14,
               end_lineno=7,
@@ -196,7 +187,6 @@ Module(
               Call(
                 Name(
                   'map',
-                  Load(),
                   lineno=7,
                   col_offset=19,
                   end_lineno=7,
@@ -204,7 +194,6 @@ Module(
                 [
                   Name(
                     'sum',
-                    Load(),
                     lineno=7,
                     col_offset=23,
                     end_lineno=7,
@@ -212,7 +201,6 @@ Module(
                   Call(
                     Name(
                       'zip',
-                      Load(),
                       lineno=7,
                       col_offset=28,
                       end_lineno=7,
@@ -220,7 +208,6 @@ Module(
                     [
                       Name(
                         'temp_row',
-                        Load(),
                         lineno=7,
                         col_offset=32,
                         end_lineno=7,
@@ -228,7 +215,6 @@ Module(
                       Subscript(
                         Name(
                           'temp_row',
-                          Load(),
                           lineno=7,
                           col_offset=42,
                           end_lineno=7,
@@ -250,7 +236,6 @@ Module(
                           col_offset=51,
                           end_lineno=7,
                           end_col_offset=55),
-                        Load(),
                         lineno=7,
                         col_offset=42,
                         end_lineno=7,
@@ -277,12 +262,10 @@ Module(
               [
                 Name(
                   'previous_row',
-                  Load(),
                   lineno=8,
                   col_offset=12,
                   end_lineno=8,
                   end_col_offset=24)],
-              Load(),
               lineno=8,
               col_offset=11,
               end_lineno=8,
@@ -291,7 +274,6 @@ Module(
             Call(
               Name(
                 'rows',
-                Load(),
                 lineno=8,
                 col_offset=28,
                 end_lineno=8,
@@ -300,7 +282,6 @@ Module(
                 BinOp(
                   Name(
                     'row_count',
-                    Load(),
                     lineno=8,
                     col_offset=33,
                     end_lineno=8,
@@ -318,7 +299,6 @@ Module(
                   end_col_offset=46),
                 Name(
                   'new_row',
-                  Load(),
                   lineno=8,
                   col_offset=48,
                   end_lineno=8,
@@ -370,7 +350,6 @@ Module(
                 col_offset=34,
                 end_lineno=1,
                 end_col_offset=35)],
-            Load(),
             lineno=1,
             col_offset=33,
             end_lineno=1,
@@ -380,7 +359,6 @@ Module(
           Compare(
             Name(
               'placeholder_1',
-              Load(),
               lineno=2,
               col_offset=7,
               end_lineno=2,
@@ -403,7 +381,6 @@ Module(
               Call(
                 Name(
                   'ValueError',
-                  Load(),
                   lineno=3,
                   col_offset=14,
                   end_lineno=3,
@@ -428,7 +405,6 @@ Module(
               Compare(
                 Name(
                   'placeholder_1',
-                  Load(),
                   lineno=4,
                   col_offset=9,
                   end_lineno=4,
@@ -449,8 +425,6 @@ Module(
               [
                 Return(
                   List(
-                    [],
-                    Load(),
                     lineno=5,
                     col_offset=15,
                     end_lineno=5,
@@ -479,7 +453,6 @@ Module(
           BinOp(
             Name(
               'placeholder_2',
-              Load(),
               lineno=6,
               col_offset=15,
               end_lineno=6,
@@ -493,7 +466,6 @@ Module(
                   col_offset=31,
                   end_lineno=6,
                   end_col_offset=32)],
-              Load(),
               lineno=6,
               col_offset=30,
               end_lineno=6,
@@ -518,7 +490,6 @@ Module(
           Call(
             Name(
               'list',
-              Load(),
               lineno=7,
               col_offset=14,
               end_lineno=7,
@@ -527,7 +498,6 @@ Module(
               Call(
                 Name(
                   'map',
-                  Load(),
                   lineno=7,
                   col_offset=19,
                   end_lineno=7,
@@ -535,7 +505,6 @@ Module(
                 [
                   Name(
                     'sum',
-                    Load(),
                     lineno=7,
                     col_offset=23,
                     end_lineno=7,
@@ -543,7 +512,6 @@ Module(
                   Call(
                     Name(
                       'zip',
-                      Load(),
                       lineno=7,
                       col_offset=28,
                       end_lineno=7,
@@ -551,7 +519,6 @@ Module(
                     [
                       Name(
                         'placeholder_3',
-                        Load(),
                         lineno=7,
                         col_offset=32,
                         end_lineno=7,
@@ -559,7 +526,6 @@ Module(
                       Subscript(
                         Name(
                           'placeholder_3',
-                          Load(),
                           lineno=7,
                           col_offset=42,
                           end_lineno=7,
@@ -581,7 +547,6 @@ Module(
                           col_offset=51,
                           end_lineno=7,
                           end_col_offset=55),
-                        Load(),
                         lineno=7,
                         col_offset=42,
                         end_lineno=7,
@@ -608,12 +573,10 @@ Module(
               [
                 Name(
                   'placeholder_2',
-                  Load(),
                   lineno=8,
                   col_offset=12,
                   end_lineno=8,
                   end_col_offset=24)],
-              Load(),
               lineno=8,
               col_offset=11,
               end_lineno=8,
@@ -622,7 +585,6 @@ Module(
             Call(
               Name(
                 'placeholder_0',
-                Load(),
                 lineno=8,
                 col_offset=28,
                 end_lineno=8,
@@ -631,7 +593,6 @@ Module(
                 BinOp(
                   Name(
                     'placeholder_1',
-                    Load(),
                     lineno=8,
                     col_offset=33,
                     end_lineno=8,
@@ -649,7 +610,6 @@ Module(
                   end_col_offset=46),
                 Name(
                   'placeholder_4',
-                  Load(),
                   lineno=8,
                   col_offset=48,
                   end_lineno=8,

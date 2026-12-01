@@ -45,7 +45,6 @@ Module(
             Call(
               Name(
                 'ord',
-                Load(),
                 lineno=2,
                 col_offset=12,
                 end_lineno=2,
@@ -53,7 +52,6 @@ Module(
               [
                 Name(
                   'letter',
-                  Load(),
                   lineno=2,
                   col_offset=16,
                   end_lineno=2,
@@ -90,7 +88,6 @@ Module(
             BinOp(
               Name(
                 'lines',
-                Load(),
                 lineno=3,
                 col_offset=14,
                 end_lineno=3,
@@ -133,7 +130,6 @@ Module(
           Call(
             Name(
               'make_half',
-              Load(),
               lineno=4,
               col_offset=11,
               end_lineno=4,
@@ -141,14 +137,12 @@ Module(
             [
               Name(
                 'lines',
-                Load(),
                 lineno=4,
                 col_offset=21,
                 end_lineno=4,
                 end_col_offset=26),
               Name(
                 'columns',
-                Load(),
                 lineno=4,
                 col_offset=28,
                 end_lineno=4,
@@ -165,7 +159,6 @@ Module(
           BinOp(
             Name(
               'half',
-              Load(),
               lineno=5,
               col_offset=11,
               end_lineno=5,
@@ -174,7 +167,6 @@ Module(
             Subscript(
               Name(
                 'half',
-                Load(),
                 lineno=5,
                 col_offset=18,
                 end_lineno=5,
@@ -208,7 +200,6 @@ Module(
                 col_offset=23,
                 end_lineno=5,
                 end_col_offset=29),
-              Load(),
               lineno=5,
               col_offset=18,
               end_lineno=5,
@@ -253,8 +244,6 @@ Module(
               end_lineno=9,
               end_col_offset=16)],
           List(
-            [],
-            Load(),
             lineno=9,
             col_offset=19,
             end_lineno=9,
@@ -274,7 +263,6 @@ Module(
           Call(
             Name(
               'range',
-              Load(),
               lineno=10,
               col_offset=18,
               end_lineno=10,
@@ -282,7 +270,6 @@ Module(
             [
               Name(
                 'lines',
-                Load(),
                 lineno=10,
                 col_offset=24,
                 end_lineno=10,
@@ -310,7 +297,6 @@ Module(
                       col_offset=15,
                       end_lineno=11,
                       end_col_offset=18)],
-                  Load(),
                   lineno=11,
                   col_offset=14,
                   end_lineno=11,
@@ -318,7 +304,6 @@ Module(
                 Mult(),
                 Name(
                   'columns',
-                  Load(),
                   lineno=11,
                   col_offset=22,
                   end_lineno=11,
@@ -336,7 +321,6 @@ Module(
                 Subscript(
                   Name(
                     'row',
-                    Load(),
                     lineno=12,
                     col_offset=8,
                     end_lineno=12,
@@ -345,7 +329,6 @@ Module(
                     BinOp(
                       Name(
                         'lines',
-                        Load(),
                         lineno=12,
                         col_offset=12,
                         end_lineno=12,
@@ -364,7 +347,6 @@ Module(
                     Sub(),
                     Name(
                       'number',
-                      Load(),
                       lineno=12,
                       col_offset=24,
                       end_lineno=12,
@@ -381,7 +363,6 @@ Module(
               Call(
                 Name(
                   'chr',
-                  Load(),
                   lineno=12,
                   col_offset=34,
                   end_lineno=12,
@@ -390,7 +371,6 @@ Module(
                   BinOp(
                     Name(
                       'number',
-                      Load(),
                       lineno=12,
                       col_offset=38,
                       end_lineno=12,
@@ -419,7 +399,6 @@ Module(
                 Subscript(
                   Name(
                     'row',
-                    Load(),
                     lineno=13,
                     col_offset=8,
                     end_lineno=13,
@@ -428,7 +407,6 @@ Module(
                     BinOp(
                       Name(
                         'lines',
-                        Load(),
                         lineno=13,
                         col_offset=12,
                         end_lineno=13,
@@ -447,7 +425,6 @@ Module(
                     Add(),
                     Name(
                       'number',
-                      Load(),
                       lineno=13,
                       col_offset=24,
                       end_lineno=13,
@@ -464,7 +441,6 @@ Module(
               Call(
                 Name(
                   'chr',
-                  Load(),
                   lineno=13,
                   col_offset=34,
                   end_lineno=13,
@@ -473,7 +449,6 @@ Module(
                   BinOp(
                     Name(
                       'number',
-                      Load(),
                       lineno=13,
                       col_offset=38,
                       end_lineno=13,
@@ -502,13 +477,11 @@ Module(
                 Attribute(
                   Name(
                     'diamond_half',
-                    Load(),
                     lineno=14,
                     col_offset=8,
                     end_lineno=14,
                     end_col_offset=20),
                   'append',
-                  Load(),
                   lineno=14,
                   col_offset=8,
                   end_lineno=14,
@@ -523,7 +496,6 @@ Module(
                         end_lineno=14,
                         end_col_offset=30),
                       'join',
-                      Load(),
                       lineno=14,
                       col_offset=28,
                       end_lineno=14,
@@ -531,7 +503,6 @@ Module(
                     [
                       Name(
                         'row',
-                        Load(),
                         lineno=14,
                         col_offset=36,
                         end_lineno=14,
@@ -555,7 +526,6 @@ Module(
         Return(
           Name(
             'diamond_half',
-            Load(),
             lineno=15,
             col_offset=11,
             end_lineno=15,
@@ -598,7 +568,6 @@ Module(
             Call(
               Name(
                 'ord',
-                Load(),
                 lineno=2,
                 col_offset=12,
                 end_lineno=2,
@@ -606,7 +575,6 @@ Module(
               [
                 Name(
                   'placeholder_1',
-                  Load(),
                   lineno=2,
                   col_offset=16,
                   end_lineno=2,
@@ -643,7 +611,6 @@ Module(
             BinOp(
               Name(
                 'placeholder_2',
-                Load(),
                 lineno=3,
                 col_offset=14,
                 end_lineno=3,
@@ -686,7 +653,6 @@ Module(
           Call(
             Name(
               'make_half',
-              Load(),
               lineno=4,
               col_offset=11,
               end_lineno=4,
@@ -694,14 +660,12 @@ Module(
             [
               Name(
                 'placeholder_2',
-                Load(),
                 lineno=4,
                 col_offset=21,
                 end_lineno=4,
                 end_col_offset=26),
               Name(
                 'placeholder_3',
-                Load(),
                 lineno=4,
                 col_offset=28,
                 end_lineno=4,
@@ -718,7 +682,6 @@ Module(
           BinOp(
             Name(
               'placeholder_4',
-              Load(),
               lineno=5,
               col_offset=11,
               end_lineno=5,
@@ -727,7 +690,6 @@ Module(
             Subscript(
               Name(
                 'placeholder_4',
-                Load(),
                 lineno=5,
                 col_offset=18,
                 end_lineno=5,
@@ -761,7 +723,6 @@ Module(
                 col_offset=23,
                 end_lineno=5,
                 end_col_offset=29),
-              Load(),
               lineno=5,
               col_offset=18,
               end_lineno=5,
@@ -806,8 +767,6 @@ Module(
               end_lineno=9,
               end_col_offset=16)],
           List(
-            [],
-            Load(),
             lineno=9,
             col_offset=19,
             end_lineno=9,
@@ -827,7 +786,6 @@ Module(
           Call(
             Name(
               'range',
-              Load(),
               lineno=10,
               col_offset=18,
               end_lineno=10,
@@ -835,7 +793,6 @@ Module(
             [
               Name(
                 'placeholder_2',
-                Load(),
                 lineno=10,
                 col_offset=24,
                 end_lineno=10,
@@ -863,7 +820,6 @@ Module(
                       col_offset=15,
                       end_lineno=11,
                       end_col_offset=18)],
-                  Load(),
                   lineno=11,
                   col_offset=14,
                   end_lineno=11,
@@ -871,7 +827,6 @@ Module(
                 Mult(),
                 Name(
                   'placeholder_3',
-                  Load(),
                   lineno=11,
                   col_offset=22,
                   end_lineno=11,
@@ -889,7 +844,6 @@ Module(
                 Subscript(
                   Name(
                     'placeholder_8',
-                    Load(),
                     lineno=12,
                     col_offset=8,
                     end_lineno=12,
@@ -898,7 +852,6 @@ Module(
                     BinOp(
                       Name(
                         'placeholder_2',
-                        Load(),
                         lineno=12,
                         col_offset=12,
                         end_lineno=12,
@@ -917,7 +870,6 @@ Module(
                     Sub(),
                     Name(
                       'placeholder_7',
-                      Load(),
                       lineno=12,
                       col_offset=24,
                       end_lineno=12,
@@ -934,7 +886,6 @@ Module(
               Call(
                 Name(
                   'chr',
-                  Load(),
                   lineno=12,
                   col_offset=34,
                   end_lineno=12,
@@ -943,7 +894,6 @@ Module(
                   BinOp(
                     Name(
                       'placeholder_7',
-                      Load(),
                       lineno=12,
                       col_offset=38,
                       end_lineno=12,
@@ -972,7 +922,6 @@ Module(
                 Subscript(
                   Name(
                     'placeholder_8',
-                    Load(),
                     lineno=13,
                     col_offset=8,
                     end_lineno=13,
@@ -981,7 +930,6 @@ Module(
                     BinOp(
                       Name(
                         'placeholder_2',
-                        Load(),
                         lineno=13,
                         col_offset=12,
                         end_lineno=13,
@@ -1000,7 +948,6 @@ Module(
                     Add(),
                     Name(
                       'placeholder_7',
-                      Load(),
                       lineno=13,
                       col_offset=24,
                       end_lineno=13,
@@ -1017,7 +964,6 @@ Module(
               Call(
                 Name(
                   'chr',
-                  Load(),
                   lineno=13,
                   col_offset=34,
                   end_lineno=13,
@@ -1026,7 +972,6 @@ Module(
                   BinOp(
                     Name(
                       'placeholder_7',
-                      Load(),
                       lineno=13,
                       col_offset=38,
                       end_lineno=13,
@@ -1055,13 +1000,11 @@ Module(
                 Attribute(
                   Name(
                     'placeholder_6',
-                    Load(),
                     lineno=14,
                     col_offset=8,
                     end_lineno=14,
                     end_col_offset=20),
                   'append',
-                  Load(),
                   lineno=14,
                   col_offset=8,
                   end_lineno=14,
@@ -1076,7 +1019,6 @@ Module(
                         end_lineno=14,
                         end_col_offset=30),
                       'join',
-                      Load(),
                       lineno=14,
                       col_offset=28,
                       end_lineno=14,
@@ -1084,7 +1026,6 @@ Module(
                     [
                       Name(
                         'placeholder_8',
-                        Load(),
                         lineno=14,
                         col_offset=36,
                         end_lineno=14,
@@ -1108,7 +1049,6 @@ Module(
         Return(
           Name(
             'placeholder_6',
-            Load(),
             lineno=15,
             col_offset=11,
             end_lineno=15,

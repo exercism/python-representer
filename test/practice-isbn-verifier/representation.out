@@ -48,7 +48,6 @@ Module(
           Call(
             Name(
               'list',
-              Load(),
               lineno=2,
               col_offset=12,
               end_lineno=2,
@@ -58,13 +57,11 @@ Module(
                 Attribute(
                   Name(
                     'isbn',
-                    Load(),
                     lineno=2,
                     col_offset=17,
                     end_lineno=2,
                     end_col_offset=21),
                   'replace',
-                  Load(),
                   lineno=2,
                   col_offset=17,
                   end_lineno=2,
@@ -100,7 +97,6 @@ Module(
             [
               Name(
                 'chars',
-                Load(),
                 lineno=3,
                 col_offset=7,
                 end_lineno=3,
@@ -109,7 +105,6 @@ Module(
                 Subscript(
                   Name(
                     'chars',
-                    Load(),
                     lineno=3,
                     col_offset=17,
                     end_lineno=3,
@@ -126,7 +121,6 @@ Module(
                     col_offset=23,
                     end_lineno=3,
                     end_col_offset=25),
-                  Load(),
                   lineno=3,
                   col_offset=17,
                   end_lineno=3,
@@ -154,7 +148,6 @@ Module(
                 Subscript(
                   Name(
                     'chars',
-                    Load(),
                     lineno=4,
                     col_offset=8,
                     end_lineno=4,
@@ -200,7 +193,6 @@ Module(
                   Call(
                     Name(
                       'len',
-                      Load(),
                       lineno=5,
                       col_offset=11,
                       end_lineno=5,
@@ -208,7 +200,6 @@ Module(
                     [
                       Name(
                         'chars',
-                        Load(),
                         lineno=5,
                         col_offset=15,
                         end_lineno=5,
@@ -239,7 +230,6 @@ Module(
                 Call(
                   Name(
                     'all',
-                    Load(),
                     lineno=5,
                     col_offset=35,
                     end_lineno=5,
@@ -250,13 +240,11 @@ Module(
                         Attribute(
                           Name(
                             'char',
-                            Load(),
                             lineno=5,
                             col_offset=39,
                             end_lineno=5,
                             end_col_offset=43),
                           'isdigit',
-                          Load(),
                           lineno=5,
                           col_offset=39,
                           end_lineno=5,
@@ -276,7 +264,6 @@ Module(
                             end_col_offset=62),
                           Name(
                             'chars',
-                            Load(),
                             lineno=5,
                             col_offset=66,
                             end_lineno=5,
@@ -327,7 +314,6 @@ Module(
           Call(
             Name(
               'list',
-              Load(),
               lineno=7,
               col_offset=14,
               end_lineno=7,
@@ -336,7 +322,6 @@ Module(
               Call(
                 Name(
                   'range',
-                  Load(),
                   lineno=7,
                   col_offset=19,
                   end_lineno=7,
@@ -384,7 +369,6 @@ Module(
               Call(
                 Name(
                   'sum',
-                  Load(),
                   lineno=8,
                   col_offset=11,
                   end_lineno=8,
@@ -395,7 +379,6 @@ Module(
                       Call(
                         Name(
                           'int',
-                          Load(),
                           lineno=8,
                           col_offset=15,
                           end_lineno=8,
@@ -403,7 +386,6 @@ Module(
                         [
                           Name(
                             'char',
-                            Load(),
                             lineno=8,
                             col_offset=19,
                             end_lineno=8,
@@ -415,7 +397,6 @@ Module(
                       Mult(),
                       Name(
                         'idx',
-                        Load(),
                         lineno=8,
                         col_offset=27,
                         end_lineno=8,
@@ -450,7 +431,6 @@ Module(
                         Call(
                           Name(
                             'zip',
-                            Load(),
                             lineno=8,
                             col_offset=48,
                             end_lineno=8,
@@ -458,14 +438,12 @@ Module(
                           [
                             Name(
                               'chars',
-                              Load(),
                               lineno=8,
                               col_offset=52,
                               end_lineno=8,
                               end_col_offset=57),
                             Name(
                               'indices',
-                              Load(),
                               lineno=8,
                               col_offset=59,
                               end_lineno=8,
@@ -545,7 +523,6 @@ Module(
           Call(
             Name(
               'list',
-              Load(),
               lineno=2,
               col_offset=12,
               end_lineno=2,
@@ -555,13 +532,11 @@ Module(
                 Attribute(
                   Name(
                     'placeholder_1',
-                    Load(),
                     lineno=2,
                     col_offset=17,
                     end_lineno=2,
                     end_col_offset=21),
                   'replace',
-                  Load(),
                   lineno=2,
                   col_offset=17,
                   end_lineno=2,
@@ -597,7 +572,6 @@ Module(
             [
               Name(
                 'placeholder_2',
-                Load(),
                 lineno=3,
                 col_offset=7,
                 end_lineno=3,
@@ -606,7 +580,6 @@ Module(
                 Subscript(
                   Name(
                     'placeholder_2',
-                    Load(),
                     lineno=3,
                     col_offset=17,
                     end_lineno=3,
@@ -623,7 +596,6 @@ Module(
                     col_offset=23,
                     end_lineno=3,
                     end_col_offset=25),
-                  Load(),
                   lineno=3,
                   col_offset=17,
                   end_lineno=3,
@@ -651,7 +623,6 @@ Module(
                 Subscript(
                   Name(
                     'placeholder_2',
-                    Load(),
                     lineno=4,
                     col_offset=8,
                     end_lineno=4,
@@ -697,7 +668,6 @@ Module(
                   Call(
                     Name(
                       'len',
-                      Load(),
                       lineno=5,
                       col_offset=11,
                       end_lineno=5,
@@ -705,7 +675,6 @@ Module(
                     [
                       Name(
                         'placeholder_2',
-                        Load(),
                         lineno=5,
                         col_offset=15,
                         end_lineno=5,
@@ -736,7 +705,6 @@ Module(
                 Call(
                   Name(
                     'all',
-                    Load(),
                     lineno=5,
                     col_offset=35,
                     end_lineno=5,
@@ -747,13 +715,11 @@ Module(
                         Attribute(
                           Name(
                             'placeholder_3',
-                            Load(),
                             lineno=5,
                             col_offset=39,
                             end_lineno=5,
                             end_col_offset=43),
                           'isdigit',
-                          Load(),
                           lineno=5,
                           col_offset=39,
                           end_lineno=5,
@@ -773,7 +739,6 @@ Module(
                             end_col_offset=62),
                           Name(
                             'placeholder_2',
-                            Load(),
                             lineno=5,
                             col_offset=66,
                             end_lineno=5,
@@ -824,7 +789,6 @@ Module(
           Call(
             Name(
               'list',
-              Load(),
               lineno=7,
               col_offset=14,
               end_lineno=7,
@@ -833,7 +797,6 @@ Module(
               Call(
                 Name(
                   'range',
-                  Load(),
                   lineno=7,
                   col_offset=19,
                   end_lineno=7,
@@ -881,7 +844,6 @@ Module(
               Call(
                 Name(
                   'sum',
-                  Load(),
                   lineno=8,
                   col_offset=11,
                   end_lineno=8,
@@ -892,7 +854,6 @@ Module(
                       Call(
                         Name(
                           'int',
-                          Load(),
                           lineno=8,
                           col_offset=15,
                           end_lineno=8,
@@ -900,7 +861,6 @@ Module(
                         [
                           Name(
                             'placeholder_3',
-                            Load(),
                             lineno=8,
                             col_offset=19,
                             end_lineno=8,
@@ -912,7 +872,6 @@ Module(
                       Mult(),
                       Name(
                         'placeholder_5',
-                        Load(),
                         lineno=8,
                         col_offset=27,
                         end_lineno=8,
@@ -947,7 +906,6 @@ Module(
                         Call(
                           Name(
                             'zip',
-                            Load(),
                             lineno=8,
                             col_offset=48,
                             end_lineno=8,
@@ -955,14 +913,12 @@ Module(
                           [
                             Name(
                               'placeholder_2',
-                              Load(),
                               lineno=8,
                               col_offset=52,
                               end_lineno=8,
                               end_col_offset=57),
                             Name(
                               'placeholder_4',
-                              Load(),
                               lineno=8,
                               col_offset=59,
                               end_lineno=8,

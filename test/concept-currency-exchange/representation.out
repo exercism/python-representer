@@ -64,7 +64,6 @@ Module(
           BinOp(
             Name(
               'budget',
-              Load(),
               lineno=9,
               col_offset=11,
               end_lineno=9,
@@ -72,7 +71,6 @@ Module(
             Div(),
             Name(
               'exchange_rate',
-              Load(),
               lineno=9,
               col_offset=20,
               end_lineno=9,
@@ -122,7 +120,6 @@ Module(
           BinOp(
             Name(
               'budget',
-              Load(),
               lineno=20,
               col_offset=11,
               end_lineno=20,
@@ -130,7 +127,6 @@ Module(
             Sub(),
             Name(
               'exchanging_value',
-              Load(),
               lineno=20,
               col_offset=20,
               end_lineno=20,
@@ -180,7 +176,6 @@ Module(
           BinOp(
             Name(
               'denomination',
-              Load(),
               lineno=31,
               col_offset=11,
               end_lineno=31,
@@ -188,7 +183,6 @@ Module(
             Mult(),
             Name(
               'number_of_bills',
-              Load(),
               lineno=31,
               col_offset=26,
               end_lineno=31,
@@ -239,7 +233,6 @@ Module(
             Call(
               Name(
                 'int',
-                Load(),
                 lineno=42,
                 col_offset=11,
                 end_lineno=42,
@@ -247,7 +240,6 @@ Module(
               [
                 Name(
                   'amount',
-                  Load(),
                   lineno=42,
                   col_offset=15,
                   end_lineno=42,
@@ -259,7 +251,6 @@ Module(
             FloorDiv(),
             Name(
               'denomination',
-              Load(),
               lineno=42,
               col_offset=26,
               end_lineno=42,
@@ -309,7 +300,6 @@ Module(
           BinOp(
             Name(
               'amount',
-              Load(),
               lineno=53,
               col_offset=11,
               end_lineno=53,
@@ -317,7 +307,6 @@ Module(
             Mod(),
             Name(
               'denomination',
-              Load(),
               lineno=53,
               col_offset=20,
               end_lineno=53,
@@ -388,7 +377,6 @@ Module(
             BinOp(
               Name(
                 'exchange_rate',
-                Load(),
                 lineno=66,
                 col_offset=20,
                 end_lineno=66,
@@ -407,7 +395,6 @@ Module(
             Mult(),
             Name(
               'spread',
-              Load(),
               lineno=66,
               col_offset=43,
               end_lineno=66,
@@ -432,7 +419,6 @@ Module(
           Call(
             Name(
               'exchange_money',
-              Load(),
               lineno=67,
               col_offset=21,
               end_lineno=67,
@@ -440,7 +426,6 @@ Module(
             [
               Name(
                 'budget',
-                Load(),
                 lineno=67,
                 col_offset=36,
                 end_lineno=67,
@@ -448,7 +433,6 @@ Module(
               BinOp(
                 Name(
                   'exchange_rate',
-                  Load(),
                   lineno=67,
                   col_offset=44,
                   end_lineno=67,
@@ -456,7 +440,6 @@ Module(
                 Add(),
                 Name(
                   'exchange_fee',
-                  Load(),
                   lineno=67,
                   col_offset=60,
                   end_lineno=67,
@@ -485,7 +468,6 @@ Module(
           Call(
             Name(
               'get_number_of_bills',
-              Load(),
               lineno=68,
               col_offset=22,
               end_lineno=68,
@@ -493,14 +475,12 @@ Module(
             [
               Name(
                 'exchange_value',
-                Load(),
                 lineno=68,
                 col_offset=42,
                 end_lineno=68,
                 end_col_offset=56),
               Name(
                 'denomination',
-                Load(),
                 lineno=68,
                 col_offset=58,
                 end_lineno=68,
@@ -525,7 +505,6 @@ Module(
           Call(
             Name(
               'get_value_of_bills',
-              Load(),
               lineno=69,
               col_offset=21,
               end_lineno=69,
@@ -533,14 +512,12 @@ Module(
             [
               Name(
                 'denomination',
-                Load(),
                 lineno=69,
                 col_offset=40,
                 end_lineno=69,
                 end_col_offset=52),
               Name(
                 'number_of_bills',
-                Load(),
                 lineno=69,
                 col_offset=54,
                 end_lineno=69,
@@ -556,7 +533,6 @@ Module(
         Return(
           Name(
             'value_of_bills',
-            Load(),
             lineno=70,
             col_offset=11,
             end_lineno=70,
@@ -596,7 +572,6 @@ Module(
           BinOp(
             Name(
               'placeholder_1',
-              Load(),
               lineno=9,
               col_offset=11,
               end_lineno=9,
@@ -604,7 +579,6 @@ Module(
             Div(),
             Name(
               'placeholder_2',
-              Load(),
               lineno=9,
               col_offset=20,
               end_lineno=9,
@@ -643,7 +617,6 @@ Module(
           BinOp(
             Name(
               'placeholder_1',
-              Load(),
               lineno=20,
               col_offset=11,
               end_lineno=20,
@@ -651,7 +624,6 @@ Module(
             Sub(),
             Name(
               'placeholder_4',
-              Load(),
               lineno=20,
               col_offset=20,
               end_lineno=20,
@@ -690,7 +662,6 @@ Module(
           BinOp(
             Name(
               'placeholder_6',
-              Load(),
               lineno=31,
               col_offset=11,
               end_lineno=31,
@@ -698,7 +669,6 @@ Module(
             Mult(),
             Name(
               'placeholder_7',
-              Load(),
               lineno=31,
               col_offset=26,
               end_lineno=31,
@@ -738,7 +708,6 @@ Module(
             Call(
               Name(
                 'int',
-                Load(),
                 lineno=42,
                 col_offset=11,
                 end_lineno=42,
@@ -746,7 +715,6 @@ Module(
               [
                 Name(
                   'placeholder_9',
-                  Load(),
                   lineno=42,
                   col_offset=15,
                   end_lineno=42,
@@ -758,7 +726,6 @@ Module(
             FloorDiv(),
             Name(
               'placeholder_6',
-              Load(),
               lineno=42,
               col_offset=26,
               end_lineno=42,
@@ -797,7 +764,6 @@ Module(
           BinOp(
             Name(
               'placeholder_9',
-              Load(),
               lineno=53,
               col_offset=11,
               end_lineno=53,
@@ -805,7 +771,6 @@ Module(
             Mod(),
             Name(
               'placeholder_6',
-              Load(),
               lineno=53,
               col_offset=20,
               end_lineno=53,
@@ -865,7 +830,6 @@ Module(
             BinOp(
               Name(
                 'placeholder_2',
-                Load(),
                 lineno=66,
                 col_offset=20,
                 end_lineno=66,
@@ -884,7 +848,6 @@ Module(
             Mult(),
             Name(
               'placeholder_12',
-              Load(),
               lineno=66,
               col_offset=43,
               end_lineno=66,
@@ -909,7 +872,6 @@ Module(
           Call(
             Name(
               'placeholder_0',
-              Load(),
               lineno=67,
               col_offset=21,
               end_lineno=67,
@@ -917,7 +879,6 @@ Module(
             [
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=67,
                 col_offset=36,
                 end_lineno=67,
@@ -925,7 +886,6 @@ Module(
               BinOp(
                 Name(
                   'placeholder_2',
-                  Load(),
                   lineno=67,
                   col_offset=44,
                   end_lineno=67,
@@ -933,7 +893,6 @@ Module(
                 Add(),
                 Name(
                   'placeholder_13',
-                  Load(),
                   lineno=67,
                   col_offset=60,
                   end_lineno=67,
@@ -962,7 +921,6 @@ Module(
           Call(
             Name(
               'placeholder_8',
-              Load(),
               lineno=68,
               col_offset=22,
               end_lineno=68,
@@ -970,14 +928,12 @@ Module(
             [
               Name(
                 'placeholder_14',
-                Load(),
                 lineno=68,
                 col_offset=42,
                 end_lineno=68,
                 end_col_offset=56),
               Name(
                 'placeholder_6',
-                Load(),
                 lineno=68,
                 col_offset=58,
                 end_lineno=68,
@@ -1002,7 +958,6 @@ Module(
           Call(
             Name(
               'placeholder_5',
-              Load(),
               lineno=69,
               col_offset=21,
               end_lineno=69,
@@ -1010,14 +965,12 @@ Module(
             [
               Name(
                 'placeholder_6',
-                Load(),
                 lineno=69,
                 col_offset=40,
                 end_lineno=69,
                 end_col_offset=52),
               Name(
                 'placeholder_7',
-                Load(),
                 lineno=69,
                 col_offset=54,
                 end_lineno=69,
@@ -1033,7 +986,6 @@ Module(
         Return(
           Name(
             'placeholder_15',
-            Load(),
             lineno=70,
             col_offset=11,
             end_lineno=70,

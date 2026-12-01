@@ -44,7 +44,6 @@ Module(
           Call(
             Name(
               'print',
-              Load(),
               lineno=2,
               col_offset=4,
               end_lineno=2,
@@ -52,7 +51,6 @@ Module(
             [
               Name(
                 'rhyme_items',
-                Load(),
                 lineno=2,
                 col_offset=10,
                 end_lineno=2,
@@ -70,7 +68,6 @@ Module(
             Not(),
             Name(
               'rhyme_items',
-              Load(),
               lineno=3,
               col_offset=11,
               end_lineno=3,
@@ -82,8 +79,6 @@ Module(
           [
             Return(
               List(
-                [],
-                Load(),
                 lineno=4,
                 col_offset=15,
                 end_lineno=4,
@@ -117,7 +112,6 @@ Module(
                 FormattedValue(
                   Name(
                     'element_1',
-                    Load(),
                     lineno=5,
                     col_offset=32,
                     end_lineno=5,
@@ -136,7 +130,6 @@ Module(
                 FormattedValue(
                   Name(
                     'element_2',
-                    Load(),
                     lineno=5,
                     col_offset=48,
                     end_lineno=5,
@@ -182,7 +175,6 @@ Module(
                 Call(
                   Name(
                     'zip',
-                    Load(),
                     lineno=6,
                     col_offset=43,
                     end_lineno=6,
@@ -190,7 +182,6 @@ Module(
                   [
                     Name(
                       'rhyme_items',
-                      Load(),
                       lineno=6,
                       col_offset=47,
                       end_lineno=6,
@@ -198,7 +189,6 @@ Module(
                     Subscript(
                       Name(
                         'rhyme_items',
-                        Load(),
                         lineno=6,
                         col_offset=60,
                         end_lineno=6,
@@ -214,7 +204,6 @@ Module(
                         col_offset=72,
                         end_lineno=6,
                         end_col_offset=74),
-                      Load(),
                       lineno=6,
                       col_offset=60,
                       end_lineno=6,
@@ -236,7 +225,6 @@ Module(
         If(
           Name(
             'qualifier',
-            Load(),
             lineno=7,
             col_offset=7,
             end_lineno=7,
@@ -247,13 +235,11 @@ Module(
                 Attribute(
                   Name(
                     'phrases',
-                    Load(),
                     lineno=8,
                     col_offset=8,
                     end_lineno=8,
                     end_col_offset=15),
                   'append',
-                  Load(),
                   lineno=8,
                   col_offset=8,
                   end_lineno=8,
@@ -270,7 +256,6 @@ Module(
                       FormattedValue(
                         Name(
                           'qualifier',
-                          Load(),
                           lineno=8,
                           col_offset=52,
                           end_lineno=8,
@@ -290,7 +275,6 @@ Module(
                         Subscript(
                           Name(
                             'rhyme_items',
-                            Load(),
                             lineno=8,
                             col_offset=64,
                             end_lineno=8,
@@ -301,7 +285,6 @@ Module(
                             col_offset=76,
                             end_lineno=8,
                             end_col_offset=77),
-                          Load(),
                           lineno=8,
                           col_offset=64,
                           end_lineno=8,
@@ -335,13 +318,11 @@ Module(
                 Attribute(
                   Name(
                     'phrases',
-                    Load(),
                     lineno=10,
                     col_offset=8,
                     end_lineno=10,
                     end_col_offset=15),
                   'append',
-                  Load(),
                   lineno=10,
                   col_offset=8,
                   end_lineno=10,
@@ -359,7 +340,6 @@ Module(
                         Subscript(
                           Name(
                             'rhyme_items',
-                            Load(),
                             lineno=10,
                             col_offset=52,
                             end_lineno=10,
@@ -370,7 +350,6 @@ Module(
                             col_offset=64,
                             end_lineno=10,
                             end_col_offset=65),
-                          Load(),
                           lineno=10,
                           col_offset=52,
                           end_lineno=10,
@@ -405,7 +384,6 @@ Module(
         Return(
           Name(
             'phrases',
-            Load(),
             lineno=11,
             col_offset=11,
             end_lineno=11,
@@ -449,7 +427,6 @@ Module(
             Not(),
             Name(
               'placeholder_1',
-              Load(),
               lineno=3,
               col_offset=11,
               end_lineno=3,
@@ -461,8 +438,6 @@ Module(
           [
             Return(
               List(
-                [],
-                Load(),
                 lineno=4,
                 col_offset=15,
                 end_lineno=4,
@@ -496,7 +471,6 @@ Module(
                 FormattedValue(
                   Name(
                     'placeholder_4',
-                    Load(),
                     lineno=5,
                     col_offset=32,
                     end_lineno=5,
@@ -515,7 +489,6 @@ Module(
                 FormattedValue(
                   Name(
                     'placeholder_5',
-                    Load(),
                     lineno=5,
                     col_offset=48,
                     end_lineno=5,
@@ -561,7 +534,6 @@ Module(
                 Call(
                   Name(
                     'zip',
-                    Load(),
                     lineno=6,
                     col_offset=43,
                     end_lineno=6,
@@ -569,7 +541,6 @@ Module(
                   [
                     Name(
                       'placeholder_1',
-                      Load(),
                       lineno=6,
                       col_offset=47,
                       end_lineno=6,
@@ -577,7 +548,6 @@ Module(
                     Subscript(
                       Name(
                         'placeholder_1',
-                        Load(),
                         lineno=6,
                         col_offset=60,
                         end_lineno=6,
@@ -593,7 +563,6 @@ Module(
                         col_offset=72,
                         end_lineno=6,
                         end_col_offset=74),
-                      Load(),
                       lineno=6,
                       col_offset=60,
                       end_lineno=6,
@@ -615,7 +584,6 @@ Module(
         If(
           Name(
             'placeholder_2',
-            Load(),
             lineno=7,
             col_offset=7,
             end_lineno=7,
@@ -626,13 +594,11 @@ Module(
                 Attribute(
                   Name(
                     'placeholder_3',
-                    Load(),
                     lineno=8,
                     col_offset=8,
                     end_lineno=8,
                     end_col_offset=15),
                   'append',
-                  Load(),
                   lineno=8,
                   col_offset=8,
                   end_lineno=8,
@@ -649,7 +615,6 @@ Module(
                       FormattedValue(
                         Name(
                           'placeholder_2',
-                          Load(),
                           lineno=8,
                           col_offset=52,
                           end_lineno=8,
@@ -669,7 +634,6 @@ Module(
                         Subscript(
                           Name(
                             'placeholder_1',
-                            Load(),
                             lineno=8,
                             col_offset=64,
                             end_lineno=8,
@@ -680,7 +644,6 @@ Module(
                             col_offset=76,
                             end_lineno=8,
                             end_col_offset=77),
-                          Load(),
                           lineno=8,
                           col_offset=64,
                           end_lineno=8,
@@ -714,13 +677,11 @@ Module(
                 Attribute(
                   Name(
                     'placeholder_3',
-                    Load(),
                     lineno=10,
                     col_offset=8,
                     end_lineno=10,
                     end_col_offset=15),
                   'append',
-                  Load(),
                   lineno=10,
                   col_offset=8,
                   end_lineno=10,
@@ -738,7 +699,6 @@ Module(
                         Subscript(
                           Name(
                             'placeholder_1',
-                            Load(),
                             lineno=10,
                             col_offset=52,
                             end_lineno=10,
@@ -749,7 +709,6 @@ Module(
                             col_offset=64,
                             end_lineno=10,
                             end_col_offset=65),
-                          Load(),
                           lineno=10,
                           col_offset=52,
                           end_lineno=10,
@@ -784,7 +743,6 @@ Module(
         Return(
           Name(
             'placeholder_3',
-            Load(),
             lineno=11,
             col_offset=11,
             end_lineno=11,

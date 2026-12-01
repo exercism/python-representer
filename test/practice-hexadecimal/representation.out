@@ -35,6 +35,7 @@ Module(
           end_lineno=1,
           end_col_offset=28)],
       0,
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -64,13 +65,11 @@ Module(
             Attribute(
               Name(
                 'hex_string',
-                Load(),
                 lineno=5,
                 col_offset=17,
                 end_lineno=5,
                 end_col_offset=27),
               'lower',
-              Load(),
               lineno=5,
               col_offset=17,
               end_lineno=5,
@@ -88,7 +87,6 @@ Module(
             Call(
               Name(
                 'set',
-                Load(),
                 lineno=6,
                 col_offset=7,
                 end_lineno=6,
@@ -96,7 +94,6 @@ Module(
               [
                 Name(
                   'hex_string',
-                  Load(),
                   lineno=6,
                   col_offset=11,
                   end_lineno=6,
@@ -109,7 +106,6 @@ Module(
             Call(
               Name(
                 'set',
-                Load(),
                 lineno=6,
                 col_offset=25,
                 end_lineno=6,
@@ -134,7 +130,6 @@ Module(
               Call(
                 Name(
                   'ValueError',
-                  Load(),
                   lineno=7,
                   col_offset=14,
                   end_lineno=7,
@@ -172,7 +167,6 @@ Module(
               Compare(
                 Name(
                   'letter',
-                  Load(),
                   lineno=8,
                   col_offset=45,
                   end_lineno=8,
@@ -195,7 +189,6 @@ Module(
                   Call(
                     Name(
                       'ord',
-                      Load(),
                       lineno=8,
                       col_offset=14,
                       end_lineno=8,
@@ -203,7 +196,6 @@ Module(
                     [
                       Name(
                         'letter',
-                        Load(),
                         lineno=8,
                         col_offset=18,
                         end_lineno=8,
@@ -216,7 +208,6 @@ Module(
                   Call(
                     Name(
                       'ord',
-                      Load(),
                       lineno=8,
                       col_offset=28,
                       end_lineno=8,
@@ -251,7 +242,6 @@ Module(
                 Call(
                   Name(
                     'ord',
-                    Load(),
                     lineno=8,
                     col_offset=69,
                     end_lineno=8,
@@ -259,7 +249,6 @@ Module(
                   [
                     Name(
                       'letter',
-                      Load(),
                       lineno=8,
                       col_offset=73,
                       end_lineno=8,
@@ -272,7 +261,6 @@ Module(
                 Call(
                   Name(
                     'ord',
-                    Load(),
                     lineno=8,
                     col_offset=83,
                     end_lineno=8,
@@ -307,7 +295,6 @@ Module(
                   end_col_offset=24),
                 Name(
                   'hex_string',
-                  Load(),
                   lineno=9,
                   col_offset=28,
                   end_lineno=9,
@@ -326,7 +313,6 @@ Module(
           Call(
             Name(
               'reduce',
-              Load(),
               lineno=10,
               col_offset=11,
               end_lineno=10,
@@ -352,7 +338,6 @@ Module(
                   BinOp(
                     Name(
                       'var_1',
-                      Load(),
                       lineno=10,
                       col_offset=39,
                       end_lineno=10,
@@ -371,7 +356,6 @@ Module(
                   Add(),
                   Name(
                     'var_2',
-                    Load(),
                     lineno=10,
                     col_offset=52,
                     end_lineno=10,
@@ -386,7 +370,6 @@ Module(
                 end_col_offset=57),
               Name(
                 'digits',
-                Load(),
                 lineno=10,
                 col_offset=59,
                 end_lineno=10,
@@ -424,6 +407,7 @@ Module(
           end_lineno=1,
           end_col_offset=28)],
       0,
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -453,13 +437,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=5,
                 col_offset=17,
                 end_lineno=5,
                 end_col_offset=27),
               'lower',
-              Load(),
               lineno=5,
               col_offset=17,
               end_lineno=5,
@@ -477,7 +459,6 @@ Module(
             Call(
               Name(
                 'set',
-                Load(),
                 lineno=6,
                 col_offset=7,
                 end_lineno=6,
@@ -485,7 +466,6 @@ Module(
               [
                 Name(
                   'placeholder_1',
-                  Load(),
                   lineno=6,
                   col_offset=11,
                   end_lineno=6,
@@ -498,7 +478,6 @@ Module(
             Call(
               Name(
                 'set',
-                Load(),
                 lineno=6,
                 col_offset=25,
                 end_lineno=6,
@@ -523,7 +502,6 @@ Module(
               Call(
                 Name(
                   'ValueError',
-                  Load(),
                   lineno=7,
                   col_offset=14,
                   end_lineno=7,
@@ -561,7 +539,6 @@ Module(
               Compare(
                 Name(
                   'placeholder_3',
-                  Load(),
                   lineno=8,
                   col_offset=45,
                   end_lineno=8,
@@ -584,7 +561,6 @@ Module(
                   Call(
                     Name(
                       'ord',
-                      Load(),
                       lineno=8,
                       col_offset=14,
                       end_lineno=8,
@@ -592,7 +568,6 @@ Module(
                     [
                       Name(
                         'placeholder_3',
-                        Load(),
                         lineno=8,
                         col_offset=18,
                         end_lineno=8,
@@ -605,7 +580,6 @@ Module(
                   Call(
                     Name(
                       'ord',
-                      Load(),
                       lineno=8,
                       col_offset=28,
                       end_lineno=8,
@@ -640,7 +614,6 @@ Module(
                 Call(
                   Name(
                     'ord',
-                    Load(),
                     lineno=8,
                     col_offset=69,
                     end_lineno=8,
@@ -648,7 +621,6 @@ Module(
                   [
                     Name(
                       'placeholder_3',
-                      Load(),
                       lineno=8,
                       col_offset=73,
                       end_lineno=8,
@@ -661,7 +633,6 @@ Module(
                 Call(
                   Name(
                     'ord',
-                    Load(),
                     lineno=8,
                     col_offset=83,
                     end_lineno=8,
@@ -696,7 +667,6 @@ Module(
                   end_col_offset=24),
                 Name(
                   'placeholder_1',
-                  Load(),
                   lineno=9,
                   col_offset=28,
                   end_lineno=9,
@@ -715,7 +685,6 @@ Module(
           Call(
             Name(
               'reduce',
-              Load(),
               lineno=10,
               col_offset=11,
               end_lineno=10,
@@ -741,7 +710,6 @@ Module(
                   BinOp(
                     Name(
                       'placeholder_4',
-                      Load(),
                       lineno=10,
                       col_offset=39,
                       end_lineno=10,
@@ -760,7 +728,6 @@ Module(
                   Add(),
                   Name(
                     'placeholder_5',
-                    Load(),
                     lineno=10,
                     col_offset=52,
                     end_lineno=10,
@@ -775,7 +742,6 @@ Module(
                 end_col_offset=57),
               Name(
                 'placeholder_2',
-                Load(),
                 lineno=10,
                 col_offset=59,
                 end_lineno=10,

@@ -36,8 +36,6 @@ Module(
               end_lineno=2,
               end_col_offset=15)],
           List(
-            [],
-            Load(),
             lineno=2,
             col_offset=18,
             end_lineno=2,
@@ -69,7 +67,6 @@ Module(
           Compare(
             Name(
               'value',
-              Load(),
               lineno=4,
               col_offset=10,
               end_lineno=4,
@@ -93,7 +90,6 @@ Module(
                 BinOp(
                   Name(
                     'value',
-                    Load(),
                     lineno=5,
                     col_offset=14,
                     end_lineno=5,
@@ -101,7 +97,6 @@ Module(
                   Mod(),
                   Name(
                     'divisor',
-                    Load(),
                     lineno=5,
                     col_offset=22,
                     end_lineno=5,
@@ -129,13 +124,11 @@ Module(
                     Attribute(
                       Name(
                         'factor_list',
-                        Load(),
                         lineno=6,
                         col_offset=12,
                         end_lineno=6,
                         end_col_offset=23),
                       'append',
-                      Load(),
                       lineno=6,
                       col_offset=12,
                       end_lineno=6,
@@ -143,7 +136,6 @@ Module(
                     [
                       Name(
                         'divisor',
-                        Load(),
                         lineno=6,
                         col_offset=31,
                         end_lineno=6,
@@ -167,7 +159,6 @@ Module(
                   Div(),
                   Name(
                     'divisor',
-                    Load(),
                     lineno=7,
                     col_offset=21,
                     end_lineno=7,
@@ -206,7 +197,6 @@ Module(
         Return(
           Name(
             'factor_list',
-            Load(),
             lineno=11,
             col_offset=11,
             end_lineno=11,
@@ -246,8 +236,6 @@ Module(
               end_lineno=2,
               end_col_offset=15)],
           List(
-            [],
-            Load(),
             lineno=2,
             col_offset=18,
             end_lineno=2,
@@ -279,7 +267,6 @@ Module(
           Compare(
             Name(
               'placeholder_1',
-              Load(),
               lineno=4,
               col_offset=10,
               end_lineno=4,
@@ -303,7 +290,6 @@ Module(
                 BinOp(
                   Name(
                     'placeholder_1',
-                    Load(),
                     lineno=5,
                     col_offset=14,
                     end_lineno=5,
@@ -311,7 +297,6 @@ Module(
                   Mod(),
                   Name(
                     'placeholder_3',
-                    Load(),
                     lineno=5,
                     col_offset=22,
                     end_lineno=5,
@@ -339,13 +324,11 @@ Module(
                     Attribute(
                       Name(
                         'placeholder_2',
-                        Load(),
                         lineno=6,
                         col_offset=12,
                         end_lineno=6,
                         end_col_offset=23),
                       'append',
-                      Load(),
                       lineno=6,
                       col_offset=12,
                       end_lineno=6,
@@ -353,7 +336,6 @@ Module(
                     [
                       Name(
                         'placeholder_3',
-                        Load(),
                         lineno=6,
                         col_offset=31,
                         end_lineno=6,
@@ -377,7 +359,6 @@ Module(
                   Div(),
                   Name(
                     'placeholder_3',
-                    Load(),
                     lineno=7,
                     col_offset=21,
                     end_lineno=7,
@@ -416,7 +397,6 @@ Module(
         Return(
           Name(
             'placeholder_2',
-            Load(),
             lineno=11,
             col_offset=11,
             end_lineno=11,

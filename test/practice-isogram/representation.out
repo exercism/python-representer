@@ -38,13 +38,11 @@ Module(
               Attribute(
                 Name(
                   'char',
-                  Load(),
                   lineno=2,
                   col_offset=24,
                   end_lineno=2,
                   end_col_offset=28),
                 'lower',
-                Load(),
                 lineno=2,
                 col_offset=24,
                 end_lineno=2,
@@ -64,7 +62,6 @@ Module(
                   end_col_offset=45),
                 Name(
                   'string',
-                  Load(),
                   lineno=2,
                   col_offset=49,
                   end_lineno=2,
@@ -74,13 +71,11 @@ Module(
                     Attribute(
                       Name(
                         'char',
-                        Load(),
                         lineno=2,
                         col_offset=59,
                         end_lineno=2,
                         end_col_offset=63),
                       'isalpha',
-                      Load(),
                       lineno=2,
                       col_offset=59,
                       end_lineno=2,
@@ -103,7 +98,6 @@ Module(
             Call(
               Name(
                 'len',
-                Load(),
                 lineno=3,
                 col_offset=11,
                 end_lineno=3,
@@ -112,7 +106,6 @@ Module(
                 Call(
                   Name(
                     'set',
-                    Load(),
                     lineno=3,
                     col_offset=15,
                     end_lineno=3,
@@ -120,7 +113,6 @@ Module(
                   [
                     Name(
                       'characters_lower',
-                      Load(),
                       lineno=3,
                       col_offset=19,
                       end_lineno=3,
@@ -139,7 +131,6 @@ Module(
               Call(
                 Name(
                   'len',
-                  Load(),
                   lineno=3,
                   col_offset=41,
                   end_lineno=3,
@@ -147,7 +138,6 @@ Module(
                 [
                   Name(
                     'characters_lower',
-                    Load(),
                     lineno=3,
                     col_offset=45,
                     end_lineno=3,
@@ -199,13 +189,11 @@ Module(
               Attribute(
                 Name(
                   'placeholder_3',
-                  Load(),
                   lineno=2,
                   col_offset=24,
                   end_lineno=2,
                   end_col_offset=28),
                 'lower',
-                Load(),
                 lineno=2,
                 col_offset=24,
                 end_lineno=2,
@@ -225,7 +213,6 @@ Module(
                   end_col_offset=45),
                 Name(
                   'placeholder_1',
-                  Load(),
                   lineno=2,
                   col_offset=49,
                   end_lineno=2,
@@ -235,13 +222,11 @@ Module(
                     Attribute(
                       Name(
                         'placeholder_3',
-                        Load(),
                         lineno=2,
                         col_offset=59,
                         end_lineno=2,
                         end_col_offset=63),
                       'isalpha',
-                      Load(),
                       lineno=2,
                       col_offset=59,
                       end_lineno=2,
@@ -264,7 +249,6 @@ Module(
             Call(
               Name(
                 'len',
-                Load(),
                 lineno=3,
                 col_offset=11,
                 end_lineno=3,
@@ -273,7 +257,6 @@ Module(
                 Call(
                   Name(
                     'set',
-                    Load(),
                     lineno=3,
                     col_offset=15,
                     end_lineno=3,
@@ -281,7 +264,6 @@ Module(
                   [
                     Name(
                       'placeholder_2',
-                      Load(),
                       lineno=3,
                       col_offset=19,
                       end_lineno=3,
@@ -300,7 +282,6 @@ Module(
               Call(
                 Name(
                   'len',
-                  Load(),
                   lineno=3,
                   col_offset=41,
                   end_lineno=3,
@@ -308,7 +289,6 @@ Module(
                 [
                   Name(
                     'placeholder_2',
-                    Load(),
                     lineno=3,
                     col_offset=45,
                     end_lineno=3,

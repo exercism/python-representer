@@ -80,8 +80,6 @@ Module(
               end_lineno=2,
               end_col_offset=11)],
           List(
-            [],
-            Load(),
             lineno=2,
             col_offset=14,
             end_lineno=2,
@@ -101,7 +99,6 @@ Module(
           Call(
             Name(
               'range',
-              Load(),
               lineno=3,
               col_offset=15,
               end_lineno=3,
@@ -109,7 +106,6 @@ Module(
             [
               Name(
                 'start',
-                Load(),
                 lineno=3,
                 col_offset=21,
                 end_lineno=3,
@@ -117,7 +113,6 @@ Module(
               BinOp(
                 Name(
                   'start',
-                  Load(),
                   lineno=3,
                   col_offset=28,
                   end_lineno=3,
@@ -125,7 +120,6 @@ Module(
                 Sub(),
                 Name(
                   'take',
-                  Load(),
                   lineno=3,
                   col_offset=36,
                   end_lineno=3,
@@ -156,13 +150,11 @@ Module(
                 Attribute(
                   Name(
                     'results',
-                    Load(),
                     lineno=4,
                     col_offset=8,
                     end_lineno=4,
                     end_col_offset=15),
                   'extend',
-                  Load(),
                   lineno=4,
                   col_offset=8,
                   end_lineno=4,
@@ -171,7 +163,6 @@ Module(
                   Call(
                     Name(
                       'verse',
-                      Load(),
                       lineno=4,
                       col_offset=23,
                       end_lineno=4,
@@ -179,7 +170,6 @@ Module(
                     [
                       Name(
                         'idx',
-                        Load(),
                         lineno=4,
                         col_offset=29,
                         end_lineno=4,
@@ -200,7 +190,6 @@ Module(
               Compare(
                 Name(
                   'idx',
-                  Load(),
                   lineno=5,
                   col_offset=11,
                   end_lineno=5,
@@ -212,7 +201,6 @@ Module(
                     BinOp(
                       Name(
                         'start',
-                        Load(),
                         lineno=5,
                         col_offset=17,
                         end_lineno=5,
@@ -220,7 +208,6 @@ Module(
                       Sub(),
                       Name(
                         'take',
-                        Load(),
                         lineno=5,
                         col_offset=25,
                         end_lineno=5,
@@ -250,13 +237,11 @@ Module(
                     Attribute(
                       Name(
                         'results',
-                        Load(),
                         lineno=6,
                         col_offset=12,
                         end_lineno=6,
                         end_col_offset=19),
                       'append',
-                      Load(),
                       lineno=6,
                       col_offset=12,
                       end_lineno=6,
@@ -287,7 +272,6 @@ Module(
         Return(
           Name(
             'results',
-            Load(),
             lineno=7,
             col_offset=11,
             end_lineno=7,
@@ -323,7 +307,6 @@ Module(
                         Call(
                           Name(
                             '_bottles',
-                            Load(),
                             lineno=12,
                             col_offset=11,
                             end_lineno=12,
@@ -331,7 +314,6 @@ Module(
                           [
                             Name(
                               'number',
-                              Load(),
                               lineno=12,
                               col_offset=20,
                               end_lineno=12,
@@ -341,7 +323,6 @@ Module(
                           end_lineno=12,
                           end_col_offset=27),
                         'capitalize',
-                        Load(),
                         lineno=12,
                         col_offset=11,
                         end_lineno=12,
@@ -365,7 +346,6 @@ Module(
                     Call(
                       Name(
                         '_bottles',
-                        Load(),
                         lineno=12,
                         col_offset=64,
                         end_lineno=12,
@@ -373,7 +353,6 @@ Module(
                       [
                         Name(
                           'number',
-                          Load(),
                           lineno=12,
                           col_offset=73,
                           end_lineno=12,
@@ -403,7 +382,6 @@ Module(
                     Call(
                       Name(
                         '_action',
-                        Load(),
                         lineno=13,
                         col_offset=11,
                         end_lineno=13,
@@ -411,7 +389,6 @@ Module(
                       [
                         Name(
                           'number',
-                          Load(),
                           lineno=13,
                           col_offset=19,
                           end_lineno=13,
@@ -429,7 +406,6 @@ Module(
                     Call(
                       Name(
                         '_next_bottle',
-                        Load(),
                         lineno=13,
                         col_offset=28,
                         end_lineno=13,
@@ -437,7 +413,6 @@ Module(
                       [
                         Name(
                           'number',
-                          Load(),
                           lineno=13,
                           col_offset=41,
                           end_lineno=13,
@@ -455,7 +430,6 @@ Module(
                 col_offset=8,
                 end_lineno=13,
                 end_col_offset=50)],
-            Load(),
             lineno=11,
             col_offset=11,
             end_lineno=14,
@@ -484,7 +458,6 @@ Module(
           Compare(
             Name(
               'current_verse',
-              Load(),
               lineno=18,
               col_offset=7,
               end_lineno=18,
@@ -529,7 +502,6 @@ Module(
                       Compare(
                         Name(
                           'current_verse',
-                          Load(),
                           lineno=21,
                           col_offset=32,
                           end_lineno=21,
@@ -609,7 +581,6 @@ Module(
                 Call(
                   Name(
                     '_bottles',
-                    Load(),
                     lineno=25,
                     col_offset=14,
                     end_lineno=25,
@@ -618,7 +589,6 @@ Module(
                     Call(
                       Name(
                         '_next_verse',
-                        Load(),
                         lineno=25,
                         col_offset=23,
                         end_lineno=25,
@@ -626,7 +596,6 @@ Module(
                       [
                         Name(
                           'current_verse',
-                          Load(),
                           lineno=25,
                           col_offset=35,
                           end_lineno=25,
@@ -678,7 +647,6 @@ Module(
           Compare(
             Name(
               'number',
-              Load(),
               lineno=29,
               col_offset=7,
               end_lineno=29,
@@ -716,7 +684,6 @@ Module(
           Compare(
             Name(
               'number',
-              Load(),
               lineno=31,
               col_offset=7,
               end_lineno=31,
@@ -753,7 +720,6 @@ Module(
                   FormattedValue(
                     Name(
                       'number',
-                      Load(),
                       lineno=34,
                       col_offset=18,
                       end_lineno=34,
@@ -802,7 +768,6 @@ Module(
             Compare(
               Name(
                 'current_verse',
-                Load(),
                 lineno=38,
                 col_offset=32,
                 end_lineno=38,
@@ -823,7 +788,6 @@ Module(
             BinOp(
               Name(
                 'current_verse',
-                Load(),
                 lineno=38,
                 col_offset=11,
                 end_lineno=38,
@@ -897,8 +861,6 @@ Module(
               end_lineno=2,
               end_col_offset=11)],
           List(
-            [],
-            Load(),
             lineno=2,
             col_offset=14,
             end_lineno=2,
@@ -918,7 +880,6 @@ Module(
           Call(
             Name(
               'range',
-              Load(),
               lineno=3,
               col_offset=15,
               end_lineno=3,
@@ -926,7 +887,6 @@ Module(
             [
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=3,
                 col_offset=21,
                 end_lineno=3,
@@ -934,7 +894,6 @@ Module(
               BinOp(
                 Name(
                   'placeholder_1',
-                  Load(),
                   lineno=3,
                   col_offset=28,
                   end_lineno=3,
@@ -942,7 +901,6 @@ Module(
                 Sub(),
                 Name(
                   'placeholder_2',
-                  Load(),
                   lineno=3,
                   col_offset=36,
                   end_lineno=3,
@@ -973,13 +931,11 @@ Module(
                 Attribute(
                   Name(
                     'placeholder_3',
-                    Load(),
                     lineno=4,
                     col_offset=8,
                     end_lineno=4,
                     end_col_offset=15),
                   'extend',
-                  Load(),
                   lineno=4,
                   col_offset=8,
                   end_lineno=4,
@@ -988,7 +944,6 @@ Module(
                   Call(
                     Name(
                       'verse',
-                      Load(),
                       lineno=4,
                       col_offset=23,
                       end_lineno=4,
@@ -996,7 +951,6 @@ Module(
                     [
                       Name(
                         'placeholder_4',
-                        Load(),
                         lineno=4,
                         col_offset=29,
                         end_lineno=4,
@@ -1017,7 +971,6 @@ Module(
               Compare(
                 Name(
                   'placeholder_4',
-                  Load(),
                   lineno=5,
                   col_offset=11,
                   end_lineno=5,
@@ -1029,7 +982,6 @@ Module(
                     BinOp(
                       Name(
                         'placeholder_1',
-                        Load(),
                         lineno=5,
                         col_offset=17,
                         end_lineno=5,
@@ -1037,7 +989,6 @@ Module(
                       Sub(),
                       Name(
                         'placeholder_2',
-                        Load(),
                         lineno=5,
                         col_offset=25,
                         end_lineno=5,
@@ -1067,13 +1018,11 @@ Module(
                     Attribute(
                       Name(
                         'placeholder_3',
-                        Load(),
                         lineno=6,
                         col_offset=12,
                         end_lineno=6,
                         end_col_offset=19),
                       'append',
-                      Load(),
                       lineno=6,
                       col_offset=12,
                       end_lineno=6,
@@ -1104,7 +1053,6 @@ Module(
         Return(
           Name(
             'placeholder_3',
-            Load(),
             lineno=7,
             col_offset=11,
             end_lineno=7,
@@ -1140,7 +1088,6 @@ Module(
                         Call(
                           Name(
                             '_bottles',
-                            Load(),
                             lineno=12,
                             col_offset=11,
                             end_lineno=12,
@@ -1148,7 +1095,6 @@ Module(
                           [
                             Name(
                               'placeholder_6',
-                              Load(),
                               lineno=12,
                               col_offset=20,
                               end_lineno=12,
@@ -1158,7 +1104,6 @@ Module(
                           end_lineno=12,
                           end_col_offset=27),
                         'capitalize',
-                        Load(),
                         lineno=12,
                         col_offset=11,
                         end_lineno=12,
@@ -1182,7 +1127,6 @@ Module(
                     Call(
                       Name(
                         '_bottles',
-                        Load(),
                         lineno=12,
                         col_offset=64,
                         end_lineno=12,
@@ -1190,7 +1134,6 @@ Module(
                       [
                         Name(
                           'placeholder_6',
-                          Load(),
                           lineno=12,
                           col_offset=73,
                           end_lineno=12,
@@ -1220,7 +1163,6 @@ Module(
                     Call(
                       Name(
                         '_action',
-                        Load(),
                         lineno=13,
                         col_offset=11,
                         end_lineno=13,
@@ -1228,7 +1170,6 @@ Module(
                       [
                         Name(
                           'placeholder_6',
-                          Load(),
                           lineno=13,
                           col_offset=19,
                           end_lineno=13,
@@ -1246,7 +1187,6 @@ Module(
                     Call(
                       Name(
                         '_next_bottle',
-                        Load(),
                         lineno=13,
                         col_offset=28,
                         end_lineno=13,
@@ -1254,7 +1194,6 @@ Module(
                       [
                         Name(
                           'placeholder_6',
-                          Load(),
                           lineno=13,
                           col_offset=41,
                           end_lineno=13,
@@ -1272,7 +1211,6 @@ Module(
                 col_offset=8,
                 end_lineno=13,
                 end_col_offset=50)],
-            Load(),
             lineno=11,
             col_offset=11,
             end_lineno=14,
@@ -1301,7 +1239,6 @@ Module(
           Compare(
             Name(
               'placeholder_8',
-              Load(),
               lineno=18,
               col_offset=7,
               end_lineno=18,
@@ -1346,7 +1283,6 @@ Module(
                       Compare(
                         Name(
                           'placeholder_8',
-                          Load(),
                           lineno=21,
                           col_offset=32,
                           end_lineno=21,
@@ -1426,7 +1362,6 @@ Module(
                 Call(
                   Name(
                     '_bottles',
-                    Load(),
                     lineno=25,
                     col_offset=14,
                     end_lineno=25,
@@ -1435,7 +1370,6 @@ Module(
                     Call(
                       Name(
                         '_next_verse',
-                        Load(),
                         lineno=25,
                         col_offset=23,
                         end_lineno=25,
@@ -1443,7 +1377,6 @@ Module(
                       [
                         Name(
                           'placeholder_8',
-                          Load(),
                           lineno=25,
                           col_offset=35,
                           end_lineno=25,
@@ -1495,7 +1428,6 @@ Module(
           Compare(
             Name(
               'placeholder_6',
-              Load(),
               lineno=29,
               col_offset=7,
               end_lineno=29,
@@ -1533,7 +1465,6 @@ Module(
           Compare(
             Name(
               'placeholder_6',
-              Load(),
               lineno=31,
               col_offset=7,
               end_lineno=31,
@@ -1570,7 +1501,6 @@ Module(
                   FormattedValue(
                     Name(
                       'placeholder_6',
-                      Load(),
                       lineno=34,
                       col_offset=18,
                       end_lineno=34,
@@ -1619,7 +1549,6 @@ Module(
             Compare(
               Name(
                 'placeholder_8',
-                Load(),
                 lineno=38,
                 col_offset=32,
                 end_lineno=38,
@@ -1640,7 +1569,6 @@ Module(
             BinOp(
               Name(
                 'placeholder_8',
-                Load(),
                 lineno=38,
                 col_offset=11,
                 end_lineno=38,

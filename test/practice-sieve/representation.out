@@ -49,7 +49,6 @@ Module(
                   col_offset=13,
                   end_lineno=2,
                   end_col_offset=17)],
-              Load(),
               lineno=2,
               col_offset=12,
               end_lineno=2,
@@ -58,7 +57,6 @@ Module(
             BinOp(
               Name(
                 'limit',
-                Load(),
                 lineno=2,
                 col_offset=22,
                 end_lineno=2,
@@ -87,7 +85,6 @@ Module(
             Subscript(
               Name(
                 'prime',
-                Load(),
                 lineno=3,
                 col_offset=4,
                 end_lineno=3,
@@ -106,7 +103,6 @@ Module(
             Subscript(
               Name(
                 'prime',
-                Load(),
                 lineno=3,
                 col_offset=15,
                 end_lineno=3,
@@ -143,7 +139,6 @@ Module(
           Call(
             Name(
               'range',
-              Load(),
               lineno=4,
               col_offset=15,
               end_lineno=4,
@@ -159,7 +154,6 @@ Module(
                 Call(
                   Name(
                     'int',
-                    Load(),
                     lineno=4,
                     col_offset=24,
                     end_lineno=4,
@@ -168,7 +162,6 @@ Module(
                     BinOp(
                       Name(
                         'limit',
-                        Load(),
                         lineno=4,
                         col_offset=28,
                         end_lineno=4,
@@ -208,19 +201,16 @@ Module(
               Subscript(
                 Name(
                   'prime',
-                  Load(),
                   lineno=5,
                   col_offset=11,
                   end_lineno=5,
                   end_col_offset=16),
                 Name(
                   'idx',
-                  Load(),
                   lineno=5,
                   col_offset=17,
                   end_lineno=5,
                   end_col_offset=20),
-                Load(),
                 lineno=5,
                 col_offset=11,
                 end_lineno=5,
@@ -237,7 +227,6 @@ Module(
                   Call(
                     Name(
                       'range',
-                      Load(),
                       lineno=6,
                       col_offset=23,
                       end_lineno=6,
@@ -246,7 +235,6 @@ Module(
                       BinOp(
                         Name(
                           'idx',
-                          Load(),
                           lineno=6,
                           col_offset=29,
                           end_lineno=6,
@@ -254,7 +242,6 @@ Module(
                         Mult(),
                         Name(
                           'idx',
-                          Load(),
                           lineno=6,
                           col_offset=35,
                           end_lineno=6,
@@ -266,7 +253,6 @@ Module(
                       BinOp(
                         Name(
                           'limit',
-                          Load(),
                           lineno=6,
                           col_offset=40,
                           end_lineno=6,
@@ -284,7 +270,6 @@ Module(
                         end_col_offset=49),
                       Name(
                         'idx',
-                        Load(),
                         lineno=6,
                         col_offset=51,
                         end_lineno=6,
@@ -299,14 +284,12 @@ Module(
                         Subscript(
                           Name(
                             'prime',
-                            Load(),
                             lineno=7,
                             col_offset=16,
                             end_lineno=7,
                             end_col_offset=21),
                           Name(
                             'edx',
-                            Load(),
                             lineno=7,
                             col_offset=22,
                             end_lineno=7,
@@ -342,7 +325,6 @@ Module(
           ListComp(
             Name(
               'edx',
-              Load(),
               lineno=9,
               col_offset=12,
               end_lineno=9,
@@ -373,7 +355,6 @@ Module(
                 Call(
                   Name(
                     'enumerate',
-                    Load(),
                     lineno=9,
                     col_offset=32,
                     end_lineno=9,
@@ -381,7 +362,6 @@ Module(
                   [
                     Name(
                       'prime',
-                      Load(),
                       lineno=9,
                       col_offset=42,
                       end_lineno=9,
@@ -393,7 +373,6 @@ Module(
                 [
                   Name(
                     'idx',
-                    Load(),
                     lineno=9,
                     col_offset=52,
                     end_lineno=9,
@@ -446,7 +425,6 @@ Module(
                   col_offset=13,
                   end_lineno=2,
                   end_col_offset=17)],
-              Load(),
               lineno=2,
               col_offset=12,
               end_lineno=2,
@@ -455,7 +433,6 @@ Module(
             BinOp(
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=2,
                 col_offset=22,
                 end_lineno=2,
@@ -484,7 +461,6 @@ Module(
             Subscript(
               Name(
                 'placeholder_2',
-                Load(),
                 lineno=3,
                 col_offset=4,
                 end_lineno=3,
@@ -503,7 +479,6 @@ Module(
             Subscript(
               Name(
                 'placeholder_2',
-                Load(),
                 lineno=3,
                 col_offset=15,
                 end_lineno=3,
@@ -540,7 +515,6 @@ Module(
           Call(
             Name(
               'range',
-              Load(),
               lineno=4,
               col_offset=15,
               end_lineno=4,
@@ -556,7 +530,6 @@ Module(
                 Call(
                   Name(
                     'int',
-                    Load(),
                     lineno=4,
                     col_offset=24,
                     end_lineno=4,
@@ -565,7 +538,6 @@ Module(
                     BinOp(
                       Name(
                         'placeholder_1',
-                        Load(),
                         lineno=4,
                         col_offset=28,
                         end_lineno=4,
@@ -605,19 +577,16 @@ Module(
               Subscript(
                 Name(
                   'placeholder_2',
-                  Load(),
                   lineno=5,
                   col_offset=11,
                   end_lineno=5,
                   end_col_offset=16),
                 Name(
                   'placeholder_3',
-                  Load(),
                   lineno=5,
                   col_offset=17,
                   end_lineno=5,
                   end_col_offset=20),
-                Load(),
                 lineno=5,
                 col_offset=11,
                 end_lineno=5,
@@ -634,7 +603,6 @@ Module(
                   Call(
                     Name(
                       'range',
-                      Load(),
                       lineno=6,
                       col_offset=23,
                       end_lineno=6,
@@ -643,7 +611,6 @@ Module(
                       BinOp(
                         Name(
                           'placeholder_3',
-                          Load(),
                           lineno=6,
                           col_offset=29,
                           end_lineno=6,
@@ -651,7 +618,6 @@ Module(
                         Mult(),
                         Name(
                           'placeholder_3',
-                          Load(),
                           lineno=6,
                           col_offset=35,
                           end_lineno=6,
@@ -663,7 +629,6 @@ Module(
                       BinOp(
                         Name(
                           'placeholder_1',
-                          Load(),
                           lineno=6,
                           col_offset=40,
                           end_lineno=6,
@@ -681,7 +646,6 @@ Module(
                         end_col_offset=49),
                       Name(
                         'placeholder_3',
-                        Load(),
                         lineno=6,
                         col_offset=51,
                         end_lineno=6,
@@ -696,14 +660,12 @@ Module(
                         Subscript(
                           Name(
                             'placeholder_2',
-                            Load(),
                             lineno=7,
                             col_offset=16,
                             end_lineno=7,
                             end_col_offset=21),
                           Name(
                             'placeholder_4',
-                            Load(),
                             lineno=7,
                             col_offset=22,
                             end_lineno=7,
@@ -739,7 +701,6 @@ Module(
           ListComp(
             Name(
               'placeholder_4',
-              Load(),
               lineno=9,
               col_offset=12,
               end_lineno=9,
@@ -770,7 +731,6 @@ Module(
                 Call(
                   Name(
                     'enumerate',
-                    Load(),
                     lineno=9,
                     col_offset=32,
                     end_lineno=9,
@@ -778,7 +738,6 @@ Module(
                   [
                     Name(
                       'placeholder_2',
-                      Load(),
                       lineno=9,
                       col_offset=42,
                       end_lineno=9,
@@ -790,7 +749,6 @@ Module(
                 [
                   Name(
                     'placeholder_3',
-                    Load(),
                     lineno=9,
                     col_offset=52,
                     end_lineno=9,

@@ -26,6 +26,7 @@ Module(
           end_lineno=1,
           end_col_offset=28)],
       0,
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -47,7 +48,6 @@ Module(
             Call(
               Name(
                 'set',
-                Load(),
                 lineno=5,
                 col_offset=7,
                 end_lineno=5,
@@ -55,7 +55,6 @@ Module(
               [
                 Name(
                   'string',
-                  Load(),
                   lineno=5,
                   col_offset=11,
                   end_lineno=5,
@@ -68,7 +67,6 @@ Module(
             Call(
               Name(
                 'set',
-                Load(),
                 lineno=5,
                 col_offset=21,
                 end_lineno=5,
@@ -108,7 +106,6 @@ Module(
           Call(
             Name(
               'reduce',
-              Load(),
               lineno=7,
               col_offset=11,
               end_lineno=7,
@@ -134,7 +131,6 @@ Module(
                   BinOp(
                     Name(
                       'idx',
-                      Load(),
                       lineno=7,
                       col_offset=35,
                       end_lineno=7,
@@ -154,7 +150,6 @@ Module(
                   Call(
                     Name(
                       'int',
-                      Load(),
                       lineno=7,
                       col_offset=45,
                       end_lineno=7,
@@ -162,7 +157,6 @@ Module(
                     [
                       Name(
                         'edx',
-                        Load(),
                         lineno=7,
                         col_offset=49,
                         end_lineno=7,
@@ -181,7 +175,6 @@ Module(
                 end_col_offset=53),
               Name(
                 'string',
-                Load(),
                 lineno=7,
                 col_offset=55,
                 end_lineno=7,
@@ -219,6 +212,7 @@ Module(
           end_lineno=1,
           end_col_offset=28)],
       0,
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -240,7 +234,6 @@ Module(
             Call(
               Name(
                 'set',
-                Load(),
                 lineno=5,
                 col_offset=7,
                 end_lineno=5,
@@ -248,7 +241,6 @@ Module(
               [
                 Name(
                   'placeholder_1',
-                  Load(),
                   lineno=5,
                   col_offset=11,
                   end_lineno=5,
@@ -261,7 +253,6 @@ Module(
             Call(
               Name(
                 'set',
-                Load(),
                 lineno=5,
                 col_offset=21,
                 end_lineno=5,
@@ -301,7 +292,6 @@ Module(
           Call(
             Name(
               'reduce',
-              Load(),
               lineno=7,
               col_offset=11,
               end_lineno=7,
@@ -327,7 +317,6 @@ Module(
                   BinOp(
                     Name(
                       'placeholder_2',
-                      Load(),
                       lineno=7,
                       col_offset=35,
                       end_lineno=7,
@@ -347,7 +336,6 @@ Module(
                   Call(
                     Name(
                       'int',
-                      Load(),
                       lineno=7,
                       col_offset=45,
                       end_lineno=7,
@@ -355,7 +343,6 @@ Module(
                     [
                       Name(
                         'placeholder_3',
-                        Load(),
                         lineno=7,
                         col_offset=49,
                         end_lineno=7,
@@ -374,7 +361,6 @@ Module(
                 end_col_offset=53),
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=7,
                 col_offset=55,
                 end_lineno=7,

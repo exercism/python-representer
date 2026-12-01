@@ -38,7 +38,6 @@ Module(
           ListComp(
             Name(
               'candidate',
-              Load(),
               lineno=2,
               col_offset=12,
               end_lineno=2,
@@ -54,7 +53,6 @@ Module(
                   end_col_offset=25),
                 Name(
                   'candidates',
-                  Load(),
                   lineno=3,
                   col_offset=29,
                   end_lineno=3,
@@ -64,7 +62,6 @@ Module(
                     Call(
                       Name(
                         '_letters',
-                        Load(),
                         lineno=4,
                         col_offset=15,
                         end_lineno=4,
@@ -72,7 +69,6 @@ Module(
                       [
                         Name(
                           'candidate',
-                          Load(),
                           lineno=4,
                           col_offset=24,
                           end_lineno=4,
@@ -87,7 +83,6 @@ Module(
                       Call(
                         Name(
                           '_letters',
-                          Load(),
                           lineno=4,
                           col_offset=38,
                           end_lineno=4,
@@ -95,7 +90,6 @@ Module(
                         [
                           Name(
                             'word',
-                            Load(),
                             lineno=4,
                             col_offset=47,
                             end_lineno=4,
@@ -113,13 +107,11 @@ Module(
                       Attribute(
                         Name(
                           'candidate',
-                          Load(),
                           lineno=5,
                           col_offset=15,
                           end_lineno=5,
                           end_col_offset=24),
                         'lower',
-                        Load(),
                         lineno=5,
                         col_offset=15,
                         end_lineno=5,
@@ -135,13 +127,11 @@ Module(
                         Attribute(
                           Name(
                             'word',
-                            Load(),
                             lineno=5,
                             col_offset=36,
                             end_lineno=5,
                             end_col_offset=40),
                           'lower',
-                          Load(),
                           lineno=5,
                           col_offset=36,
                           end_lineno=5,
@@ -183,7 +173,6 @@ Module(
           Call(
             Name(
               'sorted',
-              Load(),
               lineno=9,
               col_offset=11,
               end_lineno=9,
@@ -193,13 +182,11 @@ Module(
                 Attribute(
                   Name(
                     'word',
-                    Load(),
                     lineno=9,
                     col_offset=18,
                     end_lineno=9,
                     end_col_offset=22),
                   'lower',
-                  Load(),
                   lineno=9,
                   col_offset=18,
                   end_lineno=9,
@@ -247,7 +234,6 @@ Module(
           ListComp(
             Name(
               'placeholder_3',
-              Load(),
               lineno=2,
               col_offset=12,
               end_lineno=2,
@@ -263,7 +249,6 @@ Module(
                   end_col_offset=25),
                 Name(
                   'placeholder_2',
-                  Load(),
                   lineno=3,
                   col_offset=29,
                   end_lineno=3,
@@ -273,7 +258,6 @@ Module(
                     Call(
                       Name(
                         '_letters',
-                        Load(),
                         lineno=4,
                         col_offset=15,
                         end_lineno=4,
@@ -281,7 +265,6 @@ Module(
                       [
                         Name(
                           'placeholder_3',
-                          Load(),
                           lineno=4,
                           col_offset=24,
                           end_lineno=4,
@@ -296,7 +279,6 @@ Module(
                       Call(
                         Name(
                           '_letters',
-                          Load(),
                           lineno=4,
                           col_offset=38,
                           end_lineno=4,
@@ -304,7 +286,6 @@ Module(
                         [
                           Name(
                             'placeholder_1',
-                            Load(),
                             lineno=4,
                             col_offset=47,
                             end_lineno=4,
@@ -322,13 +303,11 @@ Module(
                       Attribute(
                         Name(
                           'placeholder_3',
-                          Load(),
                           lineno=5,
                           col_offset=15,
                           end_lineno=5,
                           end_col_offset=24),
                         'lower',
-                        Load(),
                         lineno=5,
                         col_offset=15,
                         end_lineno=5,
@@ -344,13 +323,11 @@ Module(
                         Attribute(
                           Name(
                             'placeholder_1',
-                            Load(),
                             lineno=5,
                             col_offset=36,
                             end_lineno=5,
                             end_col_offset=40),
                           'lower',
-                          Load(),
                           lineno=5,
                           col_offset=36,
                           end_lineno=5,
@@ -392,7 +369,6 @@ Module(
           Call(
             Name(
               'sorted',
-              Load(),
               lineno=9,
               col_offset=11,
               end_lineno=9,
@@ -402,13 +378,11 @@ Module(
                 Attribute(
                   Name(
                     'placeholder_1',
-                    Load(),
                     lineno=9,
                     col_offset=18,
                     end_lineno=9,
                     end_col_offset=22),
                   'lower',
-                  Load(),
                   lineno=9,
                   col_offset=18,
                   end_lineno=9,

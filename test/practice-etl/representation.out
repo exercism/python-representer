@@ -29,13 +29,11 @@ Module(
               Attribute(
                 Name(
                   'letter',
-                  Load(),
                   lineno=3,
                   col_offset=8,
                   end_lineno=3,
                   end_col_offset=14),
                 'lower',
-                Load(),
                 lineno=3,
                 col_offset=8,
                 end_lineno=3,
@@ -46,7 +44,6 @@ Module(
               end_col_offset=22),
             Name(
               'points',
-              Load(),
               lineno=3,
               col_offset=24,
               end_lineno=3,
@@ -78,13 +75,11 @@ Module(
                   Attribute(
                     Name(
                       'legacy_data',
-                      Load(),
                       lineno=4,
                       col_offset=31,
                       end_lineno=4,
                       end_col_offset=42),
                     'items',
-                    Load(),
                     lineno=4,
                     col_offset=31,
                     end_lineno=4,
@@ -105,7 +100,6 @@ Module(
                   end_col_offset=18),
                 Name(
                   'letters',
-                  Load(),
                   lineno=5,
                   col_offset=22,
                   end_lineno=5,
@@ -147,13 +141,11 @@ Module(
               Attribute(
                 Name(
                   'placeholder_4',
-                  Load(),
                   lineno=3,
                   col_offset=8,
                   end_lineno=3,
                   end_col_offset=14),
                 'lower',
-                Load(),
                 lineno=3,
                 col_offset=8,
                 end_lineno=3,
@@ -164,7 +156,6 @@ Module(
               end_col_offset=22),
             Name(
               'placeholder_2',
-              Load(),
               lineno=3,
               col_offset=24,
               end_lineno=3,
@@ -196,13 +187,11 @@ Module(
                   Attribute(
                     Name(
                       'placeholder_1',
-                      Load(),
                       lineno=4,
                       col_offset=31,
                       end_lineno=4,
                       end_col_offset=42),
                     'items',
-                    Load(),
                     lineno=4,
                     col_offset=31,
                     end_lineno=4,
@@ -223,7 +212,6 @@ Module(
                   end_col_offset=18),
                 Name(
                   'placeholder_3',
-                  Load(),
                   lineno=5,
                   col_offset=22,
                   end_lineno=5,

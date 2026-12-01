@@ -95,7 +95,6 @@ Module(
           BinOp(
             Name(
               'EXPECTED_BAKE_TIME',
-              Load(),
               lineno=22,
               col_offset=11,
               end_lineno=22,
@@ -103,7 +102,6 @@ Module(
             Sub(),
             Name(
               'elapsed_bake_time',
-              Load(),
               lineno=22,
               col_offset=32,
               end_lineno=22,
@@ -147,7 +145,6 @@ Module(
           BinOp(
             Name(
               'number_of_layers',
-              Load(),
               lineno=35,
               col_offset=11,
               end_lineno=35,
@@ -155,7 +152,6 @@ Module(
             Mult(),
             Name(
               'PREPARATION_TIME',
-              Load(),
               lineno=35,
               col_offset=30,
               end_lineno=35,
@@ -206,7 +202,6 @@ Module(
             Call(
               Name(
                 'preparation_time_in_minutes',
-                Load(),
                 lineno=50,
                 col_offset=11,
                 end_lineno=50,
@@ -214,7 +209,6 @@ Module(
               [
                 Name(
                   'number_of_layers',
-                  Load(),
                   lineno=50,
                   col_offset=39,
                   end_lineno=50,
@@ -226,7 +220,6 @@ Module(
             Add(),
             Name(
               'elapsed_bake_time',
-              Load(),
               lineno=50,
               col_offset=59,
               end_lineno=50,
@@ -302,7 +295,6 @@ Module(
           BinOp(
             Name(
               'placeholder_0',
-              Load(),
               lineno=22,
               col_offset=11,
               end_lineno=22,
@@ -310,7 +302,6 @@ Module(
             Sub(),
             Name(
               'placeholder_3',
-              Load(),
               lineno=22,
               col_offset=32,
               end_lineno=22,
@@ -343,7 +334,6 @@ Module(
           BinOp(
             Name(
               'placeholder_5',
-              Load(),
               lineno=35,
               col_offset=11,
               end_lineno=35,
@@ -351,7 +341,6 @@ Module(
             Mult(),
             Name(
               'placeholder_1',
-              Load(),
               lineno=35,
               col_offset=30,
               end_lineno=35,
@@ -391,7 +380,6 @@ Module(
             Call(
               Name(
                 'placeholder_4',
-                Load(),
                 lineno=50,
                 col_offset=11,
                 end_lineno=50,
@@ -399,7 +387,6 @@ Module(
               [
                 Name(
                   'placeholder_5',
-                  Load(),
                   lineno=50,
                   col_offset=39,
                   end_lineno=50,
@@ -411,7 +398,6 @@ Module(
             Add(),
             Name(
               'placeholder_3',
-              Load(),
               lineno=50,
               col_offset=59,
               end_lineno=50,

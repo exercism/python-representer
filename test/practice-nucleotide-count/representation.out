@@ -64,7 +64,6 @@ Module(
           Call(
             Name(
               '_validate',
-              Load(),
               lineno=5,
               col_offset=4,
               end_lineno=5,
@@ -72,7 +71,6 @@ Module(
             [
               Name(
                 'abbreviation',
-                Load(),
                 lineno=5,
                 col_offset=14,
                 end_lineno=5,
@@ -90,13 +88,11 @@ Module(
             Attribute(
               Name(
                 'strand',
-                Load(),
                 lineno=6,
                 col_offset=11,
                 end_lineno=6,
                 end_col_offset=17),
               'count',
-              Load(),
               lineno=6,
               col_offset=11,
               end_lineno=6,
@@ -104,7 +100,6 @@ Module(
             [
               Name(
                 'abbreviation',
-                Load(),
                 lineno=6,
                 col_offset=24,
                 end_lineno=6,
@@ -137,7 +132,6 @@ Module(
           DictComp(
             Name(
               'abbr',
-              Load(),
               lineno=11,
               col_offset=8,
               end_lineno=11,
@@ -146,13 +140,11 @@ Module(
               Attribute(
                 Name(
                   'strand',
-                  Load(),
                   lineno=11,
                   col_offset=14,
                   end_lineno=11,
                   end_col_offset=20),
                 'count',
-                Load(),
                 lineno=11,
                 col_offset=14,
                 end_lineno=11,
@@ -160,7 +152,6 @@ Module(
               [
                 Name(
                   'abbr',
-                  Load(),
                   lineno=11,
                   col_offset=27,
                   end_lineno=11,
@@ -180,7 +171,6 @@ Module(
                   end_col_offset=16),
                 Name(
                   'NUCLEOTIDES',
-                  Load(),
                   lineno=12,
                   col_offset=20,
                   end_lineno=12,
@@ -215,7 +205,6 @@ Module(
           Compare(
             Name(
               'abbreviation',
-              Load(),
               lineno=17,
               col_offset=7,
               end_lineno=17,
@@ -225,7 +214,6 @@ Module(
             [
               Name(
                 'NUCLEOTIDES',
-                Load(),
                 lineno=17,
                 col_offset=27,
                 end_lineno=17,
@@ -239,7 +227,6 @@ Module(
               Call(
                 Name(
                   'ValueError',
-                  Load(),
                   lineno=18,
                   col_offset=14,
                   end_lineno=18,
@@ -250,7 +237,6 @@ Module(
                       FormattedValue(
                         Name(
                           'abbreviation',
-                          Load(),
                           lineno=18,
                           col_offset=28,
                           end_lineno=18,
@@ -332,7 +318,6 @@ Module(
           Call(
             Name(
               '_validate',
-              Load(),
               lineno=5,
               col_offset=4,
               end_lineno=5,
@@ -340,7 +325,6 @@ Module(
             [
               Name(
                 'placeholder_3',
-                Load(),
                 lineno=5,
                 col_offset=14,
                 end_lineno=5,
@@ -358,13 +342,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_2',
-                Load(),
                 lineno=6,
                 col_offset=11,
                 end_lineno=6,
                 end_col_offset=17),
               'placeholder_1',
-              Load(),
               lineno=6,
               col_offset=11,
               end_lineno=6,
@@ -372,7 +354,6 @@ Module(
             [
               Name(
                 'placeholder_3',
-                Load(),
                 lineno=6,
                 col_offset=24,
                 end_lineno=6,
@@ -405,7 +386,6 @@ Module(
           DictComp(
             Name(
               'placeholder_5',
-              Load(),
               lineno=11,
               col_offset=8,
               end_lineno=11,
@@ -414,13 +394,11 @@ Module(
               Attribute(
                 Name(
                   'placeholder_2',
-                  Load(),
                   lineno=11,
                   col_offset=14,
                   end_lineno=11,
                   end_col_offset=20),
                 'placeholder_1',
-                Load(),
                 lineno=11,
                 col_offset=14,
                 end_lineno=11,
@@ -428,7 +406,6 @@ Module(
               [
                 Name(
                   'placeholder_5',
-                  Load(),
                   lineno=11,
                   col_offset=27,
                   end_lineno=11,
@@ -448,7 +425,6 @@ Module(
                   end_col_offset=16),
                 Name(
                   'placeholder_0',
-                  Load(),
                   lineno=12,
                   col_offset=20,
                   end_lineno=12,
@@ -483,7 +459,6 @@ Module(
           Compare(
             Name(
               'placeholder_3',
-              Load(),
               lineno=17,
               col_offset=7,
               end_lineno=17,
@@ -493,7 +468,6 @@ Module(
             [
               Name(
                 'placeholder_0',
-                Load(),
                 lineno=17,
                 col_offset=27,
                 end_lineno=17,
@@ -507,7 +481,6 @@ Module(
               Call(
                 Name(
                   'ValueError',
-                  Load(),
                   lineno=18,
                   col_offset=14,
                   end_lineno=18,
@@ -518,7 +491,6 @@ Module(
                       FormattedValue(
                         Name(
                           'placeholder_3',
-                          Load(),
                           lineno=18,
                           col_offset=28,
                           end_lineno=18,

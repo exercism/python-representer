@@ -46,7 +46,6 @@ Module(
             BinOp(
               Name(
                 'n',
-                Load(),
                 lineno=3,
                 col_offset=10,
                 end_lineno=3,
@@ -67,7 +66,6 @@ Module(
             [
               Name(
                 'number',
-                Load(),
                 lineno=3,
                 col_offset=20,
                 end_lineno=3,
@@ -103,7 +101,6 @@ Module(
         Return(
           Name(
             'n',
-            Load(),
             lineno=5,
             col_offset=11,
             end_lineno=5,
@@ -157,7 +154,6 @@ Module(
             BinOp(
               Name(
                 'placeholder_2',
-                Load(),
                 lineno=3,
                 col_offset=10,
                 end_lineno=3,
@@ -178,7 +174,6 @@ Module(
             [
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=3,
                 col_offset=20,
                 end_lineno=3,
@@ -214,7 +209,6 @@ Module(
         Return(
           Name(
             'placeholder_2',
-            Load(),
             lineno=5,
             col_offset=11,
             end_lineno=5,

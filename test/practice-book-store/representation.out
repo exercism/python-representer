@@ -50,6 +50,7 @@ Module(
           end_lineno=1,
           end_col_offset=31)],
       0,
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -126,7 +127,6 @@ Module(
               Mult(),
               Name(
                 'PER_BOOK',
-                Load(),
                 lineno=5,
                 col_offset=11,
                 end_lineno=5,
@@ -157,7 +157,6 @@ Module(
               Mult(),
               Name(
                 'PER_BOOK',
-                Load(),
                 lineno=6,
                 col_offset=11,
                 end_lineno=6,
@@ -188,7 +187,6 @@ Module(
               Mult(),
               Name(
                 'PER_BOOK',
-                Load(),
                 lineno=7,
                 col_offset=11,
                 end_lineno=7,
@@ -219,7 +217,6 @@ Module(
               Mult(),
               Name(
                 'PER_BOOK',
-                Load(),
                 lineno=8,
                 col_offset=11,
                 end_lineno=8,
@@ -250,7 +247,6 @@ Module(
               Mult(),
               Name(
                 'PER_BOOK',
-                Load(),
                 lineno=9,
                 col_offset=11,
                 end_lineno=9,
@@ -302,7 +298,6 @@ Module(
           Call(
             Name(
               'Counter',
-              Load(),
               lineno=14,
               col_offset=14,
               end_lineno=14,
@@ -310,7 +305,6 @@ Module(
             [
               Name(
                 'basket',
-                Load(),
                 lineno=14,
                 col_offset=22,
                 end_lineno=14,
@@ -336,7 +330,6 @@ Module(
             Call(
               Name(
                 'len',
-                Load(),
                 lineno=15,
                 col_offset=12,
                 end_lineno=15,
@@ -344,7 +337,6 @@ Module(
               [
                 Name(
                   'basket',
-                  Load(),
                   lineno=15,
                   col_offset=16,
                   end_lineno=15,
@@ -356,7 +348,6 @@ Module(
             Mult(),
             Name(
               'PER_BOOK',
-              Load(),
               lineno=15,
               col_offset=26,
               end_lineno=15,
@@ -380,7 +371,6 @@ Module(
           Call(
             Name(
               'range',
-              Load(),
               lineno=16,
               col_offset=16,
               end_lineno=16,
@@ -389,7 +379,6 @@ Module(
               Call(
                 Name(
                   'len',
-                  Load(),
                   lineno=16,
                   col_offset=22,
                   end_lineno=16,
@@ -397,7 +386,6 @@ Module(
                 [
                   Name(
                     'volumes',
-                    Load(),
                     lineno=16,
                     col_offset=26,
                     end_lineno=16,
@@ -441,7 +429,6 @@ Module(
               BinOp(
                 Name(
                   'volumes',
-                  Load(),
                   lineno=17,
                   col_offset=16,
                   end_lineno=17,
@@ -450,7 +437,6 @@ Module(
                 Call(
                   Name(
                     'Counter',
-                    Load(),
                     lineno=17,
                     col_offset=26,
                     end_lineno=17,
@@ -459,7 +445,6 @@ Module(
                     GeneratorExp(
                       Name(
                         'k',
-                        Load(),
                         lineno=17,
                         col_offset=34,
                         end_lineno=17,
@@ -491,13 +476,11 @@ Module(
                             Attribute(
                               Name(
                                 'volumes',
-                                Load(),
                                 lineno=17,
                                 col_offset=48,
                                 end_lineno=17,
                                 end_col_offset=55),
                               'most_common',
-                              Load(),
                               lineno=17,
                               col_offset=48,
                               end_lineno=17,
@@ -505,7 +488,6 @@ Module(
                             [
                               Name(
                                 'size',
-                                Load(),
                                 lineno=17,
                                 col_offset=68,
                                 end_lineno=17,
@@ -544,7 +526,6 @@ Module(
               Call(
                 Name(
                   'sorted',
-                  Load(),
                   lineno=18,
                   col_offset=22,
                   end_lineno=18,
@@ -554,13 +535,11 @@ Module(
                     Attribute(
                       Name(
                         'group',
-                        Load(),
                         lineno=18,
                         col_offset=29,
                         end_lineno=18,
                         end_col_offset=34),
                       'elements',
-                      Load(),
                       lineno=18,
                       col_offset=29,
                       end_lineno=18,
@@ -589,7 +568,6 @@ Module(
               Call(
                 Name(
                   'min',
-                  Load(),
                   lineno=19,
                   col_offset=16,
                   end_lineno=19,
@@ -597,7 +575,6 @@ Module(
                 [
                   Name(
                     'price',
-                    Load(),
                     lineno=19,
                     col_offset=20,
                     end_lineno=19,
@@ -606,19 +583,16 @@ Module(
                     Subscript(
                       Name(
                         'PER_GROUP',
-                        Load(),
                         lineno=19,
                         col_offset=27,
                         end_lineno=19,
                         end_col_offset=36),
                       Name(
                         'size',
-                        Load(),
                         lineno=19,
                         col_offset=37,
                         end_lineno=19,
                         end_col_offset=41),
-                      Load(),
                       lineno=19,
                       col_offset=27,
                       end_lineno=19,
@@ -627,7 +601,6 @@ Module(
                     Call(
                       Name(
                         '_total',
-                        Load(),
                         lineno=19,
                         col_offset=45,
                         end_lineno=19,
@@ -635,7 +608,6 @@ Module(
                       [
                         Name(
                           'group_books',
-                          Load(),
                           lineno=19,
                           col_offset=52,
                           end_lineno=19,
@@ -663,7 +635,6 @@ Module(
         Return(
           Name(
             'price',
-            Load(),
             lineno=20,
             col_offset=11,
             end_lineno=20,
@@ -693,7 +664,6 @@ Module(
             Not(),
             Name(
               'basket',
-              Load(),
               lineno=24,
               col_offset=11,
               end_lineno=24,
@@ -722,7 +692,6 @@ Module(
           Call(
             Name(
               '_total',
-              Load(),
               lineno=26,
               col_offset=11,
               end_lineno=26,
@@ -731,7 +700,6 @@ Module(
               Call(
                 Name(
                   'sorted',
-                  Load(),
                   lineno=26,
                   col_offset=18,
                   end_lineno=26,
@@ -739,7 +707,6 @@ Module(
                 [
                   Name(
                     'basket',
-                    Load(),
                     lineno=26,
                     col_offset=25,
                     end_lineno=26,
@@ -774,6 +741,7 @@ Module(
           col_offset=24,
           end_lineno=1,
           end_col_offset=31)],
+      0,
       0,
       lineno=1,
       col_offset=0,
@@ -851,7 +819,6 @@ Module(
               Mult(),
               Name(
                 'placeholder_0',
-                Load(),
                 lineno=5,
                 col_offset=11,
                 end_lineno=5,
@@ -882,7 +849,6 @@ Module(
               Mult(),
               Name(
                 'placeholder_0',
-                Load(),
                 lineno=6,
                 col_offset=11,
                 end_lineno=6,
@@ -913,7 +879,6 @@ Module(
               Mult(),
               Name(
                 'placeholder_0',
-                Load(),
                 lineno=7,
                 col_offset=11,
                 end_lineno=7,
@@ -944,7 +909,6 @@ Module(
               Mult(),
               Name(
                 'placeholder_0',
-                Load(),
                 lineno=8,
                 col_offset=11,
                 end_lineno=8,
@@ -975,7 +939,6 @@ Module(
               Mult(),
               Name(
                 'placeholder_0',
-                Load(),
                 lineno=9,
                 col_offset=11,
                 end_lineno=9,
@@ -1027,7 +990,6 @@ Module(
           Call(
             Name(
               'Counter',
-              Load(),
               lineno=14,
               col_offset=14,
               end_lineno=14,
@@ -1035,7 +997,6 @@ Module(
             [
               Name(
                 'placeholder_3',
-                Load(),
                 lineno=14,
                 col_offset=22,
                 end_lineno=14,
@@ -1061,7 +1022,6 @@ Module(
             Call(
               Name(
                 'len',
-                Load(),
                 lineno=15,
                 col_offset=12,
                 end_lineno=15,
@@ -1069,7 +1029,6 @@ Module(
               [
                 Name(
                   'placeholder_3',
-                  Load(),
                   lineno=15,
                   col_offset=16,
                   end_lineno=15,
@@ -1081,7 +1040,6 @@ Module(
             Mult(),
             Name(
               'placeholder_0',
-              Load(),
               lineno=15,
               col_offset=26,
               end_lineno=15,
@@ -1105,7 +1063,6 @@ Module(
           Call(
             Name(
               'range',
-              Load(),
               lineno=16,
               col_offset=16,
               end_lineno=16,
@@ -1114,7 +1071,6 @@ Module(
               Call(
                 Name(
                   'len',
-                  Load(),
                   lineno=16,
                   col_offset=22,
                   end_lineno=16,
@@ -1122,7 +1078,6 @@ Module(
                 [
                   Name(
                     'placeholder_4',
-                    Load(),
                     lineno=16,
                     col_offset=26,
                     end_lineno=16,
@@ -1166,7 +1121,6 @@ Module(
               BinOp(
                 Name(
                   'placeholder_4',
-                  Load(),
                   lineno=17,
                   col_offset=16,
                   end_lineno=17,
@@ -1175,7 +1129,6 @@ Module(
                 Call(
                   Name(
                     'Counter',
-                    Load(),
                     lineno=17,
                     col_offset=26,
                     end_lineno=17,
@@ -1184,7 +1137,6 @@ Module(
                     GeneratorExp(
                       Name(
                         'placeholder_8',
-                        Load(),
                         lineno=17,
                         col_offset=34,
                         end_lineno=17,
@@ -1216,13 +1168,11 @@ Module(
                             Attribute(
                               Name(
                                 'placeholder_4',
-                                Load(),
                                 lineno=17,
                                 col_offset=48,
                                 end_lineno=17,
                                 end_col_offset=55),
                               'most_common',
-                              Load(),
                               lineno=17,
                               col_offset=48,
                               end_lineno=17,
@@ -1230,7 +1180,6 @@ Module(
                             [
                               Name(
                                 'placeholder_6',
-                                Load(),
                                 lineno=17,
                                 col_offset=68,
                                 end_lineno=17,
@@ -1269,7 +1218,6 @@ Module(
               Call(
                 Name(
                   'sorted',
-                  Load(),
                   lineno=18,
                   col_offset=22,
                   end_lineno=18,
@@ -1279,13 +1227,11 @@ Module(
                     Attribute(
                       Name(
                         'placeholder_7',
-                        Load(),
                         lineno=18,
                         col_offset=29,
                         end_lineno=18,
                         end_col_offset=34),
                       'elements',
-                      Load(),
                       lineno=18,
                       col_offset=29,
                       end_lineno=18,
@@ -1314,7 +1260,6 @@ Module(
               Call(
                 Name(
                   'min',
-                  Load(),
                   lineno=19,
                   col_offset=16,
                   end_lineno=19,
@@ -1322,7 +1267,6 @@ Module(
                 [
                   Name(
                     'placeholder_5',
-                    Load(),
                     lineno=19,
                     col_offset=20,
                     end_lineno=19,
@@ -1331,19 +1275,16 @@ Module(
                     Subscript(
                       Name(
                         'placeholder_1',
-                        Load(),
                         lineno=19,
                         col_offset=27,
                         end_lineno=19,
                         end_col_offset=36),
                       Name(
                         'placeholder_6',
-                        Load(),
                         lineno=19,
                         col_offset=37,
                         end_lineno=19,
                         end_col_offset=41),
-                      Load(),
                       lineno=19,
                       col_offset=27,
                       end_lineno=19,
@@ -1352,7 +1293,6 @@ Module(
                     Call(
                       Name(
                         'placeholder_2',
-                        Load(),
                         lineno=19,
                         col_offset=45,
                         end_lineno=19,
@@ -1360,7 +1300,6 @@ Module(
                       [
                         Name(
                           'placeholder_10',
-                          Load(),
                           lineno=19,
                           col_offset=52,
                           end_lineno=19,
@@ -1388,7 +1327,6 @@ Module(
         Return(
           Name(
             'placeholder_5',
-            Load(),
             lineno=20,
             col_offset=11,
             end_lineno=20,
@@ -1418,7 +1356,6 @@ Module(
             Not(),
             Name(
               'placeholder_3',
-              Load(),
               lineno=24,
               col_offset=11,
               end_lineno=24,
@@ -1447,7 +1384,6 @@ Module(
           Call(
             Name(
               'placeholder_2',
-              Load(),
               lineno=26,
               col_offset=11,
               end_lineno=26,
@@ -1456,7 +1392,6 @@ Module(
               Call(
                 Name(
                   'sorted',
-                  Load(),
                   lineno=26,
                   col_offset=18,
                   end_lineno=26,
@@ -1464,7 +1399,6 @@ Module(
                 [
                   Name(
                     'placeholder_3',
-                    Load(),
                     lineno=26,
                     col_offset=25,
                     end_lineno=26,

@@ -51,6 +51,7 @@ Module(
           end_lineno=1,
           end_col_offset=34)],
       0,
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -85,7 +86,6 @@ Module(
           Call(
             Name(
               'cycle',
-              Load(),
               lineno=5,
               col_offset=14,
               end_lineno=5,
@@ -94,7 +94,6 @@ Module(
               Call(
                 Name(
                   'chain',
-                  Load(),
                   lineno=5,
                   col_offset=20,
                   end_lineno=5,
@@ -103,7 +102,6 @@ Module(
                   Call(
                     Name(
                       'range',
-                      Load(),
                       lineno=5,
                       col_offset=26,
                       end_lineno=5,
@@ -111,7 +109,6 @@ Module(
                     [
                       Name(
                         'rails',
-                        Load(),
                         lineno=5,
                         col_offset=32,
                         end_lineno=5,
@@ -123,7 +120,6 @@ Module(
                   Call(
                     Name(
                       'range',
-                      Load(),
                       lineno=5,
                       col_offset=40,
                       end_lineno=5,
@@ -132,7 +128,6 @@ Module(
                       BinOp(
                         Name(
                           'rails',
-                          Load(),
                           lineno=5,
                           col_offset=46,
                           end_lineno=5,
@@ -186,7 +181,6 @@ Module(
           Call(
             Name(
               'zip',
-              Load(),
               lineno=6,
               col_offset=11,
               end_lineno=6,
@@ -194,7 +188,6 @@ Module(
             [
               Name(
                 'zig_zag',
-                Load(),
                 lineno=6,
                 col_offset=15,
                 end_lineno=6,
@@ -202,7 +195,6 @@ Module(
               Call(
                 Name(
                   'range',
-                  Load(),
                   lineno=6,
                   col_offset=24,
                   end_lineno=6,
@@ -210,7 +202,6 @@ Module(
                 [
                   Name(
                     'size',
-                    Load(),
                     lineno=6,
                     col_offset=30,
                     end_lineno=6,
@@ -261,7 +252,6 @@ Module(
           Call(
             Name(
               'fence_pattern',
-              Load(),
               lineno=10,
               col_offset=12,
               end_lineno=10,
@@ -269,7 +259,6 @@ Module(
             [
               Name(
                 'rails',
-                Load(),
                 lineno=10,
                 col_offset=26,
                 end_lineno=10,
@@ -277,7 +266,6 @@ Module(
               Call(
                 Name(
                   'len',
-                  Load(),
                   lineno=10,
                   col_offset=33,
                   end_lineno=10,
@@ -285,7 +273,6 @@ Module(
                 [
                   Name(
                     'msg',
-                    Load(),
                     lineno=10,
                     col_offset=37,
                     end_lineno=10,
@@ -312,7 +299,6 @@ Module(
                 end_lineno=11,
                 end_col_offset=13),
               'join',
-              Load(),
               lineno=11,
               col_offset=11,
               end_lineno=11,
@@ -322,19 +308,16 @@ Module(
                 Subscript(
                   Name(
                     'msg',
-                    Load(),
                     lineno=11,
                     col_offset=19,
                     end_lineno=11,
                     end_col_offset=22),
                   Name(
                     'idx',
-                    Load(),
                     lineno=11,
                     col_offset=23,
                     end_lineno=11,
                     end_col_offset=26),
-                  Load(),
                   lineno=11,
                   col_offset=19,
                   end_lineno=11,
@@ -365,7 +348,6 @@ Module(
                     Call(
                       Name(
                         'sorted',
-                        Load(),
                         lineno=11,
                         col_offset=42,
                         end_lineno=11,
@@ -373,7 +355,6 @@ Module(
                       [
                         Name(
                           'fence',
-                          Load(),
                           lineno=11,
                           col_offset=49,
                           end_lineno=11,
@@ -430,7 +411,6 @@ Module(
           Call(
             Name(
               'fence_pattern',
-              Load(),
               lineno=15,
               col_offset=12,
               end_lineno=15,
@@ -438,7 +418,6 @@ Module(
             [
               Name(
                 'rails',
-                Load(),
                 lineno=15,
                 col_offset=26,
                 end_lineno=15,
@@ -446,7 +425,6 @@ Module(
               Call(
                 Name(
                   'len',
-                  Load(),
                   lineno=15,
                   col_offset=33,
                   end_lineno=15,
@@ -454,7 +432,6 @@ Module(
                 [
                   Name(
                     'msg',
-                    Load(),
                     lineno=15,
                     col_offset=37,
                     end_lineno=15,
@@ -483,7 +460,6 @@ Module(
           Call(
             Name(
               'zip',
-              Load(),
               lineno=16,
               col_offset=16,
               end_lineno=16,
@@ -491,7 +467,6 @@ Module(
             [
               Name(
                 'msg',
-                Load(),
                 lineno=16,
                 col_offset=20,
                 end_lineno=16,
@@ -499,7 +474,6 @@ Module(
               Call(
                 Name(
                   'sorted',
-                  Load(),
                   lineno=16,
                   col_offset=25,
                   end_lineno=16,
@@ -507,7 +481,6 @@ Module(
                 [
                   Name(
                     'fence',
-                    Load(),
                     lineno=16,
                     col_offset=32,
                     end_lineno=16,
@@ -534,7 +507,6 @@ Module(
                 end_lineno=17,
                 end_col_offset=13),
               'join',
-              Load(),
               lineno=17,
               col_offset=11,
               end_lineno=17,
@@ -543,7 +515,6 @@ Module(
               GeneratorExp(
                 Name(
                   'char',
-                  Load(),
                   lineno=17,
                   col_offset=19,
                   end_lineno=17,
@@ -574,7 +545,6 @@ Module(
                     Call(
                       Name(
                         'sorted',
-                        Load(),
                         lineno=17,
                         col_offset=39,
                         end_lineno=17,
@@ -582,7 +552,6 @@ Module(
                       [
                         Name(
                           'fence_msg',
-                          Load(),
                           lineno=17,
                           col_offset=46,
                           end_lineno=17,
@@ -604,7 +573,6 @@ Module(
                               Subscript(
                                 Name(
                                   'item',
-                                  Load(),
                                   lineno=17,
                                   col_offset=74,
                                   end_lineno=17,
@@ -615,7 +583,6 @@ Module(
                                   col_offset=79,
                                   end_lineno=17,
                                   end_col_offset=80),
-                                Load(),
                                 lineno=17,
                                 col_offset=74,
                                 end_lineno=17,
@@ -626,7 +593,6 @@ Module(
                                 col_offset=82,
                                 end_lineno=17,
                                 end_col_offset=83),
-                              Load(),
                               lineno=17,
                               col_offset=74,
                               end_lineno=17,
@@ -682,6 +648,7 @@ Module(
           end_lineno=1,
           end_col_offset=34)],
       0,
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -716,7 +683,6 @@ Module(
           Call(
             Name(
               'cycle',
-              Load(),
               lineno=5,
               col_offset=14,
               end_lineno=5,
@@ -725,7 +691,6 @@ Module(
               Call(
                 Name(
                   'chain',
-                  Load(),
                   lineno=5,
                   col_offset=20,
                   end_lineno=5,
@@ -734,7 +699,6 @@ Module(
                   Call(
                     Name(
                       'range',
-                      Load(),
                       lineno=5,
                       col_offset=26,
                       end_lineno=5,
@@ -742,7 +706,6 @@ Module(
                     [
                       Name(
                         'placeholder_1',
-                        Load(),
                         lineno=5,
                         col_offset=32,
                         end_lineno=5,
@@ -754,7 +717,6 @@ Module(
                   Call(
                     Name(
                       'range',
-                      Load(),
                       lineno=5,
                       col_offset=40,
                       end_lineno=5,
@@ -763,7 +725,6 @@ Module(
                       BinOp(
                         Name(
                           'placeholder_1',
-                          Load(),
                           lineno=5,
                           col_offset=46,
                           end_lineno=5,
@@ -817,7 +778,6 @@ Module(
           Call(
             Name(
               'zip',
-              Load(),
               lineno=6,
               col_offset=11,
               end_lineno=6,
@@ -825,7 +785,6 @@ Module(
             [
               Name(
                 'placeholder_3',
-                Load(),
                 lineno=6,
                 col_offset=15,
                 end_lineno=6,
@@ -833,7 +792,6 @@ Module(
               Call(
                 Name(
                   'range',
-                  Load(),
                   lineno=6,
                   col_offset=24,
                   end_lineno=6,
@@ -841,7 +799,6 @@ Module(
                 [
                   Name(
                     'placeholder_2',
-                    Load(),
                     lineno=6,
                     col_offset=30,
                     end_lineno=6,
@@ -892,7 +849,6 @@ Module(
           Call(
             Name(
               'placeholder_0',
-              Load(),
               lineno=10,
               col_offset=12,
               end_lineno=10,
@@ -900,7 +856,6 @@ Module(
             [
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=10,
                 col_offset=26,
                 end_lineno=10,
@@ -908,7 +863,6 @@ Module(
               Call(
                 Name(
                   'len',
-                  Load(),
                   lineno=10,
                   col_offset=33,
                   end_lineno=10,
@@ -916,7 +870,6 @@ Module(
                 [
                   Name(
                     'placeholder_5',
-                    Load(),
                     lineno=10,
                     col_offset=37,
                     end_lineno=10,
@@ -943,7 +896,6 @@ Module(
                 end_lineno=11,
                 end_col_offset=13),
               'join',
-              Load(),
               lineno=11,
               col_offset=11,
               end_lineno=11,
@@ -953,19 +905,16 @@ Module(
                 Subscript(
                   Name(
                     'placeholder_5',
-                    Load(),
                     lineno=11,
                     col_offset=19,
                     end_lineno=11,
                     end_col_offset=22),
                   Name(
                     'placeholder_8',
-                    Load(),
                     lineno=11,
                     col_offset=23,
                     end_lineno=11,
                     end_col_offset=26),
-                  Load(),
                   lineno=11,
                   col_offset=19,
                   end_lineno=11,
@@ -996,7 +945,6 @@ Module(
                     Call(
                       Name(
                         'sorted',
-                        Load(),
                         lineno=11,
                         col_offset=42,
                         end_lineno=11,
@@ -1004,7 +952,6 @@ Module(
                       [
                         Name(
                           'placeholder_6',
-                          Load(),
                           lineno=11,
                           col_offset=49,
                           end_lineno=11,
@@ -1061,7 +1008,6 @@ Module(
           Call(
             Name(
               'placeholder_0',
-              Load(),
               lineno=15,
               col_offset=12,
               end_lineno=15,
@@ -1069,7 +1015,6 @@ Module(
             [
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=15,
                 col_offset=26,
                 end_lineno=15,
@@ -1077,7 +1022,6 @@ Module(
               Call(
                 Name(
                   'len',
-                  Load(),
                   lineno=15,
                   col_offset=33,
                   end_lineno=15,
@@ -1085,7 +1029,6 @@ Module(
                 [
                   Name(
                     'placeholder_5',
-                    Load(),
                     lineno=15,
                     col_offset=37,
                     end_lineno=15,
@@ -1114,7 +1057,6 @@ Module(
           Call(
             Name(
               'zip',
-              Load(),
               lineno=16,
               col_offset=16,
               end_lineno=16,
@@ -1122,7 +1064,6 @@ Module(
             [
               Name(
                 'placeholder_5',
-                Load(),
                 lineno=16,
                 col_offset=20,
                 end_lineno=16,
@@ -1130,7 +1071,6 @@ Module(
               Call(
                 Name(
                   'sorted',
-                  Load(),
                   lineno=16,
                   col_offset=25,
                   end_lineno=16,
@@ -1138,7 +1078,6 @@ Module(
                 [
                   Name(
                     'placeholder_6',
-                    Load(),
                     lineno=16,
                     col_offset=32,
                     end_lineno=16,
@@ -1165,7 +1104,6 @@ Module(
                 end_lineno=17,
                 end_col_offset=13),
               'join',
-              Load(),
               lineno=17,
               col_offset=11,
               end_lineno=17,
@@ -1174,7 +1112,6 @@ Module(
               GeneratorExp(
                 Name(
                   'placeholder_11',
-                  Load(),
                   lineno=17,
                   col_offset=19,
                   end_lineno=17,
@@ -1205,7 +1142,6 @@ Module(
                     Call(
                       Name(
                         'sorted',
-                        Load(),
                         lineno=17,
                         col_offset=39,
                         end_lineno=17,
@@ -1213,7 +1149,6 @@ Module(
                       [
                         Name(
                           'placeholder_10',
-                          Load(),
                           lineno=17,
                           col_offset=46,
                           end_lineno=17,
@@ -1235,7 +1170,6 @@ Module(
                               Subscript(
                                 Name(
                                   'placeholder_13',
-                                  Load(),
                                   lineno=17,
                                   col_offset=74,
                                   end_lineno=17,
@@ -1246,7 +1180,6 @@ Module(
                                   col_offset=79,
                                   end_lineno=17,
                                   end_col_offset=80),
-                                Load(),
                                 lineno=17,
                                 col_offset=74,
                                 end_lineno=17,
@@ -1257,7 +1190,6 @@ Module(
                                 col_offset=82,
                                 end_lineno=17,
                                 end_col_offset=83),
-                              Load(),
                               lineno=17,
                               col_offset=74,
                               end_lineno=17,

@@ -39,6 +39,7 @@ Module(
           end_lineno=1,
           end_col_offset=51)],
       0,
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -55,7 +56,6 @@ Module(
       Call(
         Name(
           'len',
-          Load(),
           lineno=4,
           col_offset=12,
           end_lineno=4,
@@ -63,7 +63,6 @@ Module(
         [
           Name(
             'ascii_lowercase',
-            Load(),
             lineno=4,
             col_offset=16,
             end_lineno=4,
@@ -123,7 +122,6 @@ Module(
             end_col_offset=12),
           Name(
             'message',
-            Load(),
             lineno=9,
             col_offset=16,
             end_lineno=9,
@@ -133,7 +131,6 @@ Module(
               Compare(
                 Name(
                   'char',
-                  Load(),
                   lineno=10,
                   col_offset=11,
                   end_lineno=10,
@@ -143,7 +140,6 @@ Module(
                 [
                   Name(
                     'ascii_lowercase',
-                    Load(),
                     lineno=10,
                     col_offset=19,
                     end_lineno=10,
@@ -165,7 +161,6 @@ Module(
                   Subscript(
                     Name(
                       'ascii_lowercase',
-                      Load(),
                       lineno=11,
                       col_offset=19,
                       end_lineno=11,
@@ -176,13 +171,11 @@ Module(
                           Attribute(
                             Name(
                               'ascii_lowercase',
-                              Load(),
                               lineno=11,
                               col_offset=36,
                               end_lineno=11,
                               end_col_offset=51),
                             'index',
-                            Load(),
                             lineno=11,
                             col_offset=36,
                             end_lineno=11,
@@ -190,7 +183,6 @@ Module(
                           [
                             Name(
                               'char',
-                              Load(),
                               lineno=11,
                               col_offset=58,
                               end_lineno=11,
@@ -202,7 +194,6 @@ Module(
                         Add(),
                         Name(
                           'key',
-                          Load(),
                           lineno=11,
                           col_offset=66,
                           end_lineno=11,
@@ -214,7 +205,6 @@ Module(
                       Mod(),
                       Name(
                         'ALPHA_LEN',
-                        Load(),
                         lineno=11,
                         col_offset=73,
                         end_lineno=11,
@@ -223,7 +213,6 @@ Module(
                       col_offset=35,
                       end_lineno=11,
                       end_col_offset=82),
-                    Load(),
                     lineno=11,
                     col_offset=19,
                     end_lineno=11,
@@ -237,7 +226,6 @@ Module(
                   Compare(
                     Name(
                       'char',
-                      Load(),
                       lineno=12,
                       col_offset=13,
                       end_lineno=12,
@@ -247,7 +235,6 @@ Module(
                     [
                       Name(
                         'ascii_uppercase',
-                        Load(),
                         lineno=12,
                         col_offset=21,
                         end_lineno=12,
@@ -269,7 +256,6 @@ Module(
                       Subscript(
                         Name(
                           'ascii_uppercase',
-                          Load(),
                           lineno=13,
                           col_offset=19,
                           end_lineno=13,
@@ -280,13 +266,11 @@ Module(
                               Attribute(
                                 Name(
                                   'ascii_uppercase',
-                                  Load(),
                                   lineno=13,
                                   col_offset=36,
                                   end_lineno=13,
                                   end_col_offset=51),
                                 'index',
-                                Load(),
                                 lineno=13,
                                 col_offset=36,
                                 end_lineno=13,
@@ -294,7 +278,6 @@ Module(
                               [
                                 Name(
                                   'char',
-                                  Load(),
                                   lineno=13,
                                   col_offset=58,
                                   end_lineno=13,
@@ -306,7 +289,6 @@ Module(
                             Add(),
                             Name(
                               'key',
-                              Load(),
                               lineno=13,
                               col_offset=66,
                               end_lineno=13,
@@ -318,7 +300,6 @@ Module(
                           Mod(),
                           Name(
                             'ALPHA_LEN',
-                            Load(),
                             lineno=13,
                             col_offset=73,
                             end_lineno=13,
@@ -327,7 +308,6 @@ Module(
                           col_offset=35,
                           end_lineno=13,
                           end_col_offset=82),
-                        Load(),
                         lineno=13,
                         col_offset=19,
                         end_lineno=13,
@@ -355,7 +335,6 @@ Module(
               Add(),
               Name(
                 'char',
-                Load(),
                 lineno=14,
                 col_offset=25,
                 end_lineno=14,
@@ -371,7 +350,6 @@ Module(
         Return(
           Name(
             'coded_message',
-            Load(),
             lineno=15,
             col_offset=11,
             end_lineno=15,
@@ -405,6 +383,7 @@ Module(
           end_lineno=1,
           end_col_offset=51)],
       0,
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -421,7 +400,6 @@ Module(
       Call(
         Name(
           'len',
-          Load(),
           lineno=4,
           col_offset=12,
           end_lineno=4,
@@ -429,7 +407,6 @@ Module(
         [
           Name(
             'ascii_lowercase',
-            Load(),
             lineno=4,
             col_offset=16,
             end_lineno=4,
@@ -489,7 +466,6 @@ Module(
             end_col_offset=12),
           Name(
             'placeholder_2',
-            Load(),
             lineno=9,
             col_offset=16,
             end_lineno=9,
@@ -499,7 +475,6 @@ Module(
               Compare(
                 Name(
                   'placeholder_5',
-                  Load(),
                   lineno=10,
                   col_offset=11,
                   end_lineno=10,
@@ -509,7 +484,6 @@ Module(
                 [
                   Name(
                     'ascii_lowercase',
-                    Load(),
                     lineno=10,
                     col_offset=19,
                     end_lineno=10,
@@ -531,7 +505,6 @@ Module(
                   Subscript(
                     Name(
                       'ascii_lowercase',
-                      Load(),
                       lineno=11,
                       col_offset=19,
                       end_lineno=11,
@@ -542,13 +515,11 @@ Module(
                           Attribute(
                             Name(
                               'ascii_lowercase',
-                              Load(),
                               lineno=11,
                               col_offset=36,
                               end_lineno=11,
                               end_col_offset=51),
                             'index',
-                            Load(),
                             lineno=11,
                             col_offset=36,
                             end_lineno=11,
@@ -556,7 +527,6 @@ Module(
                           [
                             Name(
                               'placeholder_5',
-                              Load(),
                               lineno=11,
                               col_offset=58,
                               end_lineno=11,
@@ -568,7 +538,6 @@ Module(
                         Add(),
                         Name(
                           'placeholder_3',
-                          Load(),
                           lineno=11,
                           col_offset=66,
                           end_lineno=11,
@@ -580,7 +549,6 @@ Module(
                       Mod(),
                       Name(
                         'placeholder_0',
-                        Load(),
                         lineno=11,
                         col_offset=73,
                         end_lineno=11,
@@ -589,7 +557,6 @@ Module(
                       col_offset=35,
                       end_lineno=11,
                       end_col_offset=82),
-                    Load(),
                     lineno=11,
                     col_offset=19,
                     end_lineno=11,
@@ -603,7 +570,6 @@ Module(
                   Compare(
                     Name(
                       'placeholder_5',
-                      Load(),
                       lineno=12,
                       col_offset=13,
                       end_lineno=12,
@@ -613,7 +579,6 @@ Module(
                     [
                       Name(
                         'ascii_uppercase',
-                        Load(),
                         lineno=12,
                         col_offset=21,
                         end_lineno=12,
@@ -635,7 +600,6 @@ Module(
                       Subscript(
                         Name(
                           'ascii_uppercase',
-                          Load(),
                           lineno=13,
                           col_offset=19,
                           end_lineno=13,
@@ -646,13 +610,11 @@ Module(
                               Attribute(
                                 Name(
                                   'ascii_uppercase',
-                                  Load(),
                                   lineno=13,
                                   col_offset=36,
                                   end_lineno=13,
                                   end_col_offset=51),
                                 'index',
-                                Load(),
                                 lineno=13,
                                 col_offset=36,
                                 end_lineno=13,
@@ -660,7 +622,6 @@ Module(
                               [
                                 Name(
                                   'placeholder_5',
-                                  Load(),
                                   lineno=13,
                                   col_offset=58,
                                   end_lineno=13,
@@ -672,7 +633,6 @@ Module(
                             Add(),
                             Name(
                               'placeholder_3',
-                              Load(),
                               lineno=13,
                               col_offset=66,
                               end_lineno=13,
@@ -684,7 +644,6 @@ Module(
                           Mod(),
                           Name(
                             'placeholder_0',
-                            Load(),
                             lineno=13,
                             col_offset=73,
                             end_lineno=13,
@@ -693,7 +652,6 @@ Module(
                           col_offset=35,
                           end_lineno=13,
                           end_col_offset=82),
-                        Load(),
                         lineno=13,
                         col_offset=19,
                         end_lineno=13,
@@ -721,7 +679,6 @@ Module(
               Add(),
               Name(
                 'placeholder_5',
-                Load(),
                 lineno=14,
                 col_offset=25,
                 end_lineno=14,
@@ -737,7 +694,6 @@ Module(
         Return(
           Name(
             'placeholder_4',
-            Load(),
             lineno=15,
             col_offset=11,
             end_lineno=15,

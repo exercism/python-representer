@@ -33,7 +33,6 @@ Module(
           Compare(
             Name(
               'number',
-              Load(),
               lineno=2,
               col_offset=7,
               end_lineno=2,
@@ -56,7 +55,6 @@ Module(
               Call(
                 Name(
                   'ValueError',
-                  Load(),
                   lineno=3,
                   col_offset=14,
                   end_lineno=3,
@@ -81,7 +79,6 @@ Module(
               Compare(
                 Name(
                   'number',
-                  Load(),
                   lineno=4,
                   col_offset=9,
                   end_lineno=4,
@@ -104,7 +101,6 @@ Module(
                   Call(
                     Name(
                       'ValueError',
-                      Load(),
                       lineno=5,
                       col_offset=14,
                       end_lineno=5,
@@ -129,7 +125,6 @@ Module(
                   Compare(
                     Name(
                       'number',
-                      Load(),
                       lineno=6,
                       col_offset=9,
                       end_lineno=6,
@@ -152,7 +147,6 @@ Module(
                       Call(
                         Name(
                           'ValueError',
-                          Load(),
                           lineno=7,
                           col_offset=14,
                           end_lineno=7,
@@ -196,7 +190,6 @@ Module(
             BinOp(
               Name(
                 'number',
-                Load(),
                 lineno=9,
                 col_offset=17,
                 end_lineno=9,
@@ -288,7 +281,6 @@ Module(
           Compare(
             Name(
               'placeholder_1',
-              Load(),
               lineno=2,
               col_offset=7,
               end_lineno=2,
@@ -311,7 +303,6 @@ Module(
               Call(
                 Name(
                   'ValueError',
-                  Load(),
                   lineno=3,
                   col_offset=14,
                   end_lineno=3,
@@ -336,7 +327,6 @@ Module(
               Compare(
                 Name(
                   'placeholder_1',
-                  Load(),
                   lineno=4,
                   col_offset=9,
                   end_lineno=4,
@@ -359,7 +349,6 @@ Module(
                   Call(
                     Name(
                       'ValueError',
-                      Load(),
                       lineno=5,
                       col_offset=14,
                       end_lineno=5,
@@ -384,7 +373,6 @@ Module(
                   Compare(
                     Name(
                       'placeholder_1',
-                      Load(),
                       lineno=6,
                       col_offset=9,
                       end_lineno=6,
@@ -407,7 +395,6 @@ Module(
                       Call(
                         Name(
                           'ValueError',
-                          Load(),
                           lineno=7,
                           col_offset=14,
                           end_lineno=7,
@@ -451,7 +438,6 @@ Module(
             BinOp(
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=9,
                 col_offset=17,
                 end_lineno=9,

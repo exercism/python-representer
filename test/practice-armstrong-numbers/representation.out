@@ -32,7 +32,6 @@ Module(
             Call(
               Name(
                 'sum',
-                Load(),
                 lineno=2,
                 col_offset=11,
                 end_lineno=2,
@@ -42,7 +41,6 @@ Module(
                   Call(
                     Name(
                       'pow',
-                      Load(),
                       lineno=2,
                       col_offset=15,
                       end_lineno=2,
@@ -51,7 +49,6 @@ Module(
                       Call(
                         Name(
                           'int',
-                          Load(),
                           lineno=2,
                           col_offset=19,
                           end_lineno=2,
@@ -59,7 +56,6 @@ Module(
                         [
                           Name(
                             'digit',
-                            Load(),
                             lineno=2,
                             col_offset=23,
                             end_lineno=2,
@@ -71,7 +67,6 @@ Module(
                       Call(
                         Name(
                           'len',
-                          Load(),
                           lineno=2,
                           col_offset=31,
                           end_lineno=2,
@@ -80,7 +75,6 @@ Module(
                           Call(
                             Name(
                               'str',
-                              Load(),
                               lineno=2,
                               col_offset=35,
                               end_lineno=2,
@@ -88,7 +82,6 @@ Module(
                             [
                               Name(
                                 'number',
-                                Load(),
                                 lineno=2,
                                 col_offset=39,
                                 end_lineno=2,
@@ -117,7 +110,6 @@ Module(
                       Call(
                         Name(
                           'str',
-                          Load(),
                           lineno=2,
                           col_offset=62,
                           end_lineno=2,
@@ -125,7 +117,6 @@ Module(
                         [
                           Name(
                             'number',
-                            Load(),
                             lineno=2,
                             col_offset=66,
                             end_lineno=2,
@@ -149,7 +140,6 @@ Module(
             [
               Name(
                 'number',
-                Load(),
                 lineno=2,
                 col_offset=78,
                 end_lineno=2,
@@ -188,7 +178,6 @@ Module(
             Call(
               Name(
                 'sum',
-                Load(),
                 lineno=2,
                 col_offset=11,
                 end_lineno=2,
@@ -198,7 +187,6 @@ Module(
                   Call(
                     Name(
                       'pow',
-                      Load(),
                       lineno=2,
                       col_offset=15,
                       end_lineno=2,
@@ -207,7 +195,6 @@ Module(
                       Call(
                         Name(
                           'int',
-                          Load(),
                           lineno=2,
                           col_offset=19,
                           end_lineno=2,
@@ -215,7 +202,6 @@ Module(
                         [
                           Name(
                             'placeholder_2',
-                            Load(),
                             lineno=2,
                             col_offset=23,
                             end_lineno=2,
@@ -227,7 +213,6 @@ Module(
                       Call(
                         Name(
                           'len',
-                          Load(),
                           lineno=2,
                           col_offset=31,
                           end_lineno=2,
@@ -236,7 +221,6 @@ Module(
                           Call(
                             Name(
                               'str',
-                              Load(),
                               lineno=2,
                               col_offset=35,
                               end_lineno=2,
@@ -244,7 +228,6 @@ Module(
                             [
                               Name(
                                 'placeholder_1',
-                                Load(),
                                 lineno=2,
                                 col_offset=39,
                                 end_lineno=2,
@@ -273,7 +256,6 @@ Module(
                       Call(
                         Name(
                           'str',
-                          Load(),
                           lineno=2,
                           col_offset=62,
                           end_lineno=2,
@@ -281,7 +263,6 @@ Module(
                         [
                           Name(
                             'placeholder_1',
-                            Load(),
                             lineno=2,
                             col_offset=66,
                             end_lineno=2,
@@ -305,7 +286,6 @@ Module(
             [
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=2,
                 col_offset=78,
                 end_lineno=2,

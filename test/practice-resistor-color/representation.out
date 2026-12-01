@@ -96,7 +96,6 @@ Module(
             col_offset=4,
             end_lineno=11,
             end_col_offset=11)],
-        Load(),
         lineno=1,
         col_offset=9,
         end_lineno=12,
@@ -122,13 +121,11 @@ Module(
             Attribute(
               Name(
                 'COLORS',
-                Load(),
                 lineno=16,
                 col_offset=11,
                 end_lineno=16,
                 end_col_offset=17),
               'index',
-              Load(),
               lineno=16,
               col_offset=11,
               end_lineno=16,
@@ -136,7 +133,6 @@ Module(
             [
               Name(
                 'color',
-                Load(),
                 lineno=16,
                 col_offset=24,
                 end_lineno=16,
@@ -160,7 +156,6 @@ Module(
         Return(
           Name(
             'COLORS',
-            Load(),
             lineno=20,
             col_offset=11,
             end_lineno=20,
@@ -249,7 +244,6 @@ Module(
             col_offset=4,
             end_lineno=11,
             end_col_offset=11)],
-        Load(),
         lineno=1,
         col_offset=9,
         end_lineno=12,
@@ -275,13 +269,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_0',
-                Load(),
                 lineno=16,
                 col_offset=11,
                 end_lineno=16,
                 end_col_offset=17),
               'index',
-              Load(),
               lineno=16,
               col_offset=11,
               end_lineno=16,
@@ -289,7 +281,6 @@ Module(
             [
               Name(
                 'placeholder_2',
-                Load(),
                 lineno=16,
                 col_offset=24,
                 end_lineno=16,
@@ -313,7 +304,6 @@ Module(
         Return(
           Name(
             'placeholder_0',
-            Load(),
             lineno=20,
             col_offset=11,
             end_lineno=20,

@@ -29,7 +29,6 @@ Module(
                 BinOp(
                   Name(
                     'year',
-                    Load(),
                     lineno=2,
                     col_offset=11,
                     end_lineno=2,
@@ -65,7 +64,6 @@ Module(
                     BinOp(
                       Name(
                         'year',
-                        Load(),
                         lineno=2,
                         col_offset=30,
                         end_lineno=2,
@@ -98,7 +96,6 @@ Module(
                     BinOp(
                       Name(
                         'year',
-                        Load(),
                         lineno=2,
                         col_offset=49,
                         end_lineno=2,
@@ -168,7 +165,6 @@ Module(
                 BinOp(
                   Name(
                     'placeholder_1',
-                    Load(),
                     lineno=2,
                     col_offset=11,
                     end_lineno=2,
@@ -204,7 +200,6 @@ Module(
                     BinOp(
                       Name(
                         'placeholder_1',
-                        Load(),
                         lineno=2,
                         col_offset=30,
                         end_lineno=2,
@@ -237,7 +232,6 @@ Module(
                     BinOp(
                       Name(
                         'placeholder_1',
-                        Load(),
                         lineno=2,
                         col_offset=49,
                         end_lineno=2,
