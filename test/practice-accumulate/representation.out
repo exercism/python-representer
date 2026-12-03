@@ -38,8 +38,6 @@ Module(
               end_lineno=5,
               end_col_offset=12)],
           List(
-            [],
-            Load(),
             lineno=5,
             col_offset=15,
             end_lineno=5,
@@ -58,7 +56,6 @@ Module(
             end_col_offset=15),
           Name(
             'collection',
-            Load(),
             lineno=6,
             col_offset=19,
             end_lineno=6,
@@ -69,13 +66,11 @@ Module(
                 Attribute(
                   Name(
                     'response',
-                    Load(),
                     lineno=7,
                     col_offset=8,
                     end_lineno=7,
                     end_col_offset=16),
                   'append',
-                  Load(),
                   lineno=7,
                   col_offset=8,
                   end_lineno=7,
@@ -84,7 +79,6 @@ Module(
                   Call(
                     Name(
                       'operation',
-                      Load(),
                       lineno=7,
                       col_offset=24,
                       end_lineno=7,
@@ -92,7 +86,6 @@ Module(
                     [
                       Name(
                         'element',
-                        Load(),
                         lineno=7,
                         col_offset=34,
                         end_lineno=7,
@@ -116,7 +109,6 @@ Module(
         Return(
           Name(
             'response',
-            Load(),
             lineno=8,
             col_offset=11,
             end_lineno=8,
@@ -162,8 +154,6 @@ Module(
               end_lineno=5,
               end_col_offset=12)],
           List(
-            [],
-            Load(),
             lineno=5,
             col_offset=15,
             end_lineno=5,
@@ -182,7 +172,6 @@ Module(
             end_col_offset=15),
           Name(
             'placeholder_1',
-            Load(),
             lineno=6,
             col_offset=19,
             end_lineno=6,
@@ -193,13 +182,11 @@ Module(
                 Attribute(
                   Name(
                     'placeholder_3',
-                    Load(),
                     lineno=7,
                     col_offset=8,
                     end_lineno=7,
                     end_col_offset=16),
                   'append',
-                  Load(),
                   lineno=7,
                   col_offset=8,
                   end_lineno=7,
@@ -208,7 +195,6 @@ Module(
                   Call(
                     Name(
                       'placeholder_2',
-                      Load(),
                       lineno=7,
                       col_offset=24,
                       end_lineno=7,
@@ -216,7 +202,6 @@ Module(
                     [
                       Name(
                         'placeholder_4',
-                        Load(),
                         lineno=7,
                         col_offset=34,
                         end_lineno=7,
@@ -240,7 +225,6 @@ Module(
         Return(
           Name(
             'placeholder_3',
-            Load(),
             lineno=8,
             col_offset=11,
             end_lineno=8,

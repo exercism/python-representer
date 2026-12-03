@@ -36,7 +36,6 @@ Module(
           Compare(
             Name(
               'number',
-              Load(),
               lineno=2,
               col_offset=7,
               end_lineno=2,
@@ -59,7 +58,6 @@ Module(
               Call(
                 Name(
                   'ValueError',
-                  Load(),
                   lineno=3,
                   col_offset=14,
                   end_lineno=3,
@@ -106,7 +104,6 @@ Module(
           Compare(
             Name(
               'number',
-              Load(),
               lineno=6,
               col_offset=10,
               end_lineno=6,
@@ -129,7 +126,6 @@ Module(
               Call(
                 Name(
                   'is_odd',
-                  Load(),
                   lineno=7,
                   col_offset=11,
                   end_lineno=7,
@@ -137,7 +133,6 @@ Module(
                 [
                   Name(
                     'number',
-                    Load(),
                     lineno=7,
                     col_offset=18,
                     end_lineno=7,
@@ -160,7 +155,6 @@ Module(
                     BinOp(
                       Name(
                         'number',
-                        Load(),
                         lineno=8,
                         col_offset=21,
                         end_lineno=8,
@@ -204,7 +198,6 @@ Module(
                   BinOp(
                     Name(
                       'number',
-                      Load(),
                       lineno=10,
                       col_offset=21,
                       end_lineno=10,
@@ -254,7 +247,6 @@ Module(
         Return(
           Name(
             'step_count',
-            Load(),
             lineno=13,
             col_offset=11,
             end_lineno=13,
@@ -284,7 +276,6 @@ Module(
             BinOp(
               Name(
                 'number',
-                Load(),
                 lineno=17,
                 col_offset=11,
                 end_lineno=17,
@@ -342,7 +333,6 @@ Module(
           Compare(
             Name(
               'placeholder_1',
-              Load(),
               lineno=2,
               col_offset=7,
               end_lineno=2,
@@ -365,7 +355,6 @@ Module(
               Call(
                 Name(
                   'ValueError',
-                  Load(),
                   lineno=3,
                   col_offset=14,
                   end_lineno=3,
@@ -412,7 +401,6 @@ Module(
           Compare(
             Name(
               'placeholder_1',
-              Load(),
               lineno=6,
               col_offset=10,
               end_lineno=6,
@@ -435,7 +423,6 @@ Module(
               Call(
                 Name(
                   'is_odd',
-                  Load(),
                   lineno=7,
                   col_offset=11,
                   end_lineno=7,
@@ -443,7 +430,6 @@ Module(
                 [
                   Name(
                     'placeholder_1',
-                    Load(),
                     lineno=7,
                     col_offset=18,
                     end_lineno=7,
@@ -466,7 +452,6 @@ Module(
                     BinOp(
                       Name(
                         'placeholder_1',
-                        Load(),
                         lineno=8,
                         col_offset=21,
                         end_lineno=8,
@@ -510,7 +495,6 @@ Module(
                   BinOp(
                     Name(
                       'placeholder_1',
-                      Load(),
                       lineno=10,
                       col_offset=21,
                       end_lineno=10,
@@ -560,7 +544,6 @@ Module(
         Return(
           Name(
             'placeholder_2',
-            Load(),
             lineno=13,
             col_offset=11,
             end_lineno=13,
@@ -590,7 +573,6 @@ Module(
             BinOp(
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=17,
                 col_offset=11,
                 end_lineno=17,

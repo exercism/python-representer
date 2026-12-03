@@ -60,13 +60,11 @@ Module(
             Attribute(
               Name(
                 'essay_title',
-                Load(),
                 lineno=11,
                 col_offset=11,
                 end_lineno=11,
                 end_col_offset=22),
               'title',
-              Load(),
               lineno=11,
               col_offset=11,
               end_lineno=11,
@@ -111,13 +109,11 @@ Module(
             Attribute(
               Name(
                 'sentence',
-                Load(),
                 lineno=21,
                 col_offset=11,
                 end_lineno=21,
                 end_col_offset=19),
               'endswith',
-              Load(),
               lineno=21,
               col_offset=11,
               end_lineno=21,
@@ -177,13 +173,11 @@ Module(
             Attribute(
               Name(
                 'sentence',
-                Load(),
                 lineno=31,
                 col_offset=21,
                 end_lineno=31,
                 end_col_offset=29),
               'strip',
-              Load(),
               lineno=31,
               col_offset=21,
               end_lineno=31,
@@ -199,7 +193,6 @@ Module(
         Return(
           Name(
             'clean_sentence',
-            Load(),
             lineno=32,
             col_offset=11,
             end_lineno=32,
@@ -260,13 +253,11 @@ Module(
             Attribute(
               Name(
                 'sentence',
-                Load(),
                 lineno=44,
                 col_offset=22,
                 end_lineno=44,
                 end_col_offset=30),
               'replace',
-              Load(),
               lineno=44,
               col_offset=22,
               end_lineno=44,
@@ -274,14 +265,12 @@ Module(
             [
               Name(
                 'old_word',
-                Load(),
                 lineno=44,
                 col_offset=39,
                 end_lineno=44,
                 end_col_offset=47),
               Name(
                 'new_word',
-                Load(),
                 lineno=44,
                 col_offset=49,
                 end_lineno=44,
@@ -297,7 +286,6 @@ Module(
         Return(
           Name(
             'better_sentence',
-            Load(),
             lineno=45,
             col_offset=11,
             end_lineno=45,
@@ -332,13 +320,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=11,
                 col_offset=11,
                 end_lineno=11,
                 end_col_offset=22),
               'title',
-              Load(),
               lineno=11,
               col_offset=11,
               end_lineno=11,
@@ -372,13 +358,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_3',
-                Load(),
                 lineno=21,
                 col_offset=11,
                 end_lineno=21,
                 end_col_offset=19),
               'endswith',
-              Load(),
               lineno=21,
               col_offset=11,
               end_lineno=21,
@@ -427,13 +411,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_3',
-                Load(),
                 lineno=31,
                 col_offset=21,
                 end_lineno=31,
                 end_col_offset=29),
               'strip',
-              Load(),
               lineno=31,
               col_offset=21,
               end_lineno=31,
@@ -449,7 +431,6 @@ Module(
         Return(
           Name(
             'placeholder_5',
-            Load(),
             lineno=32,
             col_offset=11,
             end_lineno=32,
@@ -499,13 +480,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_3',
-                Load(),
                 lineno=44,
                 col_offset=22,
                 end_lineno=44,
                 end_col_offset=30),
               'replace',
-              Load(),
               lineno=44,
               col_offset=22,
               end_lineno=44,
@@ -513,14 +492,12 @@ Module(
             [
               Name(
                 'placeholder_7',
-                Load(),
                 lineno=44,
                 col_offset=39,
                 end_lineno=44,
                 end_col_offset=47),
               Name(
                 'placeholder_8',
-                Load(),
                 lineno=44,
                 col_offset=49,
                 end_lineno=44,
@@ -536,7 +513,6 @@ Module(
         Return(
           Name(
             'placeholder_9',
-            Load(),
             lineno=45,
             col_offset=11,
             end_lineno=45,

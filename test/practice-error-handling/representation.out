@@ -34,7 +34,6 @@ Module(
           Call(
             Name(
               'Exception',
-              Load(),
               lineno=2,
               col_offset=10,
               end_lineno=2,
@@ -76,7 +75,6 @@ Module(
               Call(
                 Name(
                   'int',
-                  Load(),
                   lineno=7,
                   col_offset=15,
                   end_lineno=7,
@@ -84,7 +82,6 @@ Module(
                 [
                   Name(
                     'input_data',
-                    Load(),
                     lineno=7,
                     col_offset=19,
                     end_lineno=7,
@@ -101,7 +98,6 @@ Module(
             ExceptHandler(
               Name(
                 'ValueError',
-                Load(),
                 lineno=8,
                 col_offset=11,
                 end_lineno=8,
@@ -156,7 +152,6 @@ Module(
                   Call(
                     Name(
                       'int',
-                      Load(),
                       lineno=14,
                       col_offset=22,
                       end_lineno=14,
@@ -164,7 +159,6 @@ Module(
                     [
                       Name(
                         'input_data',
-                        Load(),
                         lineno=14,
                         col_offset=26,
                         end_lineno=14,
@@ -173,7 +167,6 @@ Module(
                     col_offset=22,
                     end_lineno=14,
                     end_col_offset=37)],
-                Load(),
                 lineno=14,
                 col_offset=15,
                 end_lineno=14,
@@ -186,7 +179,6 @@ Module(
             ExceptHandler(
               Name(
                 'ValueError',
-                Load(),
                 lineno=15,
                 col_offset=11,
                 end_lineno=15,
@@ -207,7 +199,6 @@ Module(
                         col_offset=23,
                         end_lineno=16,
                         end_col_offset=27)],
-                    Load(),
                     lineno=16,
                     col_offset=15,
                     end_lineno=16,
@@ -245,7 +236,6 @@ Module(
             withitem(
               Name(
                 'filelike_object',
-                Load(),
                 lineno=20,
                 col_offset=9,
                 end_lineno=20,
@@ -263,13 +253,11 @@ Module(
                 Attribute(
                   Name(
                     'file_obj',
-                    Load(),
                     lineno=21,
                     col_offset=8,
                     end_lineno=21,
                     end_col_offset=16),
                   'do_something',
-                  Load(),
                   lineno=21,
                   col_offset=8,
                   end_lineno=21,
@@ -303,7 +291,6 @@ Module(
           Call(
             Name(
               'Exception',
-              Load(),
               lineno=2,
               col_offset=10,
               end_lineno=2,
@@ -345,7 +332,6 @@ Module(
               Call(
                 Name(
                   'int',
-                  Load(),
                   lineno=7,
                   col_offset=15,
                   end_lineno=7,
@@ -353,7 +339,6 @@ Module(
                 [
                   Name(
                     'placeholder_2',
-                    Load(),
                     lineno=7,
                     col_offset=19,
                     end_lineno=7,
@@ -370,7 +355,6 @@ Module(
             ExceptHandler(
               Name(
                 'ValueError',
-                Load(),
                 lineno=8,
                 col_offset=11,
                 end_lineno=8,
@@ -425,7 +409,6 @@ Module(
                   Call(
                     Name(
                       'int',
-                      Load(),
                       lineno=14,
                       col_offset=22,
                       end_lineno=14,
@@ -433,7 +416,6 @@ Module(
                     [
                       Name(
                         'placeholder_2',
-                        Load(),
                         lineno=14,
                         col_offset=26,
                         end_lineno=14,
@@ -442,7 +424,6 @@ Module(
                     col_offset=22,
                     end_lineno=14,
                     end_col_offset=37)],
-                Load(),
                 lineno=14,
                 col_offset=15,
                 end_lineno=14,
@@ -455,7 +436,6 @@ Module(
             ExceptHandler(
               Name(
                 'ValueError',
-                Load(),
                 lineno=15,
                 col_offset=11,
                 end_lineno=15,
@@ -476,7 +456,6 @@ Module(
                         col_offset=23,
                         end_lineno=16,
                         end_col_offset=27)],
-                    Load(),
                     lineno=16,
                     col_offset=15,
                     end_lineno=16,
@@ -514,7 +493,6 @@ Module(
             withitem(
               Name(
                 'placeholder_5',
-                Load(),
                 lineno=20,
                 col_offset=9,
                 end_lineno=20,
@@ -532,13 +510,11 @@ Module(
                 Attribute(
                   Name(
                     'placeholder_6',
-                    Load(),
                     lineno=21,
                     col_offset=8,
                     end_lineno=21,
                     end_col_offset=16),
                   'do_something',
-                  Load(),
                   lineno=21,
                   col_offset=8,
                   end_lineno=21,

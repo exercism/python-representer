@@ -26,6 +26,7 @@ Module(
           col_offset=7,
           end_lineno=1,
           end_col_offset=13)],
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -47,13 +48,11 @@ Module(
             Attribute(
               Name(
                 'random',
-                Load(),
                 lineno=5,
                 col_offset=11,
                 end_lineno=5,
                 end_col_offset=17),
               'randint',
-              Load(),
               lineno=5,
               col_offset=11,
               end_lineno=5,
@@ -68,7 +67,6 @@ Module(
               BinOp(
                 Name(
                   'p',
-                  Load(),
                   lineno=5,
                   col_offset=29,
                   end_lineno=5,
@@ -124,7 +122,6 @@ Module(
           Call(
             Name(
               'pow',
-              Load(),
               lineno=9,
               col_offset=11,
               end_lineno=9,
@@ -132,21 +129,18 @@ Module(
             [
               Name(
                 'g',
-                Load(),
                 lineno=9,
                 col_offset=15,
                 end_lineno=9,
                 end_col_offset=16),
               Name(
                 'private',
-                Load(),
                 lineno=9,
                 col_offset=18,
                 end_lineno=9,
                 end_col_offset=25),
               Name(
                 'p',
-                Load(),
                 lineno=9,
                 col_offset=27,
                 end_lineno=9,
@@ -191,7 +185,6 @@ Module(
           Call(
             Name(
               'pow',
-              Load(),
               lineno=13,
               col_offset=11,
               end_lineno=13,
@@ -199,21 +192,18 @@ Module(
             [
               Name(
                 'public',
-                Load(),
                 lineno=13,
                 col_offset=15,
                 end_lineno=13,
                 end_col_offset=21),
               Name(
                 'private',
-                Load(),
                 lineno=13,
                 col_offset=23,
                 end_lineno=13,
                 end_col_offset=30),
               Name(
                 'p',
-                Load(),
                 lineno=13,
                 col_offset=32,
                 end_lineno=13,
@@ -243,6 +233,7 @@ Module(
           col_offset=7,
           end_lineno=1,
           end_col_offset=13)],
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -264,13 +255,11 @@ Module(
             Attribute(
               Name(
                 'random',
-                Load(),
                 lineno=5,
                 col_offset=11,
                 end_lineno=5,
                 end_col_offset=17),
               'randint',
-              Load(),
               lineno=5,
               col_offset=11,
               end_lineno=5,
@@ -285,7 +274,6 @@ Module(
               BinOp(
                 Name(
                   'placeholder_1',
-                  Load(),
                   lineno=5,
                   col_offset=29,
                   end_lineno=5,
@@ -341,7 +329,6 @@ Module(
           Call(
             Name(
               'pow',
-              Load(),
               lineno=9,
               col_offset=11,
               end_lineno=9,
@@ -349,21 +336,18 @@ Module(
             [
               Name(
                 'placeholder_3',
-                Load(),
                 lineno=9,
                 col_offset=15,
                 end_lineno=9,
                 end_col_offset=16),
               Name(
                 'placeholder_4',
-                Load(),
                 lineno=9,
                 col_offset=18,
                 end_lineno=9,
                 end_col_offset=25),
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=9,
                 col_offset=27,
                 end_lineno=9,
@@ -408,7 +392,6 @@ Module(
           Call(
             Name(
               'pow',
-              Load(),
               lineno=13,
               col_offset=11,
               end_lineno=13,
@@ -416,21 +399,18 @@ Module(
             [
               Name(
                 'placeholder_6',
-                Load(),
                 lineno=13,
                 col_offset=15,
                 end_lineno=13,
                 end_col_offset=21),
               Name(
                 'placeholder_4',
-                Load(),
                 lineno=13,
                 col_offset=23,
                 end_lineno=13,
                 end_col_offset=30),
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=13,
                 col_offset=32,
                 end_lineno=13,

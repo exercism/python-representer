@@ -22,6 +22,7 @@ Module(
           end_lineno=1,
           end_col_offset=34)],
       0,
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -42,7 +43,6 @@ Module(
           Call(
             Name(
               'all',
-              Load(),
               lineno=5,
               col_offset=11,
               end_lineno=5,
@@ -52,7 +52,6 @@ Module(
                 Compare(
                   Name(
                     'char',
-                    Load(),
                     lineno=5,
                     col_offset=15,
                     end_lineno=5,
@@ -64,13 +63,11 @@ Module(
                       Attribute(
                         Name(
                           'sentence',
-                          Load(),
                           lineno=5,
                           col_offset=23,
                           end_lineno=5,
                           end_col_offset=31),
                         'lower',
-                        Load(),
                         lineno=5,
                         col_offset=23,
                         end_lineno=5,
@@ -94,7 +91,6 @@ Module(
                       end_col_offset=48),
                     Name(
                       'ascii_lowercase',
-                      Load(),
                       lineno=5,
                       col_offset=52,
                       end_lineno=5,
@@ -132,6 +128,7 @@ Module(
           end_lineno=1,
           end_col_offset=34)],
       0,
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -152,7 +149,6 @@ Module(
           Call(
             Name(
               'all',
-              Load(),
               lineno=5,
               col_offset=11,
               end_lineno=5,
@@ -162,7 +158,6 @@ Module(
                 Compare(
                   Name(
                     'placeholder_2',
-                    Load(),
                     lineno=5,
                     col_offset=15,
                     end_lineno=5,
@@ -174,13 +169,11 @@ Module(
                       Attribute(
                         Name(
                           'placeholder_1',
-                          Load(),
                           lineno=5,
                           col_offset=23,
                           end_lineno=5,
                           end_col_offset=31),
                         'lower',
-                        Load(),
                         lineno=5,
                         col_offset=23,
                         end_lineno=5,
@@ -204,7 +197,6 @@ Module(
                       end_col_offset=48),
                     Name(
                       'ascii_lowercase',
-                      Load(),
                       lineno=5,
                       col_offset=52,
                       end_lineno=5,

@@ -95,8 +95,6 @@ Module(
               end_lineno=4,
               end_col_offset=9)],
           List(
-            [],
-            Load(),
             lineno=4,
             col_offset=12,
             end_lineno=4,
@@ -115,7 +113,6 @@ Module(
             end_col_offset=12),
           Name(
             'input_string',
-            Load(),
             lineno=5,
             col_offset=16,
             end_lineno=5,
@@ -125,7 +122,6 @@ Module(
               Compare(
                 Name(
                   'char',
-                  Load(),
                   lineno=6,
                   col_offset=11,
                   end_lineno=6,
@@ -137,13 +133,11 @@ Module(
                     Attribute(
                       Name(
                         'counterparts',
-                        Load(),
                         lineno=6,
                         col_offset=19,
                         end_lineno=6,
                         end_col_offset=31),
                       'values',
-                      Load(),
                       lineno=6,
                       col_offset=19,
                       end_lineno=6,
@@ -162,13 +156,11 @@ Module(
                     Attribute(
                       Name(
                         'stack',
-                        Load(),
                         lineno=7,
                         col_offset=12,
                         end_lineno=7,
                         end_col_offset=17),
                       'append',
-                      Load(),
                       lineno=7,
                       col_offset=12,
                       end_lineno=7,
@@ -176,7 +168,6 @@ Module(
                     [
                       Name(
                         'char',
-                        Load(),
                         lineno=7,
                         col_offset=25,
                         end_lineno=7,
@@ -194,7 +185,6 @@ Module(
                   Compare(
                     Name(
                       'char',
-                      Load(),
                       lineno=8,
                       col_offset=13,
                       end_lineno=8,
@@ -204,7 +194,6 @@ Module(
                     [
                       Name(
                         'counterparts',
-                        Load(),
                         lineno=8,
                         col_offset=21,
                         end_lineno=8,
@@ -219,7 +208,6 @@ Module(
                         Not(),
                         Name(
                           'stack',
-                          Load(),
                           lineno=9,
                           col_offset=19,
                           end_lineno=9,
@@ -250,13 +238,11 @@ Module(
                           Attribute(
                             Name(
                               'stack',
-                              Load(),
                               lineno=11,
                               col_offset=15,
                               end_lineno=11,
                               end_col_offset=20),
                             'pop',
-                            Load(),
                             lineno=11,
                             col_offset=15,
                             end_lineno=11,
@@ -271,19 +257,16 @@ Module(
                           Subscript(
                             Name(
                               'counterparts',
-                              Load(),
                               lineno=11,
                               col_offset=30,
                               end_lineno=11,
                               end_col_offset=42),
                             Name(
                               'char',
-                              Load(),
                               lineno=11,
                               col_offset=43,
                               end_lineno=11,
                               end_col_offset=47),
-                            Load(),
                             lineno=11,
                             col_offset=30,
                             end_lineno=11,
@@ -325,7 +308,6 @@ Module(
             Not(),
             Name(
               'stack',
-              Load(),
               lineno=13,
               col_offset=15,
               end_lineno=13,
@@ -425,8 +407,6 @@ Module(
               end_lineno=4,
               end_col_offset=9)],
           List(
-            [],
-            Load(),
             lineno=4,
             col_offset=12,
             end_lineno=4,
@@ -445,7 +425,6 @@ Module(
             end_col_offset=12),
           Name(
             'placeholder_1',
-            Load(),
             lineno=5,
             col_offset=16,
             end_lineno=5,
@@ -455,7 +434,6 @@ Module(
               Compare(
                 Name(
                   'placeholder_4',
-                  Load(),
                   lineno=6,
                   col_offset=11,
                   end_lineno=6,
@@ -467,13 +445,11 @@ Module(
                     Attribute(
                       Name(
                         'placeholder_2',
-                        Load(),
                         lineno=6,
                         col_offset=19,
                         end_lineno=6,
                         end_col_offset=31),
                       'values',
-                      Load(),
                       lineno=6,
                       col_offset=19,
                       end_lineno=6,
@@ -492,13 +468,11 @@ Module(
                     Attribute(
                       Name(
                         'placeholder_3',
-                        Load(),
                         lineno=7,
                         col_offset=12,
                         end_lineno=7,
                         end_col_offset=17),
                       'append',
-                      Load(),
                       lineno=7,
                       col_offset=12,
                       end_lineno=7,
@@ -506,7 +480,6 @@ Module(
                     [
                       Name(
                         'placeholder_4',
-                        Load(),
                         lineno=7,
                         col_offset=25,
                         end_lineno=7,
@@ -524,7 +497,6 @@ Module(
                   Compare(
                     Name(
                       'placeholder_4',
-                      Load(),
                       lineno=8,
                       col_offset=13,
                       end_lineno=8,
@@ -534,7 +506,6 @@ Module(
                     [
                       Name(
                         'placeholder_2',
-                        Load(),
                         lineno=8,
                         col_offset=21,
                         end_lineno=8,
@@ -549,7 +520,6 @@ Module(
                         Not(),
                         Name(
                           'placeholder_3',
-                          Load(),
                           lineno=9,
                           col_offset=19,
                           end_lineno=9,
@@ -580,13 +550,11 @@ Module(
                           Attribute(
                             Name(
                               'placeholder_3',
-                              Load(),
                               lineno=11,
                               col_offset=15,
                               end_lineno=11,
                               end_col_offset=20),
                             'pop',
-                            Load(),
                             lineno=11,
                             col_offset=15,
                             end_lineno=11,
@@ -601,19 +569,16 @@ Module(
                           Subscript(
                             Name(
                               'placeholder_2',
-                              Load(),
                               lineno=11,
                               col_offset=30,
                               end_lineno=11,
                               end_col_offset=42),
                             Name(
                               'placeholder_4',
-                              Load(),
                               lineno=11,
                               col_offset=43,
                               end_lineno=11,
                               end_col_offset=47),
-                            Load(),
                             lineno=11,
                             col_offset=30,
                             end_lineno=11,
@@ -655,7 +620,6 @@ Module(
             Not(),
             Name(
               'placeholder_3',
-              Load(),
               lineno=13,
               col_offset=15,
               end_lineno=13,

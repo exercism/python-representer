@@ -80,6 +80,7 @@ Module(
           end_lineno=6,
           end_col_offset=63)],
       0,
+      0,
       lineno=6,
       col_offset=0,
       end_lineno=6,
@@ -93,6 +94,7 @@ Module(
           col_offset=7,
           end_lineno=7,
           end_col_offset=19)],
+      0,
       lineno=7,
       col_offset=0,
       end_lineno=7,
@@ -107,13 +109,11 @@ Module(
             Attribute(
               Name(
                 'pd',
-                Load(),
                 lineno=10,
                 col_offset=32,
                 end_lineno=10,
                 end_col_offset=34),
               'Series',
-              Load(),
               lineno=10,
               col_offset=32,
               end_lineno=10,
@@ -126,7 +126,6 @@ Module(
             'position_duration',
             Name(
               'Decimal',
-              Load(),
               lineno=10,
               col_offset=62,
               end_lineno=10,
@@ -153,7 +152,6 @@ Module(
               Call(
                 Name(
                   'localcontext',
-                  Load(),
                   lineno=29,
                   col_offset=10,
                   end_lineno=29,
@@ -175,7 +173,6 @@ Module(
                 Attribute(
                   Name(
                     'ctx',
-                    Load(),
                     lineno=30,
                     col_offset=8,
                     end_lineno=30,
@@ -201,7 +198,6 @@ Module(
                 Attribute(
                   Name(
                     'ctx',
-                    Load(),
                     lineno=31,
                     col_offset=8,
                     end_lineno=31,
@@ -214,7 +210,6 @@ Module(
                   end_col_offset=20)],
               Name(
                 'ROUND_UP',
-                Load(),
                 lineno=31,
                 col_offset=23,
                 end_lineno=31,
@@ -235,7 +230,6 @@ Module(
               BinOp(
                 Name(
                   'position_duration',
-                  Load(),
                   lineno=32,
                   col_offset=26,
                   end_lineno=32,
@@ -244,7 +238,6 @@ Module(
                 Call(
                   Name(
                     'Decimal',
-                    Load(),
                     lineno=32,
                     col_offset=46,
                     end_lineno=32,
@@ -314,7 +307,6 @@ Module(
               Call(
                 Name(
                   'localcontext',
-                  Load(),
                   lineno=37,
                   col_offset=8,
                   end_lineno=37,
@@ -336,7 +328,6 @@ Module(
                 Attribute(
                   Name(
                     'ctx',
-                    Load(),
                     lineno=39,
                     col_offset=8,
                     end_lineno=39,
@@ -362,7 +353,6 @@ Module(
                 Attribute(
                   Name(
                     'ctx',
-                    Load(),
                     lineno=40,
                     col_offset=8,
                     end_lineno=40,
@@ -375,7 +365,6 @@ Module(
                   end_col_offset=20)],
               Name(
                 'ROUND_DOWN',
-                Load(),
                 lineno=40,
                 col_offset=23,
                 end_lineno=40,
@@ -404,7 +393,6 @@ Module(
                   Sub(),
                   Name(
                     'spot_price',
-                    Load(),
                     lineno=41,
                     col_offset=26,
                     end_lineno=41,
@@ -417,7 +405,6 @@ Module(
                 BinOp(
                   Name(
                     'spot_price',
-                    Load(),
                     lineno=41,
                     col_offset=41,
                     end_lineno=41,
@@ -425,7 +412,6 @@ Module(
                   Mult(),
                   Name(
                     'annualized_time',
-                    Load(),
                     lineno=41,
                     col_offset=54,
                     end_lineno=41,
@@ -449,7 +435,6 @@ Module(
         Return(
           Name(
             'fixed_rate',
-            Load(),
             lineno=42,
             col_offset=11,
             end_lineno=42,
@@ -462,13 +447,11 @@ Module(
       Attribute(
         Name(
           'pd',
-          Load(),
           lineno=10,
           col_offset=74,
           end_lineno=10,
           end_col_offset=76),
         'Series',
-        Load(),
         lineno=10,
         col_offset=74,
         end_lineno=10,
@@ -487,6 +470,7 @@ Module(
           end_lineno=47,
           end_col_offset=35)],
       0,
+      0,
       lineno=47,
       col_offset=0,
       end_lineno=47,
@@ -499,6 +483,7 @@ Module(
           col_offset=7,
           end_lineno=48,
           end_col_offset=11)],
+      0,
       lineno=48,
       col_offset=0,
       end_lineno=48,
@@ -530,7 +515,6 @@ Module(
           Call(
             Name(
               'parse_args',
-              Load(),
               lineno=53,
               col_offset=11,
               end_lineno=53,
@@ -549,7 +533,6 @@ Module(
               Call(
                 Name(
                   'open',
-                  Load(),
                   lineno=57,
                   col_offset=8,
                   end_lineno=57,
@@ -558,13 +541,11 @@ Module(
                   Attribute(
                     Name(
                       'args',
-                      Load(),
                       lineno=57,
                       col_offset=13,
                       end_lineno=57,
                       end_col_offset=17),
                     'in_filename',
-                    Load(),
                     lineno=57,
                     col_offset=13,
                     end_lineno=57,
@@ -584,7 +565,6 @@ Module(
               Call(
                 Name(
                   'open',
-                  Load(),
                   lineno=58,
                   col_offset=8,
                   end_lineno=58,
@@ -593,13 +573,11 @@ Module(
                   Attribute(
                     Name(
                       'args',
-                      Load(),
                       lineno=58,
                       col_offset=13,
                       end_lineno=58,
                       end_col_offset=17),
                     'out_filename',
-                    Load(),
                     lineno=58,
                     col_offset=13,
                     end_lineno=58,
@@ -642,13 +620,11 @@ Module(
                 Attribute(
                   Name(
                     'json',
-                    Load(),
                     lineno=60,
                     col_offset=18,
                     end_lineno=60,
                     end_col_offset=22),
                   'load',
-                  Load(),
                   lineno=60,
                   col_offset=18,
                   end_lineno=60,
@@ -656,7 +632,6 @@ Module(
                 [
                   Name(
                     'in_file',
-                    Load(),
                     lineno=60,
                     col_offset=28,
                     end_lineno=60,
@@ -679,7 +654,6 @@ Module(
                 end_col_offset=18),
               Name(
                 'records',
-                Load(),
                 lineno=61,
                 col_offset=22,
                 end_lineno=61,
@@ -690,13 +664,11 @@ Module(
                     Attribute(
                       Name(
                         'out_file',
-                        Load(),
                         lineno=62,
                         col_offset=12,
                         end_lineno=62,
                         end_col_offset=20),
                       'write',
-                      Load(),
                       lineno=62,
                       col_offset=12,
                       end_lineno=62,
@@ -707,13 +679,11 @@ Module(
                           Attribute(
                             Name(
                               'json',
-                              Load(),
                               lineno=62,
                               col_offset=27,
                               end_lineno=62,
                               end_col_offset=31),
                             'dumps',
-                            Load(),
                             lineno=62,
                             col_offset=27,
                             end_lineno=62,
@@ -721,7 +691,6 @@ Module(
                           [
                             Name(
                               'record',
-                              Load(),
                               lineno=62,
                               col_offset=38,
                               end_lineno=62,
@@ -777,7 +746,6 @@ Module(
           Call(
             Name(
               'ArgumentParser',
-              Load(),
               lineno=66,
               col_offset=13,
               end_lineno=66,
@@ -795,13 +763,11 @@ Module(
             Attribute(
               Name(
                 'parser',
-                Load(),
                 lineno=67,
                 col_offset=4,
                 end_lineno=67,
                 end_col_offset=10),
               'add_argument',
-              Load(),
               lineno=67,
               col_offset=4,
               end_lineno=67,
@@ -826,13 +792,11 @@ Module(
             Attribute(
               Name(
                 'parser',
-                Load(),
                 lineno=68,
                 col_offset=4,
                 end_lineno=68,
                 end_col_offset=10),
               'add_argument',
-              Load(),
               lineno=68,
               col_offset=4,
               end_lineno=68,
@@ -865,13 +829,11 @@ Module(
             Attribute(
               Name(
                 'parser',
-                Load(),
                 lineno=69,
                 col_offset=11,
                 end_lineno=69,
                 end_col_offset=17),
               'parse_args',
-              Load(),
               lineno=69,
               col_offset=11,
               end_lineno=69,
@@ -887,7 +849,6 @@ Module(
         Return(
           Name(
             'args',
-            Load(),
             lineno=70,
             col_offset=11,
             end_lineno=70,
@@ -904,7 +865,6 @@ Module(
       Compare(
         Name(
           '__name__',
-          Load(),
           lineno=72,
           col_offset=3,
           end_lineno=72,
@@ -927,7 +887,6 @@ Module(
           Call(
             Name(
               'main',
-              Load(),
               lineno=73,
               col_offset=4,
               end_lineno=73,
@@ -979,6 +938,7 @@ Module(
           end_lineno=6,
           end_col_offset=63)],
       0,
+      0,
       lineno=6,
       col_offset=0,
       end_lineno=6,
@@ -992,6 +952,7 @@ Module(
           col_offset=7,
           end_lineno=7,
           end_col_offset=19)],
+      0,
       lineno=7,
       col_offset=0,
       end_lineno=7,
@@ -1020,7 +981,6 @@ Module(
               Call(
                 Name(
                   'localcontext',
-                  Load(),
                   lineno=29,
                   col_offset=10,
                   end_lineno=29,
@@ -1042,7 +1002,6 @@ Module(
                 Attribute(
                   Name(
                     'placeholder_4',
-                    Load(),
                     lineno=30,
                     col_offset=8,
                     end_lineno=30,
@@ -1068,7 +1027,6 @@ Module(
                 Attribute(
                   Name(
                     'placeholder_4',
-                    Load(),
                     lineno=31,
                     col_offset=8,
                     end_lineno=31,
@@ -1081,7 +1039,6 @@ Module(
                   end_col_offset=20)],
               Name(
                 'ROUND_UP',
-                Load(),
                 lineno=31,
                 col_offset=23,
                 end_lineno=31,
@@ -1102,7 +1059,6 @@ Module(
               BinOp(
                 Name(
                   'placeholder_3',
-                  Load(),
                   lineno=32,
                   col_offset=26,
                   end_lineno=32,
@@ -1111,7 +1067,6 @@ Module(
                 Call(
                   Name(
                     'Decimal',
-                    Load(),
                     lineno=32,
                     col_offset=46,
                     end_lineno=32,
@@ -1181,7 +1136,6 @@ Module(
               Call(
                 Name(
                   'localcontext',
-                  Load(),
                   lineno=37,
                   col_offset=8,
                   end_lineno=37,
@@ -1203,7 +1157,6 @@ Module(
                 Attribute(
                   Name(
                     'placeholder_4',
-                    Load(),
                     lineno=39,
                     col_offset=8,
                     end_lineno=39,
@@ -1229,7 +1182,6 @@ Module(
                 Attribute(
                   Name(
                     'placeholder_4',
-                    Load(),
                     lineno=40,
                     col_offset=8,
                     end_lineno=40,
@@ -1242,7 +1194,6 @@ Module(
                   end_col_offset=20)],
               Name(
                 'ROUND_DOWN',
-                Load(),
                 lineno=40,
                 col_offset=23,
                 end_lineno=40,
@@ -1271,7 +1222,6 @@ Module(
                   Sub(),
                   Name(
                     'placeholder_2',
-                    Load(),
                     lineno=41,
                     col_offset=26,
                     end_lineno=41,
@@ -1284,7 +1234,6 @@ Module(
                 BinOp(
                   Name(
                     'placeholder_2',
-                    Load(),
                     lineno=41,
                     col_offset=41,
                     end_lineno=41,
@@ -1292,7 +1241,6 @@ Module(
                   Mult(),
                   Name(
                     'placeholder_7',
-                    Load(),
                     lineno=41,
                     col_offset=54,
                     end_lineno=41,
@@ -1316,7 +1264,6 @@ Module(
         Return(
           Name(
             'placeholder_8',
-            Load(),
             lineno=42,
             col_offset=11,
             end_lineno=42,
@@ -1339,6 +1286,7 @@ Module(
           end_lineno=47,
           end_col_offset=35)],
       0,
+      0,
       lineno=47,
       col_offset=0,
       end_lineno=47,
@@ -1351,6 +1299,7 @@ Module(
           col_offset=7,
           end_lineno=48,
           end_col_offset=11)],
+      0,
       lineno=48,
       col_offset=0,
       end_lineno=48,
@@ -1371,7 +1320,6 @@ Module(
           Call(
             Name(
               'parse_args',
-              Load(),
               lineno=53,
               col_offset=11,
               end_lineno=53,
@@ -1390,7 +1338,6 @@ Module(
               Call(
                 Name(
                   'open',
-                  Load(),
                   lineno=57,
                   col_offset=8,
                   end_lineno=57,
@@ -1399,13 +1346,11 @@ Module(
                   Attribute(
                     Name(
                       'placeholder_10',
-                      Load(),
                       lineno=57,
                       col_offset=13,
                       end_lineno=57,
                       end_col_offset=17),
                     'in_filename',
-                    Load(),
                     lineno=57,
                     col_offset=13,
                     end_lineno=57,
@@ -1425,7 +1370,6 @@ Module(
               Call(
                 Name(
                   'open',
-                  Load(),
                   lineno=58,
                   col_offset=8,
                   end_lineno=58,
@@ -1434,13 +1378,11 @@ Module(
                   Attribute(
                     Name(
                       'placeholder_10',
-                      Load(),
                       lineno=58,
                       col_offset=13,
                       end_lineno=58,
                       end_col_offset=17),
                     'out_filename',
-                    Load(),
                     lineno=58,
                     col_offset=13,
                     end_lineno=58,
@@ -1483,13 +1425,11 @@ Module(
                 Attribute(
                   Name(
                     'json',
-                    Load(),
                     lineno=60,
                     col_offset=18,
                     end_lineno=60,
                     end_col_offset=22),
                   'load',
-                  Load(),
                   lineno=60,
                   col_offset=18,
                   end_lineno=60,
@@ -1497,7 +1437,6 @@ Module(
                 [
                   Name(
                     'placeholder_11',
-                    Load(),
                     lineno=60,
                     col_offset=28,
                     end_lineno=60,
@@ -1520,7 +1459,6 @@ Module(
                 end_col_offset=18),
               Name(
                 'placeholder_14',
-                Load(),
                 lineno=61,
                 col_offset=22,
                 end_lineno=61,
@@ -1531,13 +1469,11 @@ Module(
                     Attribute(
                       Name(
                         'placeholder_13',
-                        Load(),
                         lineno=62,
                         col_offset=12,
                         end_lineno=62,
                         end_col_offset=20),
                       'write',
-                      Load(),
                       lineno=62,
                       col_offset=12,
                       end_lineno=62,
@@ -1548,13 +1484,11 @@ Module(
                           Attribute(
                             Name(
                               'json',
-                              Load(),
                               lineno=62,
                               col_offset=27,
                               end_lineno=62,
                               end_col_offset=31),
                             'dumps',
-                            Load(),
                             lineno=62,
                             col_offset=27,
                             end_lineno=62,
@@ -1562,7 +1496,6 @@ Module(
                           [
                             Name(
                               'placeholder_15',
-                              Load(),
                               lineno=62,
                               col_offset=38,
                               end_lineno=62,
@@ -1618,7 +1551,6 @@ Module(
           Call(
             Name(
               'ArgumentParser',
-              Load(),
               lineno=66,
               col_offset=13,
               end_lineno=66,
@@ -1636,13 +1568,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_17',
-                Load(),
                 lineno=67,
                 col_offset=4,
                 end_lineno=67,
                 end_col_offset=10),
               'add_argument',
-              Load(),
               lineno=67,
               col_offset=4,
               end_lineno=67,
@@ -1667,13 +1597,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_17',
-                Load(),
                 lineno=68,
                 col_offset=4,
                 end_lineno=68,
                 end_col_offset=10),
               'add_argument',
-              Load(),
               lineno=68,
               col_offset=4,
               end_lineno=68,
@@ -1706,13 +1634,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_17',
-                Load(),
                 lineno=69,
                 col_offset=11,
                 end_lineno=69,
                 end_col_offset=17),
               'placeholder_16',
-              Load(),
               lineno=69,
               col_offset=11,
               end_lineno=69,
@@ -1728,7 +1654,6 @@ Module(
         Return(
           Name(
             'placeholder_10',
-            Load(),
             lineno=70,
             col_offset=11,
             end_lineno=70,

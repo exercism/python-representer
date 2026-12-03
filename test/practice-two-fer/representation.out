@@ -38,7 +38,6 @@ Module(
               FormattedValue(
                 Name(
                   'name',
-                  Load(),
                   lineno=2,
                   col_offset=22,
                   end_lineno=2,
@@ -102,7 +101,6 @@ Module(
               FormattedValue(
                 Name(
                   'placeholder_1',
-                  Load(),
                   lineno=2,
                   col_offset=22,
                   end_lineno=2,

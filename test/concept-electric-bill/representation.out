@@ -62,7 +62,6 @@ Module(
             BinOp(
               Name(
                 'hours',
-                Load(),
                 lineno=11,
                 col_offset=12,
                 end_lineno=11,
@@ -124,7 +123,6 @@ Module(
           Call(
             Name(
               'round',
-              Load(),
               lineno=22,
               col_offset=11,
               end_lineno=22,
@@ -133,7 +131,6 @@ Module(
               BinOp(
                 Name(
                   'watts',
-                  Load(),
                   lineno=22,
                   col_offset=17,
                   end_lineno=22,
@@ -195,7 +192,6 @@ Module(
             Call(
               Name(
                 'get_kW_amount',
-                Load(),
                 lineno=31,
                 col_offset=11,
                 end_lineno=31,
@@ -203,7 +199,6 @@ Module(
               [
                 Name(
                   'watts',
-                  Load(),
                   lineno=31,
                   col_offset=25,
                   end_lineno=31,
@@ -258,7 +253,6 @@ Module(
           BinOp(
             Name(
               'power_factor',
-              Load(),
               lineno=40,
               col_offset=11,
               end_lineno=40,
@@ -321,7 +315,6 @@ Module(
           BinOp(
             Name(
               'price',
-              Load(),
               lineno=51,
               col_offset=11,
               end_lineno=51,
@@ -331,7 +324,6 @@ Module(
               Call(
                 Name(
                   'get_kwh_amount',
-                  Load(),
                   lineno=51,
                   col_offset=20,
                   end_lineno=51,
@@ -339,7 +331,6 @@ Module(
                 [
                   Name(
                     'watts',
-                    Load(),
                     lineno=51,
                     col_offset=35,
                     end_lineno=51,
@@ -352,7 +343,6 @@ Module(
               Call(
                 Name(
                   'get_efficiency',
-                  Load(),
                   lineno=51,
                   col_offset=44,
                   end_lineno=51,
@@ -360,7 +350,6 @@ Module(
                 [
                   Name(
                     'power_factor',
-                    Load(),
                     lineno=51,
                     col_offset=59,
                     end_lineno=51,
@@ -407,7 +396,6 @@ Module(
             BinOp(
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=11,
                 col_offset=12,
                 end_lineno=11,
@@ -458,7 +446,6 @@ Module(
           Call(
             Name(
               'round',
-              Load(),
               lineno=22,
               col_offset=11,
               end_lineno=22,
@@ -467,7 +454,6 @@ Module(
               BinOp(
                 Name(
                   'placeholder_3',
-                  Load(),
                   lineno=22,
                   col_offset=17,
                   end_lineno=22,
@@ -518,7 +504,6 @@ Module(
             Call(
               Name(
                 'placeholder_2',
-                Load(),
                 lineno=31,
                 col_offset=11,
                 end_lineno=31,
@@ -526,7 +511,6 @@ Module(
               [
                 Name(
                   'placeholder_3',
-                  Load(),
                   lineno=31,
                   col_offset=25,
                   end_lineno=31,
@@ -570,7 +554,6 @@ Module(
           BinOp(
             Name(
               'placeholder_6',
-              Load(),
               lineno=40,
               col_offset=11,
               end_lineno=40,
@@ -622,7 +605,6 @@ Module(
           BinOp(
             Name(
               'placeholder_8',
-              Load(),
               lineno=51,
               col_offset=11,
               end_lineno=51,
@@ -632,7 +614,6 @@ Module(
               Call(
                 Name(
                   'placeholder_4',
-                  Load(),
                   lineno=51,
                   col_offset=20,
                   end_lineno=51,
@@ -640,7 +621,6 @@ Module(
                 [
                   Name(
                     'placeholder_3',
-                    Load(),
                     lineno=51,
                     col_offset=35,
                     end_lineno=51,
@@ -653,7 +633,6 @@ Module(
               Call(
                 Name(
                   'placeholder_5',
-                  Load(),
                   lineno=51,
                   col_offset=44,
                   end_lineno=51,
@@ -661,7 +640,6 @@ Module(
                 [
                   Name(
                     'placeholder_6',
-                    Load(),
                     lineno=51,
                     col_offset=59,
                     end_lineno=51,

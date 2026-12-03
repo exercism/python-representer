@@ -94,7 +94,6 @@ Module(
             col_offset=4,
             end_lineno=11,
             end_col_offset=11)],
-        Load(),
         lineno=1,
         col_offset=9,
         end_lineno=12,
@@ -129,13 +128,11 @@ Module(
                 Attribute(
                   Name(
                     'COLORS',
-                    Load(),
                     lineno=16,
                     col_offset=16,
                     end_lineno=16,
                     end_col_offset=22),
                   'index',
-                  Load(),
                   lineno=16,
                   col_offset=16,
                   end_lineno=16,
@@ -144,7 +141,6 @@ Module(
                   Subscript(
                     Name(
                       'colors',
-                      Load(),
                       lineno=16,
                       col_offset=29,
                       end_lineno=16,
@@ -155,7 +151,6 @@ Module(
                       col_offset=36,
                       end_lineno=16,
                       end_col_offset=37),
-                    Load(),
                     lineno=16,
                     col_offset=29,
                     end_lineno=16,
@@ -173,13 +168,11 @@ Module(
               Attribute(
                 Name(
                   'COLORS',
-                  Load(),
                   lineno=16,
                   col_offset=42,
                   end_lineno=16,
                   end_col_offset=48),
                 'index',
-                Load(),
                 lineno=16,
                 col_offset=42,
                 end_lineno=16,
@@ -188,7 +181,6 @@ Module(
                 Subscript(
                   Name(
                     'colors',
-                    Load(),
                     lineno=16,
                     col_offset=55,
                     end_lineno=16,
@@ -199,7 +191,6 @@ Module(
                     col_offset=62,
                     end_lineno=16,
                     end_col_offset=63),
-                  Load(),
                   lineno=16,
                   col_offset=55,
                   end_lineno=16,
@@ -296,7 +287,6 @@ Module(
             col_offset=4,
             end_lineno=11,
             end_col_offset=11)],
-        Load(),
         lineno=1,
         col_offset=9,
         end_lineno=12,
@@ -331,13 +321,11 @@ Module(
                 Attribute(
                   Name(
                     'placeholder_0',
-                    Load(),
                     lineno=16,
                     col_offset=16,
                     end_lineno=16,
                     end_col_offset=22),
                   'index',
-                  Load(),
                   lineno=16,
                   col_offset=16,
                   end_lineno=16,
@@ -346,7 +334,6 @@ Module(
                   Subscript(
                     Name(
                       'placeholder_2',
-                      Load(),
                       lineno=16,
                       col_offset=29,
                       end_lineno=16,
@@ -357,7 +344,6 @@ Module(
                       col_offset=36,
                       end_lineno=16,
                       end_col_offset=37),
-                    Load(),
                     lineno=16,
                     col_offset=29,
                     end_lineno=16,
@@ -375,13 +361,11 @@ Module(
               Attribute(
                 Name(
                   'placeholder_0',
-                  Load(),
                   lineno=16,
                   col_offset=42,
                   end_lineno=16,
                   end_col_offset=48),
                 'index',
-                Load(),
                 lineno=16,
                 col_offset=42,
                 end_lineno=16,
@@ -390,7 +374,6 @@ Module(
                 Subscript(
                   Name(
                     'placeholder_2',
-                    Load(),
                     lineno=16,
                     col_offset=55,
                     end_lineno=16,
@@ -401,7 +384,6 @@ Module(
                     col_offset=62,
                     end_lineno=16,
                     end_col_offset=63),
-                  Load(),
                   lineno=16,
                   col_offset=55,
                   end_lineno=16,

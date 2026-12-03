@@ -98,7 +98,6 @@ Module(
               BinOp(
                 Name(
                   'number',
-                  Load(),
                   lineno=6,
                   col_offset=19,
                   end_lineno=6,
@@ -106,7 +105,6 @@ Module(
                 BitAnd(),
                 Name(
                   'SEVEN_BIT_MASK',
-                  Load(),
                   lineno=6,
                   col_offset=28,
                   end_lineno=6,
@@ -115,7 +113,6 @@ Module(
                 col_offset=19,
                 end_lineno=6,
                 end_col_offset=42)],
-            Load(),
             lineno=6,
             col_offset=18,
             end_lineno=6,
@@ -147,7 +144,6 @@ Module(
           Compare(
             Name(
               'number',
-              Load(),
               lineno=9,
               col_offset=10,
               end_lineno=9,
@@ -171,13 +167,11 @@ Module(
                 Attribute(
                   Name(
                     'byte_string',
-                    Load(),
                     lineno=10,
                     col_offset=8,
                     end_lineno=10,
                     end_col_offset=19),
                   'append',
-                  Load(),
                   lineno=10,
                   col_offset=8,
                   end_lineno=10,
@@ -187,7 +181,6 @@ Module(
                     BinOp(
                       Name(
                         'number',
-                        Load(),
                         lineno=10,
                         col_offset=27,
                         end_lineno=10,
@@ -195,7 +188,6 @@ Module(
                       BitAnd(),
                       Name(
                         'SEVEN_BIT_MASK',
-                        Load(),
                         lineno=10,
                         col_offset=36,
                         end_lineno=10,
@@ -207,7 +199,6 @@ Module(
                     BitOr(),
                     Name(
                       'EIGHT_BIT_MASK',
-                      Load(),
                       lineno=10,
                       col_offset=53,
                       end_lineno=10,
@@ -251,7 +242,6 @@ Module(
           Subscript(
             Name(
               'byte_string',
-              Load(),
               lineno=13,
               col_offset=11,
               end_lineno=13,
@@ -273,7 +263,6 @@ Module(
               col_offset=23,
               end_lineno=13,
               end_col_offset=27),
-            Load(),
             lineno=13,
             col_offset=11,
             end_lineno=13,
@@ -302,7 +291,6 @@ Module(
           Call(
             Name(
               'sum',
-              Load(),
               lineno=17,
               col_offset=11,
               end_lineno=17,
@@ -312,7 +300,6 @@ Module(
                 Call(
                   Name(
                     'encode_single',
-                    Load(),
                     lineno=17,
                     col_offset=16,
                     end_lineno=17,
@@ -320,7 +307,6 @@ Module(
                   [
                     Name(
                       'number',
-                      Load(),
                       lineno=17,
                       col_offset=30,
                       end_lineno=17,
@@ -340,7 +326,6 @@ Module(
                       end_col_offset=48),
                     Name(
                       'numbers',
-                      Load(),
                       lineno=17,
                       col_offset=52,
                       end_lineno=17,
@@ -352,8 +337,6 @@ Module(
                 end_lineno=17,
                 end_col_offset=60),
               List(
-                [],
-                Load(),
                 lineno=17,
                 col_offset=62,
                 end_lineno=17,
@@ -392,8 +375,6 @@ Module(
               end_lineno=21,
               end_col_offset=10)],
           List(
-            [],
-            Load(),
             lineno=21,
             col_offset=13,
             end_lineno=21,
@@ -446,7 +427,6 @@ Module(
           Call(
             Name(
               'enumerate',
-              Load(),
               lineno=24,
               col_offset=21,
               end_lineno=24,
@@ -454,7 +434,6 @@ Module(
             [
               Name(
                 'byte_string',
-                Load(),
                 lineno=24,
                 col_offset=31,
                 end_lineno=24,
@@ -495,7 +474,6 @@ Module(
               BinOp(
                 Name(
                   'byte',
-                  Load(),
                   lineno=26,
                   col_offset=19,
                   end_lineno=26,
@@ -503,7 +481,6 @@ Module(
                 BitAnd(),
                 Name(
                   'SEVEN_BIT_MASK',
-                  Load(),
                   lineno=26,
                   col_offset=26,
                   end_lineno=26,
@@ -521,7 +498,6 @@ Module(
                 BinOp(
                   Name(
                     'byte',
-                    Load(),
                     lineno=28,
                     col_offset=11,
                     end_lineno=28,
@@ -529,7 +505,6 @@ Module(
                   BitAnd(),
                   Name(
                     'EIGHT_BIT_MASK',
-                    Load(),
                     lineno=28,
                     col_offset=18,
                     end_lineno=28,
@@ -557,13 +532,11 @@ Module(
                     Attribute(
                       Name(
                         'values',
-                        Load(),
                         lineno=29,
                         col_offset=12,
                         end_lineno=29,
                         end_col_offset=18),
                       'append',
-                      Load(),
                       lineno=29,
                       col_offset=12,
                       end_lineno=29,
@@ -571,7 +544,6 @@ Module(
                     [
                       Name(
                         'number',
-                        Load(),
                         lineno=29,
                         col_offset=26,
                         end_lineno=29,
@@ -608,7 +580,6 @@ Module(
                   Compare(
                     Name(
                       'idx',
-                      Load(),
                       lineno=31,
                       col_offset=13,
                       end_lineno=31,
@@ -620,7 +591,6 @@ Module(
                         Call(
                           Name(
                             'len',
-                            Load(),
                             lineno=31,
                             col_offset=20,
                             end_lineno=31,
@@ -628,7 +598,6 @@ Module(
                           [
                             Name(
                               'byte_string',
-                              Load(),
                               lineno=31,
                               col_offset=24,
                               end_lineno=31,
@@ -657,7 +626,6 @@ Module(
                       Call(
                         Name(
                           'ValueError',
-                          Load(),
                           lineno=32,
                           col_offset=18,
                           end_lineno=32,
@@ -692,7 +660,6 @@ Module(
         Return(
           Name(
             'values',
-            Load(),
             lineno=34,
             col_offset=11,
             end_lineno=34,
@@ -774,7 +741,6 @@ Module(
               BinOp(
                 Name(
                   'placeholder_3',
-                  Load(),
                   lineno=6,
                   col_offset=19,
                   end_lineno=6,
@@ -782,7 +748,6 @@ Module(
                 BitAnd(),
                 Name(
                   'placeholder_1',
-                  Load(),
                   lineno=6,
                   col_offset=28,
                   end_lineno=6,
@@ -791,7 +756,6 @@ Module(
                 col_offset=19,
                 end_lineno=6,
                 end_col_offset=42)],
-            Load(),
             lineno=6,
             col_offset=18,
             end_lineno=6,
@@ -823,7 +787,6 @@ Module(
           Compare(
             Name(
               'placeholder_3',
-              Load(),
               lineno=9,
               col_offset=10,
               end_lineno=9,
@@ -847,13 +810,11 @@ Module(
                 Attribute(
                   Name(
                     'placeholder_4',
-                    Load(),
                     lineno=10,
                     col_offset=8,
                     end_lineno=10,
                     end_col_offset=19),
                   'append',
-                  Load(),
                   lineno=10,
                   col_offset=8,
                   end_lineno=10,
@@ -863,7 +824,6 @@ Module(
                     BinOp(
                       Name(
                         'placeholder_3',
-                        Load(),
                         lineno=10,
                         col_offset=27,
                         end_lineno=10,
@@ -871,7 +831,6 @@ Module(
                       BitAnd(),
                       Name(
                         'placeholder_1',
-                        Load(),
                         lineno=10,
                         col_offset=36,
                         end_lineno=10,
@@ -883,7 +842,6 @@ Module(
                     BitOr(),
                     Name(
                       'placeholder_0',
-                      Load(),
                       lineno=10,
                       col_offset=53,
                       end_lineno=10,
@@ -927,7 +885,6 @@ Module(
           Subscript(
             Name(
               'placeholder_4',
-              Load(),
               lineno=13,
               col_offset=11,
               end_lineno=13,
@@ -949,7 +906,6 @@ Module(
               col_offset=23,
               end_lineno=13,
               end_col_offset=27),
-            Load(),
             lineno=13,
             col_offset=11,
             end_lineno=13,
@@ -978,7 +934,6 @@ Module(
           Call(
             Name(
               'sum',
-              Load(),
               lineno=17,
               col_offset=11,
               end_lineno=17,
@@ -988,7 +943,6 @@ Module(
                 Call(
                   Name(
                     'placeholder_2',
-                    Load(),
                     lineno=17,
                     col_offset=16,
                     end_lineno=17,
@@ -996,7 +950,6 @@ Module(
                   [
                     Name(
                       'placeholder_3',
-                      Load(),
                       lineno=17,
                       col_offset=30,
                       end_lineno=17,
@@ -1016,7 +969,6 @@ Module(
                       end_col_offset=48),
                     Name(
                       'placeholder_6',
-                      Load(),
                       lineno=17,
                       col_offset=52,
                       end_lineno=17,
@@ -1028,8 +980,6 @@ Module(
                 end_lineno=17,
                 end_col_offset=60),
               List(
-                [],
-                Load(),
                 lineno=17,
                 col_offset=62,
                 end_lineno=17,
@@ -1068,8 +1018,6 @@ Module(
               end_lineno=21,
               end_col_offset=10)],
           List(
-            [],
-            Load(),
             lineno=21,
             col_offset=13,
             end_lineno=21,
@@ -1122,7 +1070,6 @@ Module(
           Call(
             Name(
               'enumerate',
-              Load(),
               lineno=24,
               col_offset=21,
               end_lineno=24,
@@ -1130,7 +1077,6 @@ Module(
             [
               Name(
                 'placeholder_4',
-                Load(),
                 lineno=24,
                 col_offset=31,
                 end_lineno=24,
@@ -1171,7 +1117,6 @@ Module(
               BinOp(
                 Name(
                   'placeholder_10',
-                  Load(),
                   lineno=26,
                   col_offset=19,
                   end_lineno=26,
@@ -1179,7 +1124,6 @@ Module(
                 BitAnd(),
                 Name(
                   'placeholder_1',
-                  Load(),
                   lineno=26,
                   col_offset=26,
                   end_lineno=26,
@@ -1197,7 +1141,6 @@ Module(
                 BinOp(
                   Name(
                     'placeholder_10',
-                    Load(),
                     lineno=28,
                     col_offset=11,
                     end_lineno=28,
@@ -1205,7 +1148,6 @@ Module(
                   BitAnd(),
                   Name(
                     'placeholder_0',
-                    Load(),
                     lineno=28,
                     col_offset=18,
                     end_lineno=28,
@@ -1233,13 +1175,11 @@ Module(
                     Attribute(
                       Name(
                         'placeholder_8',
-                        Load(),
                         lineno=29,
                         col_offset=12,
                         end_lineno=29,
                         end_col_offset=18),
                       'append',
-                      Load(),
                       lineno=29,
                       col_offset=12,
                       end_lineno=29,
@@ -1247,7 +1187,6 @@ Module(
                     [
                       Name(
                         'placeholder_3',
-                        Load(),
                         lineno=29,
                         col_offset=26,
                         end_lineno=29,
@@ -1284,7 +1223,6 @@ Module(
                   Compare(
                     Name(
                       'placeholder_9',
-                      Load(),
                       lineno=31,
                       col_offset=13,
                       end_lineno=31,
@@ -1296,7 +1234,6 @@ Module(
                         Call(
                           Name(
                             'len',
-                            Load(),
                             lineno=31,
                             col_offset=20,
                             end_lineno=31,
@@ -1304,7 +1241,6 @@ Module(
                           [
                             Name(
                               'placeholder_4',
-                              Load(),
                               lineno=31,
                               col_offset=24,
                               end_lineno=31,
@@ -1333,7 +1269,6 @@ Module(
                       Call(
                         Name(
                           'ValueError',
-                          Load(),
                           lineno=32,
                           col_offset=18,
                           end_lineno=32,
@@ -1368,7 +1303,6 @@ Module(
         Return(
           Name(
             'placeholder_8',
-            Load(),
             lineno=34,
             col_offset=11,
             end_lineno=34,

@@ -102,7 +102,6 @@ Module(
             Compare(
               Name(
                 'ticket_type',
-                Load(),
                 lineno=14,
                 col_offset=30,
                 end_lineno=14,
@@ -122,14 +121,12 @@ Module(
               end_col_offset=46),
             Name(
               'express_queue',
-              Load(),
               lineno=14,
               col_offset=13,
               end_lineno=14,
               end_col_offset=26),
             Name(
               'normal_queue',
-              Load(),
               lineno=14,
               col_offset=52,
               end_lineno=14,
@@ -147,13 +144,11 @@ Module(
             Attribute(
               Name(
                 'result',
-                Load(),
                 lineno=15,
                 col_offset=4,
                 end_lineno=15,
                 end_col_offset=10),
               'append',
-              Load(),
               lineno=15,
               col_offset=4,
               end_lineno=15,
@@ -161,7 +156,6 @@ Module(
             [
               Name(
                 'person_name',
-                Load(),
                 lineno=15,
                 col_offset=18,
                 end_lineno=15,
@@ -177,7 +171,6 @@ Module(
         Return(
           Name(
             'result',
-            Load(),
             lineno=16,
             col_offset=11,
             end_lineno=16,
@@ -224,13 +217,11 @@ Module(
             Attribute(
               Name(
                 'queue',
-                Load(),
                 lineno=27,
                 col_offset=11,
                 end_lineno=27,
                 end_col_offset=16),
               'index',
-              Load(),
               lineno=27,
               col_offset=11,
               end_lineno=27,
@@ -238,7 +229,6 @@ Module(
             [
               Name(
                 'friend_name',
-                Load(),
                 lineno=27,
                 col_offset=23,
                 end_lineno=27,
@@ -295,13 +285,11 @@ Module(
             Attribute(
               Name(
                 'queue',
-                Load(),
                 lineno=39,
                 col_offset=4,
                 end_lineno=39,
                 end_col_offset=9),
               'insert',
-              Load(),
               lineno=39,
               col_offset=4,
               end_lineno=39,
@@ -309,14 +297,12 @@ Module(
             [
               Name(
                 'index',
-                Load(),
                 lineno=39,
                 col_offset=17,
                 end_lineno=39,
                 end_col_offset=22),
               Name(
                 'person_name',
-                Load(),
                 lineno=39,
                 col_offset=24,
                 end_lineno=39,
@@ -332,7 +318,6 @@ Module(
         Return(
           Name(
             'queue',
-            Load(),
             lineno=40,
             col_offset=11,
             end_lineno=40,
@@ -379,13 +364,11 @@ Module(
             Attribute(
               Name(
                 'queue',
-                Load(),
                 lineno=51,
                 col_offset=4,
                 end_lineno=51,
                 end_col_offset=9),
               'remove',
-              Load(),
               lineno=51,
               col_offset=4,
               end_lineno=51,
@@ -393,7 +376,6 @@ Module(
             [
               Name(
                 'person_name',
-                Load(),
                 lineno=51,
                 col_offset=17,
                 end_lineno=51,
@@ -409,7 +391,6 @@ Module(
         Return(
           Name(
             'queue',
-            Load(),
             lineno=52,
             col_offset=11,
             end_lineno=52,
@@ -456,13 +437,11 @@ Module(
             Attribute(
               Name(
                 'queue',
-                Load(),
                 lineno=63,
                 col_offset=11,
                 end_lineno=63,
                 end_col_offset=16),
               'count',
-              Load(),
               lineno=63,
               col_offset=11,
               end_lineno=63,
@@ -470,7 +449,6 @@ Module(
             [
               Name(
                 'person_name',
-                Load(),
                 lineno=63,
                 col_offset=23,
                 end_lineno=63,
@@ -515,13 +493,11 @@ Module(
             Attribute(
               Name(
                 'queue',
-                Load(),
                 lineno=73,
                 col_offset=11,
                 end_lineno=73,
                 end_col_offset=16),
               'pop',
-              Load(),
               lineno=73,
               col_offset=11,
               end_lineno=73,
@@ -573,7 +549,6 @@ Module(
           Subscript(
             Name(
               'queue',
-              Load(),
               lineno=83,
               col_offset=16,
               end_lineno=83,
@@ -583,7 +558,6 @@ Module(
               col_offset=22,
               end_lineno=83,
               end_col_offset=23),
-            Load(),
             lineno=83,
             col_offset=16,
             end_lineno=83,
@@ -597,13 +571,11 @@ Module(
             Attribute(
               Name(
                 'new_queue',
-                Load(),
                 lineno=84,
                 col_offset=4,
                 end_lineno=84,
                 end_col_offset=13),
               'sort',
-              Load(),
               lineno=84,
               col_offset=4,
               end_lineno=84,
@@ -619,7 +591,6 @@ Module(
         Return(
           Name(
             'new_queue',
-            Load(),
             lineno=85,
             col_offset=11,
             end_lineno=85,
@@ -680,7 +651,6 @@ Module(
             Compare(
               Name(
                 'placeholder_3',
-                Load(),
                 lineno=14,
                 col_offset=30,
                 end_lineno=14,
@@ -700,14 +670,12 @@ Module(
               end_col_offset=46),
             Name(
               'placeholder_1',
-              Load(),
               lineno=14,
               col_offset=13,
               end_lineno=14,
               end_col_offset=26),
             Name(
               'placeholder_2',
-              Load(),
               lineno=14,
               col_offset=52,
               end_lineno=14,
@@ -725,13 +693,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_5',
-                Load(),
                 lineno=15,
                 col_offset=4,
                 end_lineno=15,
                 end_col_offset=10),
               'append',
-              Load(),
               lineno=15,
               col_offset=4,
               end_lineno=15,
@@ -739,7 +705,6 @@ Module(
             [
               Name(
                 'placeholder_4',
-                Load(),
                 lineno=15,
                 col_offset=18,
                 end_lineno=15,
@@ -755,7 +720,6 @@ Module(
         Return(
           Name(
             'placeholder_5',
-            Load(),
             lineno=16,
             col_offset=11,
             end_lineno=16,
@@ -791,13 +755,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_7',
-                Load(),
                 lineno=27,
                 col_offset=11,
                 end_lineno=27,
                 end_col_offset=16),
               'index',
-              Load(),
               lineno=27,
               col_offset=11,
               end_lineno=27,
@@ -805,7 +767,6 @@ Module(
             [
               Name(
                 'placeholder_8',
-                Load(),
                 lineno=27,
                 col_offset=23,
                 end_lineno=27,
@@ -851,13 +812,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_7',
-                Load(),
                 lineno=39,
                 col_offset=4,
                 end_lineno=39,
                 end_col_offset=9),
               'insert',
-              Load(),
               lineno=39,
               col_offset=4,
               end_lineno=39,
@@ -865,14 +824,12 @@ Module(
             [
               Name(
                 'placeholder_10',
-                Load(),
                 lineno=39,
                 col_offset=17,
                 end_lineno=39,
                 end_col_offset=22),
               Name(
                 'placeholder_4',
-                Load(),
                 lineno=39,
                 col_offset=24,
                 end_lineno=39,
@@ -888,7 +845,6 @@ Module(
         Return(
           Name(
             'placeholder_7',
-            Load(),
             lineno=40,
             col_offset=11,
             end_lineno=40,
@@ -924,13 +880,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_7',
-                Load(),
                 lineno=51,
                 col_offset=4,
                 end_lineno=51,
                 end_col_offset=9),
               'remove',
-              Load(),
               lineno=51,
               col_offset=4,
               end_lineno=51,
@@ -938,7 +892,6 @@ Module(
             [
               Name(
                 'placeholder_4',
-                Load(),
                 lineno=51,
                 col_offset=17,
                 end_lineno=51,
@@ -954,7 +907,6 @@ Module(
         Return(
           Name(
             'placeholder_7',
-            Load(),
             lineno=52,
             col_offset=11,
             end_lineno=52,
@@ -990,13 +942,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_7',
-                Load(),
                 lineno=63,
                 col_offset=11,
                 end_lineno=63,
                 end_col_offset=16),
               'count',
-              Load(),
               lineno=63,
               col_offset=11,
               end_lineno=63,
@@ -1004,7 +954,6 @@ Module(
             [
               Name(
                 'placeholder_4',
-                Load(),
                 lineno=63,
                 col_offset=23,
                 end_lineno=63,
@@ -1038,13 +987,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_7',
-                Load(),
                 lineno=73,
                 col_offset=11,
                 end_lineno=73,
                 end_col_offset=16),
               'pop',
-              Load(),
               lineno=73,
               col_offset=11,
               end_lineno=73,
@@ -1085,7 +1032,6 @@ Module(
           Subscript(
             Name(
               'placeholder_7',
-              Load(),
               lineno=83,
               col_offset=16,
               end_lineno=83,
@@ -1095,7 +1041,6 @@ Module(
               col_offset=22,
               end_lineno=83,
               end_col_offset=23),
-            Load(),
             lineno=83,
             col_offset=16,
             end_lineno=83,
@@ -1109,13 +1054,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_15',
-                Load(),
                 lineno=84,
                 col_offset=4,
                 end_lineno=84,
                 end_col_offset=13),
               'sort',
-              Load(),
               lineno=84,
               col_offset=4,
               end_lineno=84,
@@ -1131,7 +1074,6 @@ Module(
         Return(
           Name(
             'placeholder_15',
-            Load(),
             lineno=85,
             col_offset=11,
             end_lineno=85,

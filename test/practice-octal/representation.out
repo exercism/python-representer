@@ -44,7 +44,6 @@ Module(
           Call(
             Name(
               '_validate_octal',
-              Load(),
               lineno=2,
               col_offset=13,
               end_lineno=2,
@@ -52,7 +51,6 @@ Module(
             [
               Name(
                 'digits',
-                Load(),
                 lineno=2,
                 col_offset=29,
                 end_lineno=2,
@@ -69,7 +67,6 @@ Module(
           Call(
             Name(
               'sum',
-              Load(),
               lineno=3,
               col_offset=11,
               end_lineno=3,
@@ -80,7 +77,6 @@ Module(
                   Call(
                     Name(
                       'int',
-                      Load(),
                       lineno=3,
                       col_offset=15,
                       end_lineno=3,
@@ -88,7 +84,6 @@ Module(
                     [
                       Name(
                         'digit',
-                        Load(),
                         lineno=3,
                         col_offset=19,
                         end_lineno=3,
@@ -108,7 +103,6 @@ Module(
                     Pow(),
                     Name(
                       'idx',
-                      Load(),
                       lineno=3,
                       col_offset=33,
                       end_lineno=3,
@@ -147,7 +141,6 @@ Module(
                     Call(
                       Name(
                         'enumerate',
-                        Load(),
                         lineno=4,
                         col_offset=35,
                         end_lineno=4,
@@ -156,7 +149,6 @@ Module(
                         Call(
                           Name(
                             'reversed',
-                            Load(),
                             lineno=4,
                             col_offset=45,
                             end_lineno=4,
@@ -164,7 +156,6 @@ Module(
                           [
                             Name(
                               'digits',
-                              Load(),
                               lineno=4,
                               col_offset=54,
                               end_lineno=4,
@@ -217,7 +208,6 @@ Module(
             end_col_offset=13),
           Name(
             'digits',
-            Load(),
             lineno=8,
             col_offset=17,
             end_lineno=8,
@@ -239,7 +229,6 @@ Module(
                   [
                     Name(
                       'digit',
-                      Load(),
                       lineno=9,
                       col_offset=22,
                       end_lineno=9,
@@ -263,7 +252,6 @@ Module(
                   Call(
                     Name(
                       'ValueError',
-                      Load(),
                       lineno=10,
                       col_offset=18,
                       end_lineno=10,
@@ -279,7 +267,6 @@ Module(
                         Add(),
                         Name(
                           'digit',
-                          Load(),
                           lineno=10,
                           col_offset=55,
                           end_lineno=10,
@@ -307,7 +294,6 @@ Module(
         Return(
           Name(
             'digits',
-            Load(),
             lineno=11,
             col_offset=11,
             end_lineno=11,
@@ -349,7 +335,6 @@ Module(
           Call(
             Name(
               '_validate_octal',
-              Load(),
               lineno=2,
               col_offset=13,
               end_lineno=2,
@@ -357,7 +342,6 @@ Module(
             [
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=2,
                 col_offset=29,
                 end_lineno=2,
@@ -374,7 +358,6 @@ Module(
           Call(
             Name(
               'sum',
-              Load(),
               lineno=3,
               col_offset=11,
               end_lineno=3,
@@ -385,7 +368,6 @@ Module(
                   Call(
                     Name(
                       'int',
-                      Load(),
                       lineno=3,
                       col_offset=15,
                       end_lineno=3,
@@ -393,7 +375,6 @@ Module(
                     [
                       Name(
                         'placeholder_3',
-                        Load(),
                         lineno=3,
                         col_offset=19,
                         end_lineno=3,
@@ -413,7 +394,6 @@ Module(
                     Pow(),
                     Name(
                       'placeholder_2',
-                      Load(),
                       lineno=3,
                       col_offset=33,
                       end_lineno=3,
@@ -452,7 +432,6 @@ Module(
                     Call(
                       Name(
                         'enumerate',
-                        Load(),
                         lineno=4,
                         col_offset=35,
                         end_lineno=4,
@@ -461,7 +440,6 @@ Module(
                         Call(
                           Name(
                             'reversed',
-                            Load(),
                             lineno=4,
                             col_offset=45,
                             end_lineno=4,
@@ -469,7 +447,6 @@ Module(
                           [
                             Name(
                               'placeholder_1',
-                              Load(),
                               lineno=4,
                               col_offset=54,
                               end_lineno=4,
@@ -522,7 +499,6 @@ Module(
             end_col_offset=13),
           Name(
             'placeholder_1',
-            Load(),
             lineno=8,
             col_offset=17,
             end_lineno=8,
@@ -544,7 +520,6 @@ Module(
                   [
                     Name(
                       'placeholder_3',
-                      Load(),
                       lineno=9,
                       col_offset=22,
                       end_lineno=9,
@@ -568,7 +543,6 @@ Module(
                   Call(
                     Name(
                       'ValueError',
-                      Load(),
                       lineno=10,
                       col_offset=18,
                       end_lineno=10,
@@ -584,7 +558,6 @@ Module(
                         Add(),
                         Name(
                           'placeholder_3',
-                          Load(),
                           lineno=10,
                           col_offset=55,
                           end_lineno=10,
@@ -612,7 +585,6 @@ Module(
         Return(
           Name(
             'placeholder_1',
-            Load(),
             lineno=11,
             col_offset=11,
             end_lineno=11,

@@ -28,6 +28,7 @@ Module(
           end_lineno=1,
           end_col_offset=21)],
       0,
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -62,7 +63,6 @@ Module(
           Call(
             Name(
               'sqrt',
-              Load(),
               lineno=5,
               col_offset=20,
               end_lineno=5,
@@ -72,7 +72,6 @@ Module(
                 BinOp(
                   Name(
                     'x',
-                    Load(),
                     lineno=5,
                     col_offset=25,
                     end_lineno=5,
@@ -80,7 +79,6 @@ Module(
                   Mult(),
                   Name(
                     'x',
-                    Load(),
                     lineno=5,
                     col_offset=29,
                     end_lineno=5,
@@ -93,7 +91,6 @@ Module(
                 BinOp(
                   Name(
                     'y',
-                    Load(),
                     lineno=5,
                     col_offset=33,
                     end_lineno=5,
@@ -101,7 +98,6 @@ Module(
                   Mult(),
                   Name(
                     'y',
-                    Load(),
                     lineno=5,
                     col_offset=37,
                     end_lineno=5,
@@ -126,7 +122,6 @@ Module(
           Compare(
             Name(
               'dart_location',
-              Load(),
               lineno=7,
               col_offset=7,
               end_lineno=7,
@@ -161,7 +156,6 @@ Module(
               Compare(
                 Name(
                   'dart_location',
-                  Load(),
                   lineno=9,
                   col_offset=9,
                   end_lineno=9,
@@ -196,7 +190,6 @@ Module(
                   Compare(
                     Name(
                       'dart_location',
-                      Load(),
                       lineno=11,
                       col_offset=9,
                       end_lineno=11,
@@ -269,6 +262,7 @@ Module(
           end_lineno=1,
           end_col_offset=21)],
       0,
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -303,7 +297,6 @@ Module(
           Call(
             Name(
               'sqrt',
-              Load(),
               lineno=5,
               col_offset=20,
               end_lineno=5,
@@ -313,7 +306,6 @@ Module(
                 BinOp(
                   Name(
                     'placeholder_1',
-                    Load(),
                     lineno=5,
                     col_offset=25,
                     end_lineno=5,
@@ -321,7 +313,6 @@ Module(
                   Mult(),
                   Name(
                     'placeholder_1',
-                    Load(),
                     lineno=5,
                     col_offset=29,
                     end_lineno=5,
@@ -334,7 +325,6 @@ Module(
                 BinOp(
                   Name(
                     'placeholder_2',
-                    Load(),
                     lineno=5,
                     col_offset=33,
                     end_lineno=5,
@@ -342,7 +332,6 @@ Module(
                   Mult(),
                   Name(
                     'placeholder_2',
-                    Load(),
                     lineno=5,
                     col_offset=37,
                     end_lineno=5,
@@ -367,7 +356,6 @@ Module(
           Compare(
             Name(
               'placeholder_3',
-              Load(),
               lineno=7,
               col_offset=7,
               end_lineno=7,
@@ -402,7 +390,6 @@ Module(
               Compare(
                 Name(
                   'placeholder_3',
-                  Load(),
                   lineno=9,
                   col_offset=9,
                   end_lineno=9,
@@ -437,7 +424,6 @@ Module(
                   Compare(
                     Name(
                       'placeholder_3',
-                      Load(),
                       lineno=11,
                       col_offset=9,
                       end_lineno=11,

@@ -34,7 +34,6 @@ Module(
           Call(
             Name(
               'sum',
-              Load(),
               lineno=2,
               col_offset=11,
               end_lineno=2,
@@ -44,7 +43,6 @@ Module(
                 Compare(
                   Name(
                     'idx',
-                    Load(),
                     lineno=2,
                     col_offset=15,
                     end_lineno=2,
@@ -54,7 +52,6 @@ Module(
                   [
                     Name(
                       'edx',
-                      Load(),
                       lineno=2,
                       col_offset=22,
                       end_lineno=2,
@@ -89,7 +86,6 @@ Module(
                     Call(
                       Name(
                         'zip',
-                        Load(),
                         lineno=2,
                         col_offset=44,
                         end_lineno=2,
@@ -97,14 +93,12 @@ Module(
                       [
                         Name(
                           'strand1',
-                          Load(),
                           lineno=2,
                           col_offset=48,
                           end_lineno=2,
                           end_col_offset=55),
                         Name(
                           'strand2',
-                          Load(),
                           lineno=2,
                           col_offset=57,
                           end_lineno=2,
@@ -158,7 +152,6 @@ Module(
           Call(
             Name(
               'sum',
-              Load(),
               lineno=2,
               col_offset=11,
               end_lineno=2,
@@ -168,7 +161,6 @@ Module(
                 Compare(
                   Name(
                     'placeholder_3',
-                    Load(),
                     lineno=2,
                     col_offset=15,
                     end_lineno=2,
@@ -178,7 +170,6 @@ Module(
                   [
                     Name(
                       'placeholder_4',
-                      Load(),
                       lineno=2,
                       col_offset=22,
                       end_lineno=2,
@@ -213,7 +204,6 @@ Module(
                     Call(
                       Name(
                         'zip',
-                        Load(),
                         lineno=2,
                         col_offset=44,
                         end_lineno=2,
@@ -221,14 +211,12 @@ Module(
                       [
                         Name(
                           'placeholder_1',
-                          Load(),
                           lineno=2,
                           col_offset=48,
                           end_lineno=2,
                           end_col_offset=55),
                         Name(
                           'placeholder_2',
-                          Load(),
                           lineno=2,
                           col_offset=57,
                           end_lineno=2,

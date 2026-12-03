@@ -26,6 +26,7 @@ Module(
           col_offset=7,
           end_lineno=1,
           end_col_offset=9)],
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -39,6 +40,7 @@ Module(
           col_offset=24,
           end_lineno=2,
           end_col_offset=31)],
+      0,
       0,
       lineno=2,
       col_offset=0,
@@ -57,13 +59,11 @@ Module(
         Attribute(
           Name(
             're',
-            Load(),
             lineno=5,
             col_offset=8,
             end_lineno=5,
             end_col_offset=10),
           'compile',
-          Load(),
           lineno=5,
           col_offset=8,
           end_lineno=5,
@@ -99,7 +99,6 @@ Module(
           Call(
             Name(
               'Counter',
-              Load(),
               lineno=9,
               col_offset=11,
               end_lineno=9,
@@ -110,13 +109,11 @@ Module(
                   Attribute(
                     Name(
                       'word',
-                      Load(),
                       lineno=9,
                       col_offset=19,
                       end_lineno=9,
                       end_col_offset=23),
                     'group',
-                    Load(),
                     lineno=9,
                     col_offset=19,
                     end_lineno=9,
@@ -145,13 +142,11 @@ Module(
                       Attribute(
                         Name(
                           'WORDS',
-                          Load(),
                           lineno=9,
                           col_offset=45,
                           end_lineno=9,
                           end_col_offset=50),
                         'finditer',
-                        Load(),
                         lineno=9,
                         col_offset=45,
                         end_lineno=9,
@@ -161,13 +156,11 @@ Module(
                           Attribute(
                             Name(
                               'text',
-                              Load(),
                               lineno=9,
                               col_offset=60,
                               end_lineno=9,
                               end_col_offset=64),
                             'lower',
-                            Load(),
                             lineno=9,
                             col_offset=60,
                             end_lineno=9,
@@ -211,6 +204,7 @@ Module(
           col_offset=7,
           end_lineno=1,
           end_col_offset=9)],
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -224,6 +218,7 @@ Module(
           col_offset=24,
           end_lineno=2,
           end_col_offset=31)],
+      0,
       0,
       lineno=2,
       col_offset=0,
@@ -242,13 +237,11 @@ Module(
         Attribute(
           Name(
             're',
-            Load(),
             lineno=5,
             col_offset=8,
             end_lineno=5,
             end_col_offset=10),
           'compile',
-          Load(),
           lineno=5,
           col_offset=8,
           end_lineno=5,
@@ -284,7 +277,6 @@ Module(
           Call(
             Name(
               'Counter',
-              Load(),
               lineno=9,
               col_offset=11,
               end_lineno=9,
@@ -295,13 +287,11 @@ Module(
                   Attribute(
                     Name(
                       'placeholder_3',
-                      Load(),
                       lineno=9,
                       col_offset=19,
                       end_lineno=9,
                       end_col_offset=23),
                     'group',
-                    Load(),
                     lineno=9,
                     col_offset=19,
                     end_lineno=9,
@@ -330,13 +320,11 @@ Module(
                       Attribute(
                         Name(
                           'placeholder_0',
-                          Load(),
                           lineno=9,
                           col_offset=45,
                           end_lineno=9,
                           end_col_offset=50),
                         'finditer',
-                        Load(),
                         lineno=9,
                         col_offset=45,
                         end_lineno=9,
@@ -346,13 +334,11 @@ Module(
                           Attribute(
                             Name(
                               'placeholder_2',
-                              Load(),
                               lineno=9,
                               col_offset=60,
                               end_lineno=9,
                               end_col_offset=64),
                             'lower',
-                            Load(),
                             lineno=9,
                             col_offset=60,
                             end_lineno=9,

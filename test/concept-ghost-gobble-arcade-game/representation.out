@@ -65,14 +65,12 @@ Module(
             [
               Name(
                 'power_pellet_active',
-                Load(),
                 lineno=12,
                 col_offset=11,
                 end_lineno=12,
                 end_col_offset=30),
               Name(
                 'touching_ghost',
-                Load(),
                 lineno=12,
                 col_offset=35,
                 end_lineno=12,
@@ -124,14 +122,12 @@ Module(
             [
               Name(
                 'touching_power_pellet',
-                Load(),
                 lineno=23,
                 col_offset=11,
                 end_lineno=23,
                 end_col_offset=32),
               Name(
                 'touching_dot',
-                Load(),
                 lineno=23,
                 col_offset=36,
                 end_lineno=23,
@@ -185,7 +181,6 @@ Module(
                 Not(),
                 Name(
                   'power_pellet_active',
-                  Load(),
                   lineno=34,
                   col_offset=15,
                   end_lineno=34,
@@ -196,7 +191,6 @@ Module(
                 end_col_offset=34),
               Name(
                 'touching_ghost',
-                Load(),
                 lineno=34,
                 col_offset=39,
                 end_lineno=34,
@@ -254,7 +248,6 @@ Module(
             [
               Name(
                 'has_eaten_all_dots',
-                Load(),
                 lineno=46,
                 col_offset=11,
                 end_lineno=46,
@@ -264,7 +257,6 @@ Module(
                 Call(
                   Name(
                     'lose',
-                    Load(),
                     lineno=46,
                     col_offset=38,
                     end_lineno=46,
@@ -272,14 +264,12 @@ Module(
                   [
                     Name(
                       'power_pellet_active',
-                      Load(),
                       lineno=46,
                       col_offset=43,
                       end_lineno=46,
                       end_col_offset=62),
                     Name(
                       'touching_ghost',
-                      Load(),
                       lineno=46,
                       col_offset=64,
                       end_lineno=46,
@@ -333,14 +323,12 @@ Module(
             [
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=12,
                 col_offset=11,
                 end_lineno=12,
                 end_col_offset=30),
               Name(
                 'placeholder_2',
-                Load(),
                 lineno=12,
                 col_offset=35,
                 end_lineno=12,
@@ -381,14 +369,12 @@ Module(
             [
               Name(
                 'placeholder_4',
-                Load(),
                 lineno=23,
                 col_offset=11,
                 end_lineno=23,
                 end_col_offset=32),
               Name(
                 'placeholder_5',
-                Load(),
                 lineno=23,
                 col_offset=36,
                 end_lineno=23,
@@ -431,7 +417,6 @@ Module(
                 Not(),
                 Name(
                   'placeholder_1',
-                  Load(),
                   lineno=34,
                   col_offset=15,
                   end_lineno=34,
@@ -442,7 +427,6 @@ Module(
                 end_col_offset=34),
               Name(
                 'placeholder_2',
-                Load(),
                 lineno=34,
                 col_offset=39,
                 end_lineno=34,
@@ -489,7 +473,6 @@ Module(
             [
               Name(
                 'placeholder_8',
-                Load(),
                 lineno=46,
                 col_offset=11,
                 end_lineno=46,
@@ -499,7 +482,6 @@ Module(
                 Call(
                   Name(
                     'placeholder_6',
-                    Load(),
                     lineno=46,
                     col_offset=38,
                     end_lineno=46,
@@ -507,14 +489,12 @@ Module(
                   [
                     Name(
                       'placeholder_1',
-                      Load(),
                       lineno=46,
                       col_offset=43,
                       end_lineno=46,
                       end_col_offset=62),
                     Name(
                       'placeholder_2',
-                      Load(),
                       lineno=46,
                       col_offset=64,
                       end_lineno=46,

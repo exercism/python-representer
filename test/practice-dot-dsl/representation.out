@@ -103,7 +103,6 @@ Module(
       Call(
         Name(
           'range',
-          Load(),
           lineno=1,
           col_offset=19,
           end_lineno=1,
@@ -157,7 +156,6 @@ Module(
                 Attribute(
                   Name(
                     'self',
-                    Load(),
                     lineno=6,
                     col_offset=8,
                     end_lineno=6,
@@ -170,7 +168,6 @@ Module(
                   end_col_offset=17)],
               Name(
                 'name',
-                Load(),
                 lineno=6,
                 col_offset=20,
                 end_lineno=6,
@@ -184,7 +181,6 @@ Module(
                 Attribute(
                   Name(
                     'self',
-                    Load(),
                     lineno=7,
                     col_offset=8,
                     end_lineno=7,
@@ -197,7 +193,6 @@ Module(
                   end_col_offset=18)],
               Name(
                 'attrs',
-                Load(),
                 lineno=7,
                 col_offset=21,
                 end_lineno=7,
@@ -236,13 +231,11 @@ Module(
                     Attribute(
                       Name(
                         'self',
-                        Load(),
                         lineno=10,
                         col_offset=15,
                         end_lineno=10,
                         end_col_offset=19),
                       'name',
-                      Load(),
                       lineno=10,
                       col_offset=15,
                       end_lineno=10,
@@ -253,13 +246,11 @@ Module(
                       Attribute(
                         Name(
                           'other',
-                          Load(),
                           lineno=10,
                           col_offset=28,
                           end_lineno=10,
                           end_col_offset=33),
                         'name',
-                        Load(),
                         lineno=10,
                         col_offset=28,
                         end_lineno=10,
@@ -272,13 +263,11 @@ Module(
                     Attribute(
                       Name(
                         'self',
-                        Load(),
                         lineno=10,
                         col_offset=43,
                         end_lineno=10,
                         end_col_offset=47),
                       'attrs',
-                      Load(),
                       lineno=10,
                       col_offset=43,
                       end_lineno=10,
@@ -289,13 +278,11 @@ Module(
                       Attribute(
                         Name(
                           'other',
-                          Load(),
                           lineno=10,
                           col_offset=57,
                           end_lineno=10,
                           end_col_offset=62),
                         'attrs',
-                        Load(),
                         lineno=10,
                         col_offset=57,
                         end_lineno=10,
@@ -360,7 +347,6 @@ Module(
                 Attribute(
                   Name(
                     'self',
-                    Load(),
                     lineno=15,
                     col_offset=8,
                     end_lineno=15,
@@ -373,7 +359,6 @@ Module(
                   end_col_offset=16)],
               Name(
                 'src',
-                Load(),
                 lineno=15,
                 col_offset=19,
                 end_lineno=15,
@@ -387,7 +372,6 @@ Module(
                 Attribute(
                   Name(
                     'self',
-                    Load(),
                     lineno=16,
                     col_offset=8,
                     end_lineno=16,
@@ -400,7 +384,6 @@ Module(
                   end_col_offset=16)],
               Name(
                 'dst',
-                Load(),
                 lineno=16,
                 col_offset=19,
                 end_lineno=16,
@@ -414,7 +397,6 @@ Module(
                 Attribute(
                   Name(
                     'self',
-                    Load(),
                     lineno=17,
                     col_offset=8,
                     end_lineno=17,
@@ -427,7 +409,6 @@ Module(
                   end_col_offset=18)],
               Name(
                 'attrs',
-                Load(),
                 lineno=17,
                 col_offset=21,
                 end_lineno=17,
@@ -466,13 +447,11 @@ Module(
                     Attribute(
                       Name(
                         'self',
-                        Load(),
                         lineno=20,
                         col_offset=16,
                         end_lineno=20,
                         end_col_offset=20),
                       'src',
-                      Load(),
                       lineno=20,
                       col_offset=16,
                       end_lineno=20,
@@ -483,13 +462,11 @@ Module(
                       Attribute(
                         Name(
                           'other',
-                          Load(),
                           lineno=20,
                           col_offset=28,
                           end_lineno=20,
                           end_col_offset=33),
                         'src',
-                        Load(),
                         lineno=20,
                         col_offset=28,
                         end_lineno=20,
@@ -502,13 +479,11 @@ Module(
                     Attribute(
                       Name(
                         'self',
-                        Load(),
                         lineno=21,
                         col_offset=16,
                         end_lineno=21,
                         end_col_offset=20),
                       'dst',
-                      Load(),
                       lineno=21,
                       col_offset=16,
                       end_lineno=21,
@@ -519,13 +494,11 @@ Module(
                       Attribute(
                         Name(
                           'other',
-                          Load(),
                           lineno=21,
                           col_offset=28,
                           end_lineno=21,
                           end_col_offset=33),
                         'dst',
-                        Load(),
                         lineno=21,
                         col_offset=28,
                         end_lineno=21,
@@ -538,13 +511,11 @@ Module(
                     Attribute(
                       Name(
                         'self',
-                        Load(),
                         lineno=22,
                         col_offset=16,
                         end_lineno=22,
                         end_col_offset=20),
                       'attrs',
-                      Load(),
                       lineno=22,
                       col_offset=16,
                       end_lineno=22,
@@ -555,13 +526,11 @@ Module(
                       Attribute(
                         Name(
                           'other',
-                          Load(),
                           lineno=22,
                           col_offset=30,
                           end_lineno=22,
                           end_col_offset=35),
                         'attrs',
-                        Load(),
                         lineno=22,
                         col_offset=30,
                         end_lineno=22,
@@ -621,7 +590,6 @@ Module(
                 Attribute(
                   Name(
                     'self',
-                    Load(),
                     lineno=27,
                     col_offset=8,
                     end_lineno=27,
@@ -633,8 +601,6 @@ Module(
                   end_lineno=27,
                   end_col_offset=18)],
               List(
-                [],
-                Load(),
                 lineno=27,
                 col_offset=21,
                 end_lineno=27,
@@ -648,7 +614,6 @@ Module(
                 Attribute(
                   Name(
                     'self',
-                    Load(),
                     lineno=28,
                     col_offset=8,
                     end_lineno=28,
@@ -660,8 +625,6 @@ Module(
                   end_lineno=28,
                   end_col_offset=18)],
               List(
-                [],
-                Load(),
                 lineno=28,
                 col_offset=21,
                 end_lineno=28,
@@ -675,7 +638,6 @@ Module(
                 Attribute(
                   Name(
                     'self',
-                    Load(),
                     lineno=29,
                     col_offset=8,
                     end_lineno=29,
@@ -699,7 +661,6 @@ Module(
               Compare(
                 Name(
                   'data',
-                  Load(),
                   lineno=31,
                   col_offset=11,
                   end_lineno=31,
@@ -728,8 +689,6 @@ Module(
                       end_lineno=32,
                       end_col_offset=16)],
                   List(
-                    [],
-                    Load(),
                     lineno=32,
                     col_offset=19,
                     end_lineno=32,
@@ -748,7 +707,6 @@ Module(
                 Call(
                   Name(
                     'isinstance',
-                    Load(),
                     lineno=34,
                     col_offset=15,
                     end_lineno=34,
@@ -756,14 +714,12 @@ Module(
                   [
                     Name(
                       'data',
-                      Load(),
                       lineno=34,
                       col_offset=26,
                       end_lineno=34,
                       end_col_offset=30),
                     Name(
                       'list',
-                      Load(),
                       lineno=34,
                       col_offset=32,
                       end_lineno=34,
@@ -781,7 +737,6 @@ Module(
                   Call(
                     Name(
                       'TypeError',
-                      Load(),
                       lineno=35,
                       col_offset=18,
                       end_lineno=35,
@@ -815,7 +770,6 @@ Module(
                 end_col_offset=16),
               Name(
                 'data',
-                Load(),
                 lineno=37,
                 col_offset=20,
                 end_lineno=37,
@@ -826,7 +780,6 @@ Module(
                     Call(
                       Name(
                         'len',
-                        Load(),
                         lineno=38,
                         col_offset=15,
                         end_lineno=38,
@@ -834,7 +787,6 @@ Module(
                       [
                         Name(
                           'item',
-                          Load(),
                           lineno=38,
                           col_offset=19,
                           end_lineno=38,
@@ -861,7 +813,6 @@ Module(
                       Call(
                         Name(
                           'TypeError',
-                          Load(),
                           lineno=39,
                           col_offset=22,
                           end_lineno=39,
@@ -897,7 +848,6 @@ Module(
                   Subscript(
                     Name(
                       'item',
-                      Load(),
                       lineno=41,
                       col_offset=20,
                       end_lineno=41,
@@ -908,7 +858,6 @@ Module(
                       col_offset=25,
                       end_lineno=41,
                       end_col_offset=26),
-                    Load(),
                     lineno=41,
                     col_offset=20,
                     end_lineno=41,
@@ -921,7 +870,6 @@ Module(
                   Compare(
                     Name(
                       'type_',
-                      Load(),
                       lineno=42,
                       col_offset=15,
                       end_lineno=42,
@@ -931,7 +879,6 @@ Module(
                     [
                       Name(
                         'ATTR',
-                        Load(),
                         lineno=42,
                         col_offset=24,
                         end_lineno=42,
@@ -946,7 +893,6 @@ Module(
                         Call(
                           Name(
                             'len',
-                            Load(),
                             lineno=43,
                             col_offset=19,
                             end_lineno=43,
@@ -954,7 +900,6 @@ Module(
                           [
                             Name(
                               'item',
-                              Load(),
                               lineno=43,
                               col_offset=23,
                               end_lineno=43,
@@ -981,7 +926,6 @@ Module(
                           Call(
                             Name(
                               'ValueError',
-                              Load(),
                               lineno=44,
                               col_offset=26,
                               end_lineno=44,
@@ -1011,13 +955,11 @@ Module(
                           Attribute(
                             Name(
                               'self',
-                              Load(),
                               lineno=45,
                               col_offset=16,
                               end_lineno=45,
                               end_col_offset=20),
                             'attrs',
-                            Load(),
                             lineno=45,
                             col_offset=16,
                             end_lineno=45,
@@ -1025,7 +967,6 @@ Module(
                           Subscript(
                             Name(
                               'item',
-                              Load(),
                               lineno=45,
                               col_offset=27,
                               end_lineno=45,
@@ -1036,7 +977,6 @@ Module(
                               col_offset=32,
                               end_lineno=45,
                               end_col_offset=33),
-                            Load(),
                             lineno=45,
                             col_offset=27,
                             end_lineno=45,
@@ -1049,7 +989,6 @@ Module(
                       Subscript(
                         Name(
                           'item',
-                          Load(),
                           lineno=45,
                           col_offset=38,
                           end_lineno=45,
@@ -1060,7 +999,6 @@ Module(
                           col_offset=43,
                           end_lineno=45,
                           end_col_offset=44),
-                        Load(),
                         lineno=45,
                         col_offset=38,
                         end_lineno=45,
@@ -1074,7 +1012,6 @@ Module(
                       Compare(
                         Name(
                           'type_',
-                          Load(),
                           lineno=46,
                           col_offset=17,
                           end_lineno=46,
@@ -1084,7 +1021,6 @@ Module(
                         [
                           Name(
                             'NODE',
-                            Load(),
                             lineno=46,
                             col_offset=26,
                             end_lineno=46,
@@ -1099,7 +1035,6 @@ Module(
                             Call(
                               Name(
                                 'len',
-                                Load(),
                                 lineno=47,
                                 col_offset=19,
                                 end_lineno=47,
@@ -1107,7 +1042,6 @@ Module(
                               [
                                 Name(
                                   'item',
-                                  Load(),
                                   lineno=47,
                                   col_offset=23,
                                   end_lineno=47,
@@ -1134,7 +1068,6 @@ Module(
                               Call(
                                 Name(
                                   'ValueError',
-                                  Load(),
                                   lineno=48,
                                   col_offset=26,
                                   end_lineno=48,
@@ -1164,19 +1097,16 @@ Module(
                               Attribute(
                                 Name(
                                   'self',
-                                  Load(),
                                   lineno=49,
                                   col_offset=16,
                                   end_lineno=49,
                                   end_col_offset=20),
                                 'nodes',
-                                Load(),
                                 lineno=49,
                                 col_offset=16,
                                 end_lineno=49,
                                 end_col_offset=26),
                               'append',
-                              Load(),
                               lineno=49,
                               col_offset=16,
                               end_lineno=49,
@@ -1185,7 +1115,6 @@ Module(
                               Call(
                                 Name(
                                   'Node',
-                                  Load(),
                                   lineno=49,
                                   col_offset=34,
                                   end_lineno=49,
@@ -1194,7 +1123,6 @@ Module(
                                   Subscript(
                                     Name(
                                       'item',
-                                      Load(),
                                       lineno=49,
                                       col_offset=39,
                                       end_lineno=49,
@@ -1205,7 +1133,6 @@ Module(
                                       col_offset=44,
                                       end_lineno=49,
                                       end_col_offset=45),
-                                    Load(),
                                     lineno=49,
                                     col_offset=39,
                                     end_lineno=49,
@@ -1213,7 +1140,6 @@ Module(
                                   Subscript(
                                     Name(
                                       'item',
-                                      Load(),
                                       lineno=49,
                                       col_offset=48,
                                       end_lineno=49,
@@ -1224,7 +1150,6 @@ Module(
                                       col_offset=53,
                                       end_lineno=49,
                                       end_col_offset=54),
-                                    Load(),
                                     lineno=49,
                                     col_offset=48,
                                     end_lineno=49,
@@ -1246,7 +1171,6 @@ Module(
                           Compare(
                             Name(
                               'type_',
-                              Load(),
                               lineno=50,
                               col_offset=17,
                               end_lineno=50,
@@ -1256,7 +1180,6 @@ Module(
                             [
                               Name(
                                 'EDGE',
-                                Load(),
                                 lineno=50,
                                 col_offset=26,
                                 end_lineno=50,
@@ -1271,7 +1194,6 @@ Module(
                                 Call(
                                   Name(
                                     'len',
-                                    Load(),
                                     lineno=51,
                                     col_offset=19,
                                     end_lineno=51,
@@ -1279,7 +1201,6 @@ Module(
                                   [
                                     Name(
                                       'item',
-                                      Load(),
                                       lineno=51,
                                       col_offset=23,
                                       end_lineno=51,
@@ -1306,7 +1227,6 @@ Module(
                                   Call(
                                     Name(
                                       'ValueError',
-                                      Load(),
                                       lineno=52,
                                       col_offset=26,
                                       end_lineno=52,
@@ -1336,19 +1256,16 @@ Module(
                                   Attribute(
                                     Name(
                                       'self',
-                                      Load(),
                                       lineno=53,
                                       col_offset=16,
                                       end_lineno=53,
                                       end_col_offset=20),
                                     'edges',
-                                    Load(),
                                     lineno=53,
                                     col_offset=16,
                                     end_lineno=53,
                                     end_col_offset=26),
                                   'append',
-                                  Load(),
                                   lineno=53,
                                   col_offset=16,
                                   end_lineno=53,
@@ -1357,7 +1274,6 @@ Module(
                                   Call(
                                     Name(
                                       'Edge',
-                                      Load(),
                                       lineno=53,
                                       col_offset=34,
                                       end_lineno=53,
@@ -1366,7 +1282,6 @@ Module(
                                       Subscript(
                                         Name(
                                           'item',
-                                          Load(),
                                           lineno=53,
                                           col_offset=39,
                                           end_lineno=53,
@@ -1377,7 +1292,6 @@ Module(
                                           col_offset=44,
                                           end_lineno=53,
                                           end_col_offset=45),
-                                        Load(),
                                         lineno=53,
                                         col_offset=39,
                                         end_lineno=53,
@@ -1385,7 +1299,6 @@ Module(
                                       Subscript(
                                         Name(
                                           'item',
-                                          Load(),
                                           lineno=53,
                                           col_offset=48,
                                           end_lineno=53,
@@ -1396,7 +1309,6 @@ Module(
                                           col_offset=53,
                                           end_lineno=53,
                                           end_col_offset=54),
-                                        Load(),
                                         lineno=53,
                                         col_offset=48,
                                         end_lineno=53,
@@ -1404,7 +1316,6 @@ Module(
                                       Subscript(
                                         Name(
                                           'item',
-                                          Load(),
                                           lineno=53,
                                           col_offset=57,
                                           end_lineno=53,
@@ -1415,7 +1326,6 @@ Module(
                                           col_offset=62,
                                           end_lineno=53,
                                           end_col_offset=63),
-                                        Load(),
                                         lineno=53,
                                         col_offset=57,
                                         end_lineno=53,
@@ -1437,7 +1347,6 @@ Module(
                               Call(
                                 Name(
                                   'ValueError',
-                                  Load(),
                                   lineno=55,
                                   col_offset=22,
                                   end_lineno=55,
@@ -1519,7 +1428,6 @@ Module(
       Call(
         Name(
           'range',
-          Load(),
           lineno=1,
           col_offset=19,
           end_lineno=1,
@@ -1573,7 +1481,6 @@ Module(
                 Attribute(
                   Name(
                     'self',
-                    Load(),
                     lineno=6,
                     col_offset=8,
                     end_lineno=6,
@@ -1586,7 +1493,6 @@ Module(
                   end_col_offset=17)],
               Name(
                 'placeholder_5',
-                Load(),
                 lineno=6,
                 col_offset=20,
                 end_lineno=6,
@@ -1600,7 +1506,6 @@ Module(
                 Attribute(
                   Name(
                     'self',
-                    Load(),
                     lineno=7,
                     col_offset=8,
                     end_lineno=7,
@@ -1613,7 +1518,6 @@ Module(
                   end_col_offset=18)],
               Name(
                 'placeholder_6',
-                Load(),
                 lineno=7,
                 col_offset=21,
                 end_lineno=7,
@@ -1652,13 +1556,11 @@ Module(
                     Attribute(
                       Name(
                         'self',
-                        Load(),
                         lineno=10,
                         col_offset=15,
                         end_lineno=10,
                         end_col_offset=19),
                       'placeholder_5',
-                      Load(),
                       lineno=10,
                       col_offset=15,
                       end_lineno=10,
@@ -1669,13 +1571,11 @@ Module(
                       Attribute(
                         Name(
                           'placeholder_8',
-                          Load(),
                           lineno=10,
                           col_offset=28,
                           end_lineno=10,
                           end_col_offset=33),
                         'placeholder_5',
-                        Load(),
                         lineno=10,
                         col_offset=28,
                         end_lineno=10,
@@ -1688,13 +1588,11 @@ Module(
                     Attribute(
                       Name(
                         'self',
-                        Load(),
                         lineno=10,
                         col_offset=43,
                         end_lineno=10,
                         end_col_offset=47),
                       'placeholder_6',
-                      Load(),
                       lineno=10,
                       col_offset=43,
                       end_lineno=10,
@@ -1705,13 +1603,11 @@ Module(
                       Attribute(
                         Name(
                           'placeholder_8',
-                          Load(),
                           lineno=10,
                           col_offset=57,
                           end_lineno=10,
                           end_col_offset=62),
                         'placeholder_6',
-                        Load(),
                         lineno=10,
                         col_offset=57,
                         end_lineno=10,
@@ -1776,7 +1672,6 @@ Module(
                 Attribute(
                   Name(
                     'self',
-                    Load(),
                     lineno=15,
                     col_offset=8,
                     end_lineno=15,
@@ -1789,7 +1684,6 @@ Module(
                   end_col_offset=16)],
               Name(
                 'placeholder_10',
-                Load(),
                 lineno=15,
                 col_offset=19,
                 end_lineno=15,
@@ -1803,7 +1697,6 @@ Module(
                 Attribute(
                   Name(
                     'self',
-                    Load(),
                     lineno=16,
                     col_offset=8,
                     end_lineno=16,
@@ -1816,7 +1709,6 @@ Module(
                   end_col_offset=16)],
               Name(
                 'placeholder_11',
-                Load(),
                 lineno=16,
                 col_offset=19,
                 end_lineno=16,
@@ -1830,7 +1722,6 @@ Module(
                 Attribute(
                   Name(
                     'self',
-                    Load(),
                     lineno=17,
                     col_offset=8,
                     end_lineno=17,
@@ -1843,7 +1734,6 @@ Module(
                   end_col_offset=18)],
               Name(
                 'placeholder_6',
-                Load(),
                 lineno=17,
                 col_offset=21,
                 end_lineno=17,
@@ -1882,13 +1772,11 @@ Module(
                     Attribute(
                       Name(
                         'self',
-                        Load(),
                         lineno=20,
                         col_offset=16,
                         end_lineno=20,
                         end_col_offset=20),
                       'placeholder_10',
-                      Load(),
                       lineno=20,
                       col_offset=16,
                       end_lineno=20,
@@ -1899,13 +1787,11 @@ Module(
                       Attribute(
                         Name(
                           'placeholder_8',
-                          Load(),
                           lineno=20,
                           col_offset=28,
                           end_lineno=20,
                           end_col_offset=33),
                         'placeholder_10',
-                        Load(),
                         lineno=20,
                         col_offset=28,
                         end_lineno=20,
@@ -1918,13 +1804,11 @@ Module(
                     Attribute(
                       Name(
                         'self',
-                        Load(),
                         lineno=21,
                         col_offset=16,
                         end_lineno=21,
                         end_col_offset=20),
                       'placeholder_11',
-                      Load(),
                       lineno=21,
                       col_offset=16,
                       end_lineno=21,
@@ -1935,13 +1819,11 @@ Module(
                       Attribute(
                         Name(
                           'placeholder_8',
-                          Load(),
                           lineno=21,
                           col_offset=28,
                           end_lineno=21,
                           end_col_offset=33),
                         'placeholder_11',
-                        Load(),
                         lineno=21,
                         col_offset=28,
                         end_lineno=21,
@@ -1954,13 +1836,11 @@ Module(
                     Attribute(
                       Name(
                         'self',
-                        Load(),
                         lineno=22,
                         col_offset=16,
                         end_lineno=22,
                         end_col_offset=20),
                       'placeholder_6',
-                      Load(),
                       lineno=22,
                       col_offset=16,
                       end_lineno=22,
@@ -1971,13 +1851,11 @@ Module(
                       Attribute(
                         Name(
                           'placeholder_8',
-                          Load(),
                           lineno=22,
                           col_offset=30,
                           end_lineno=22,
                           end_col_offset=35),
                         'placeholder_6',
-                        Load(),
                         lineno=22,
                         col_offset=30,
                         end_lineno=22,
@@ -2037,7 +1915,6 @@ Module(
                 Attribute(
                   Name(
                     'self',
-                    Load(),
                     lineno=27,
                     col_offset=8,
                     end_lineno=27,
@@ -2049,8 +1926,6 @@ Module(
                   end_lineno=27,
                   end_col_offset=18)],
               List(
-                [],
-                Load(),
                 lineno=27,
                 col_offset=21,
                 end_lineno=27,
@@ -2064,7 +1939,6 @@ Module(
                 Attribute(
                   Name(
                     'self',
-                    Load(),
                     lineno=28,
                     col_offset=8,
                     end_lineno=28,
@@ -2076,8 +1950,6 @@ Module(
                   end_lineno=28,
                   end_col_offset=18)],
               List(
-                [],
-                Load(),
                 lineno=28,
                 col_offset=21,
                 end_lineno=28,
@@ -2091,7 +1963,6 @@ Module(
                 Attribute(
                   Name(
                     'self',
-                    Load(),
                     lineno=29,
                     col_offset=8,
                     end_lineno=29,
@@ -2115,7 +1986,6 @@ Module(
               Compare(
                 Name(
                   'placeholder_13',
-                  Load(),
                   lineno=31,
                   col_offset=11,
                   end_lineno=31,
@@ -2144,8 +2014,6 @@ Module(
                       end_lineno=32,
                       end_col_offset=16)],
                   List(
-                    [],
-                    Load(),
                     lineno=32,
                     col_offset=19,
                     end_lineno=32,
@@ -2164,7 +2032,6 @@ Module(
                 Call(
                   Name(
                     'isinstance',
-                    Load(),
                     lineno=34,
                     col_offset=15,
                     end_lineno=34,
@@ -2172,14 +2039,12 @@ Module(
                   [
                     Name(
                       'placeholder_13',
-                      Load(),
                       lineno=34,
                       col_offset=26,
                       end_lineno=34,
                       end_col_offset=30),
                     Name(
                       'list',
-                      Load(),
                       lineno=34,
                       col_offset=32,
                       end_lineno=34,
@@ -2197,7 +2062,6 @@ Module(
                   Call(
                     Name(
                       'TypeError',
-                      Load(),
                       lineno=35,
                       col_offset=18,
                       end_lineno=35,
@@ -2231,7 +2095,6 @@ Module(
                 end_col_offset=16),
               Name(
                 'placeholder_13',
-                Load(),
                 lineno=37,
                 col_offset=20,
                 end_lineno=37,
@@ -2242,7 +2105,6 @@ Module(
                     Call(
                       Name(
                         'len',
-                        Load(),
                         lineno=38,
                         col_offset=15,
                         end_lineno=38,
@@ -2250,7 +2112,6 @@ Module(
                       [
                         Name(
                           'placeholder_16',
-                          Load(),
                           lineno=38,
                           col_offset=19,
                           end_lineno=38,
@@ -2277,7 +2138,6 @@ Module(
                       Call(
                         Name(
                           'TypeError',
-                          Load(),
                           lineno=39,
                           col_offset=22,
                           end_lineno=39,
@@ -2313,7 +2173,6 @@ Module(
                   Subscript(
                     Name(
                       'placeholder_16',
-                      Load(),
                       lineno=41,
                       col_offset=20,
                       end_lineno=41,
@@ -2324,7 +2183,6 @@ Module(
                       col_offset=25,
                       end_lineno=41,
                       end_col_offset=26),
-                    Load(),
                     lineno=41,
                     col_offset=20,
                     end_lineno=41,
@@ -2337,7 +2195,6 @@ Module(
                   Compare(
                     Name(
                       'placeholder_17',
-                      Load(),
                       lineno=42,
                       col_offset=15,
                       end_lineno=42,
@@ -2347,7 +2204,6 @@ Module(
                     [
                       Name(
                         'placeholder_2',
-                        Load(),
                         lineno=42,
                         col_offset=24,
                         end_lineno=42,
@@ -2362,7 +2218,6 @@ Module(
                         Call(
                           Name(
                             'len',
-                            Load(),
                             lineno=43,
                             col_offset=19,
                             end_lineno=43,
@@ -2370,7 +2225,6 @@ Module(
                           [
                             Name(
                               'placeholder_16',
-                              Load(),
                               lineno=43,
                               col_offset=23,
                               end_lineno=43,
@@ -2397,7 +2251,6 @@ Module(
                           Call(
                             Name(
                               'ValueError',
-                              Load(),
                               lineno=44,
                               col_offset=26,
                               end_lineno=44,
@@ -2427,13 +2280,11 @@ Module(
                           Attribute(
                             Name(
                               'self',
-                              Load(),
                               lineno=45,
                               col_offset=16,
                               end_lineno=45,
                               end_col_offset=20),
                             'placeholder_6',
-                            Load(),
                             lineno=45,
                             col_offset=16,
                             end_lineno=45,
@@ -2441,7 +2292,6 @@ Module(
                           Subscript(
                             Name(
                               'placeholder_16',
-                              Load(),
                               lineno=45,
                               col_offset=27,
                               end_lineno=45,
@@ -2452,7 +2302,6 @@ Module(
                               col_offset=32,
                               end_lineno=45,
                               end_col_offset=33),
-                            Load(),
                             lineno=45,
                             col_offset=27,
                             end_lineno=45,
@@ -2465,7 +2314,6 @@ Module(
                       Subscript(
                         Name(
                           'placeholder_16',
-                          Load(),
                           lineno=45,
                           col_offset=38,
                           end_lineno=45,
@@ -2476,7 +2324,6 @@ Module(
                           col_offset=43,
                           end_lineno=45,
                           end_col_offset=44),
-                        Load(),
                         lineno=45,
                         col_offset=38,
                         end_lineno=45,
@@ -2490,7 +2337,6 @@ Module(
                       Compare(
                         Name(
                           'placeholder_17',
-                          Load(),
                           lineno=46,
                           col_offset=17,
                           end_lineno=46,
@@ -2500,7 +2346,6 @@ Module(
                         [
                           Name(
                             'placeholder_0',
-                            Load(),
                             lineno=46,
                             col_offset=26,
                             end_lineno=46,
@@ -2515,7 +2360,6 @@ Module(
                             Call(
                               Name(
                                 'len',
-                                Load(),
                                 lineno=47,
                                 col_offset=19,
                                 end_lineno=47,
@@ -2523,7 +2367,6 @@ Module(
                               [
                                 Name(
                                   'placeholder_16',
-                                  Load(),
                                   lineno=47,
                                   col_offset=23,
                                   end_lineno=47,
@@ -2550,7 +2393,6 @@ Module(
                               Call(
                                 Name(
                                   'ValueError',
-                                  Load(),
                                   lineno=48,
                                   col_offset=26,
                                   end_lineno=48,
@@ -2580,19 +2422,16 @@ Module(
                               Attribute(
                                 Name(
                                   'self',
-                                  Load(),
                                   lineno=49,
                                   col_offset=16,
                                   end_lineno=49,
                                   end_col_offset=20),
                                 'placeholder_14',
-                                Load(),
                                 lineno=49,
                                 col_offset=16,
                                 end_lineno=49,
                                 end_col_offset=26),
                               'append',
-                              Load(),
                               lineno=49,
                               col_offset=16,
                               end_lineno=49,
@@ -2601,7 +2440,6 @@ Module(
                               Call(
                                 Name(
                                   'placeholder_3',
-                                  Load(),
                                   lineno=49,
                                   col_offset=34,
                                   end_lineno=49,
@@ -2610,7 +2448,6 @@ Module(
                                   Subscript(
                                     Name(
                                       'placeholder_16',
-                                      Load(),
                                       lineno=49,
                                       col_offset=39,
                                       end_lineno=49,
@@ -2621,7 +2458,6 @@ Module(
                                       col_offset=44,
                                       end_lineno=49,
                                       end_col_offset=45),
-                                    Load(),
                                     lineno=49,
                                     col_offset=39,
                                     end_lineno=49,
@@ -2629,7 +2465,6 @@ Module(
                                   Subscript(
                                     Name(
                                       'placeholder_16',
-                                      Load(),
                                       lineno=49,
                                       col_offset=48,
                                       end_lineno=49,
@@ -2640,7 +2475,6 @@ Module(
                                       col_offset=53,
                                       end_lineno=49,
                                       end_col_offset=54),
-                                    Load(),
                                     lineno=49,
                                     col_offset=48,
                                     end_lineno=49,
@@ -2662,7 +2496,6 @@ Module(
                           Compare(
                             Name(
                               'placeholder_17',
-                              Load(),
                               lineno=50,
                               col_offset=17,
                               end_lineno=50,
@@ -2672,7 +2505,6 @@ Module(
                             [
                               Name(
                                 'placeholder_1',
-                                Load(),
                                 lineno=50,
                                 col_offset=26,
                                 end_lineno=50,
@@ -2687,7 +2519,6 @@ Module(
                                 Call(
                                   Name(
                                     'len',
-                                    Load(),
                                     lineno=51,
                                     col_offset=19,
                                     end_lineno=51,
@@ -2695,7 +2526,6 @@ Module(
                                   [
                                     Name(
                                       'placeholder_16',
-                                      Load(),
                                       lineno=51,
                                       col_offset=23,
                                       end_lineno=51,
@@ -2722,7 +2552,6 @@ Module(
                                   Call(
                                     Name(
                                       'ValueError',
-                                      Load(),
                                       lineno=52,
                                       col_offset=26,
                                       end_lineno=52,
@@ -2752,19 +2581,16 @@ Module(
                                   Attribute(
                                     Name(
                                       'self',
-                                      Load(),
                                       lineno=53,
                                       col_offset=16,
                                       end_lineno=53,
                                       end_col_offset=20),
                                     'placeholder_15',
-                                    Load(),
                                     lineno=53,
                                     col_offset=16,
                                     end_lineno=53,
                                     end_col_offset=26),
                                   'append',
-                                  Load(),
                                   lineno=53,
                                   col_offset=16,
                                   end_lineno=53,
@@ -2773,7 +2599,6 @@ Module(
                                   Call(
                                     Name(
                                       'placeholder_9',
-                                      Load(),
                                       lineno=53,
                                       col_offset=34,
                                       end_lineno=53,
@@ -2782,7 +2607,6 @@ Module(
                                       Subscript(
                                         Name(
                                           'placeholder_16',
-                                          Load(),
                                           lineno=53,
                                           col_offset=39,
                                           end_lineno=53,
@@ -2793,7 +2617,6 @@ Module(
                                           col_offset=44,
                                           end_lineno=53,
                                           end_col_offset=45),
-                                        Load(),
                                         lineno=53,
                                         col_offset=39,
                                         end_lineno=53,
@@ -2801,7 +2624,6 @@ Module(
                                       Subscript(
                                         Name(
                                           'placeholder_16',
-                                          Load(),
                                           lineno=53,
                                           col_offset=48,
                                           end_lineno=53,
@@ -2812,7 +2634,6 @@ Module(
                                           col_offset=53,
                                           end_lineno=53,
                                           end_col_offset=54),
-                                        Load(),
                                         lineno=53,
                                         col_offset=48,
                                         end_lineno=53,
@@ -2820,7 +2641,6 @@ Module(
                                       Subscript(
                                         Name(
                                           'placeholder_16',
-                                          Load(),
                                           lineno=53,
                                           col_offset=57,
                                           end_lineno=53,
@@ -2831,7 +2651,6 @@ Module(
                                           col_offset=62,
                                           end_lineno=53,
                                           end_col_offset=63),
-                                        Load(),
                                         lineno=53,
                                         col_offset=57,
                                         end_lineno=53,
@@ -2853,7 +2672,6 @@ Module(
                               Call(
                                 Name(
                                   'ValueError',
-                                  Load(),
                                   lineno=55,
                                   col_offset=22,
                                   end_lineno=55,

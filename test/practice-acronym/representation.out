@@ -24,6 +24,7 @@ Module(
           col_offset=7,
           end_lineno=1,
           end_col_offset=9)],
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -69,7 +70,6 @@ Module(
                 end_lineno=6,
                 end_col_offset=13),
               'join',
-              Load(),
               lineno=6,
               col_offset=11,
               end_lineno=6,
@@ -81,7 +81,6 @@ Module(
                     Subscript(
                       Name(
                         'word',
-                        Load(),
                         lineno=6,
                         col_offset=19,
                         end_lineno=6,
@@ -92,13 +91,11 @@ Module(
                         col_offset=24,
                         end_lineno=6,
                         end_col_offset=25),
-                      Load(),
                       lineno=6,
                       col_offset=19,
                       end_lineno=6,
                       end_col_offset=26),
                     'upper',
-                    Load(),
                     lineno=6,
                     col_offset=19,
                     end_lineno=6,
@@ -120,13 +117,11 @@ Module(
                       Attribute(
                         Name(
                           're',
-                          Load(),
                           lineno=6,
                           col_offset=47,
                           end_lineno=6,
                           end_col_offset=49),
                         'findall',
-                        Load(),
                         lineno=6,
                         col_offset=47,
                         end_lineno=6,
@@ -134,14 +129,12 @@ Module(
                       [
                         Name(
                           'regex',
-                          Load(),
                           lineno=6,
                           col_offset=58,
                           end_lineno=6,
                           end_col_offset=63),
                         Name(
                           'words',
-                          Load(),
                           lineno=6,
                           col_offset=65,
                           end_lineno=6,
@@ -181,6 +174,7 @@ Module(
           col_offset=7,
           end_lineno=1,
           end_col_offset=9)],
+      0,
       lineno=1,
       col_offset=0,
       end_lineno=1,
@@ -226,7 +220,6 @@ Module(
                 end_lineno=6,
                 end_col_offset=13),
               'join',
-              Load(),
               lineno=6,
               col_offset=11,
               end_lineno=6,
@@ -238,7 +231,6 @@ Module(
                     Subscript(
                       Name(
                         'placeholder_3',
-                        Load(),
                         lineno=6,
                         col_offset=19,
                         end_lineno=6,
@@ -249,13 +241,11 @@ Module(
                         col_offset=24,
                         end_lineno=6,
                         end_col_offset=25),
-                      Load(),
                       lineno=6,
                       col_offset=19,
                       end_lineno=6,
                       end_col_offset=26),
                     'upper',
-                    Load(),
                     lineno=6,
                     col_offset=19,
                     end_lineno=6,
@@ -277,13 +267,11 @@ Module(
                       Attribute(
                         Name(
                           're',
-                          Load(),
                           lineno=6,
                           col_offset=47,
                           end_lineno=6,
                           end_col_offset=49),
                         'findall',
-                        Load(),
                         lineno=6,
                         col_offset=47,
                         end_lineno=6,
@@ -291,14 +279,12 @@ Module(
                       [
                         Name(
                           'placeholder_2',
-                          Load(),
                           lineno=6,
                           col_offset=58,
                           end_lineno=6,
                           end_col_offset=63),
                         Name(
                           'placeholder_1',
-                          Load(),
                           lineno=6,
                           col_offset=65,
                           end_lineno=6,

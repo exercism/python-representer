@@ -392,13 +392,11 @@ Module(
               Attribute(
                 Name(
                   'word',
-                  Load(),
                   lineno=12,
                   col_offset=11,
                   end_lineno=12,
                   end_col_offset=15),
                 'isalpha',
-                Load(),
                 lineno=12,
                 col_offset=11,
                 end_lineno=12,
@@ -431,7 +429,6 @@ Module(
           Call(
             Name(
               'sum',
-              Load(),
               lineno=14,
               col_offset=11,
               end_lineno=14,
@@ -441,19 +438,16 @@ Module(
                 Subscript(
                   Name(
                     'POINTS',
-                    Load(),
                     lineno=14,
                     col_offset=15,
                     end_lineno=14,
                     end_col_offset=21),
                   Name(
                     'letter',
-                    Load(),
                     lineno=14,
                     col_offset=22,
                     end_lineno=14,
                     end_col_offset=28),
-                  Load(),
                   lineno=14,
                   col_offset=15,
                   end_lineno=14,
@@ -471,13 +465,11 @@ Module(
                       Attribute(
                         Name(
                           'word',
-                          Load(),
                           lineno=14,
                           col_offset=44,
                           end_lineno=14,
                           end_col_offset=48),
                         'lower',
-                        Load(),
                         lineno=14,
                         col_offset=44,
                         end_lineno=14,
@@ -860,13 +852,11 @@ Module(
               Attribute(
                 Name(
                   'placeholder_2',
-                  Load(),
                   lineno=12,
                   col_offset=11,
                   end_lineno=12,
                   end_col_offset=15),
                 'isalpha',
-                Load(),
                 lineno=12,
                 col_offset=11,
                 end_lineno=12,
@@ -899,7 +889,6 @@ Module(
           Call(
             Name(
               'sum',
-              Load(),
               lineno=14,
               col_offset=11,
               end_lineno=14,
@@ -909,19 +898,16 @@ Module(
                 Subscript(
                   Name(
                     'placeholder_0',
-                    Load(),
                     lineno=14,
                     col_offset=15,
                     end_lineno=14,
                     end_col_offset=21),
                   Name(
                     'placeholder_3',
-                    Load(),
                     lineno=14,
                     col_offset=22,
                     end_lineno=14,
                     end_col_offset=28),
-                  Load(),
                   lineno=14,
                   col_offset=15,
                   end_lineno=14,
@@ -939,13 +925,11 @@ Module(
                       Attribute(
                         Name(
                           'placeholder_2',
-                          Load(),
                           lineno=14,
                           col_offset=44,
                           end_lineno=14,
                           end_col_offset=48),
                         'lower',
-                        Load(),
                         lineno=14,
                         col_offset=44,
                         end_lineno=14,

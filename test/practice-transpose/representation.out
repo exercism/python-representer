@@ -44,13 +44,11 @@ Module(
               Attribute(
                 Name(
                   'row',
-                  Load(),
                   lineno=2,
                   col_offset=12,
                   end_lineno=2,
                   end_col_offset=15),
                 'replace',
-                Load(),
                 lineno=2,
                 col_offset=12,
                 end_lineno=2,
@@ -85,13 +83,11 @@ Module(
                   Attribute(
                     Name(
                       'lines',
-                      Load(),
                       lineno=2,
                       col_offset=45,
                       end_lineno=2,
                       end_col_offset=50),
                     'splitlines',
-                    Load(),
                     lineno=2,
                     col_offset=45,
                     end_lineno=2,
@@ -124,13 +120,11 @@ Module(
               Attribute(
                 Name(
                   'row',
-                  Load(),
                   lineno=3,
                   col_offset=12,
                   end_lineno=3,
                   end_col_offset=15),
                 'ljust',
-                Load(),
                 lineno=3,
                 col_offset=12,
                 end_lineno=3,
@@ -139,7 +133,6 @@ Module(
                 Call(
                   Name(
                     'len',
-                    Load(),
                     lineno=3,
                     col_offset=22,
                     end_lineno=3,
@@ -148,7 +141,6 @@ Module(
                     Call(
                       Name(
                         'max',
-                        Load(),
                         lineno=3,
                         col_offset=26,
                         end_lineno=3,
@@ -156,7 +148,6 @@ Module(
                       [
                         Name(
                           'rows',
-                          Load(),
                           lineno=3,
                           col_offset=30,
                           end_lineno=3,
@@ -166,7 +157,6 @@ Module(
                           'key',
                           Name(
                             'len',
-                            Load(),
                             lineno=3,
                             col_offset=40,
                             end_lineno=3,
@@ -198,7 +188,6 @@ Module(
                   end_col_offset=54),
                 Name(
                   'rows',
-                  Load(),
                   lineno=3,
                   col_offset=58,
                   end_lineno=3,
@@ -232,7 +221,6 @@ Module(
                   end_lineno=4,
                   end_col_offset=14),
                 'join',
-                Load(),
                 lineno=4,
                 col_offset=12,
                 end_lineno=4,
@@ -240,7 +228,6 @@ Module(
               [
                 Name(
                   'row',
-                  Load(),
                   lineno=4,
                   col_offset=20,
                   end_lineno=4,
@@ -261,7 +248,6 @@ Module(
                 Call(
                   Name(
                     'zip',
-                    Load(),
                     lineno=4,
                     col_offset=36,
                     end_lineno=4,
@@ -270,12 +256,10 @@ Module(
                     Starred(
                       Name(
                         'rows',
-                        Load(),
                         lineno=4,
                         col_offset=41,
                         end_lineno=4,
                         end_col_offset=45),
-                      Load(),
                       lineno=4,
                       col_offset=40,
                       end_lineno=4,
@@ -310,13 +294,11 @@ Module(
                   Attribute(
                     Name(
                       'row',
-                      Load(),
                       lineno=5,
                       col_offset=12,
                       end_lineno=5,
                       end_col_offset=15),
                     'rstrip',
-                    Load(),
                     lineno=5,
                     col_offset=12,
                     end_lineno=5,
@@ -326,7 +308,6 @@ Module(
                   end_lineno=5,
                   end_col_offset=24),
                 'replace',
-                Load(),
                 lineno=5,
                 col_offset=12,
                 end_lineno=5,
@@ -359,7 +340,6 @@ Module(
                   end_col_offset=50),
                 Name(
                   'rows',
-                  Load(),
                   lineno=5,
                   col_offset=54,
                   end_lineno=5,
@@ -384,7 +364,6 @@ Module(
                 end_lineno=6,
                 end_col_offset=15),
               'join',
-              Load(),
               lineno=6,
               col_offset=11,
               end_lineno=6,
@@ -392,7 +371,6 @@ Module(
             [
               Name(
                 'rows',
-                Load(),
                 lineno=6,
                 col_offset=21,
                 end_lineno=6,
@@ -440,13 +418,11 @@ Module(
               Attribute(
                 Name(
                   'placeholder_3',
-                  Load(),
                   lineno=2,
                   col_offset=12,
                   end_lineno=2,
                   end_col_offset=15),
                 'replace',
-                Load(),
                 lineno=2,
                 col_offset=12,
                 end_lineno=2,
@@ -481,13 +457,11 @@ Module(
                   Attribute(
                     Name(
                       'placeholder_1',
-                      Load(),
                       lineno=2,
                       col_offset=45,
                       end_lineno=2,
                       end_col_offset=50),
                     'splitlines',
-                    Load(),
                     lineno=2,
                     col_offset=45,
                     end_lineno=2,
@@ -520,13 +494,11 @@ Module(
               Attribute(
                 Name(
                   'placeholder_3',
-                  Load(),
                   lineno=3,
                   col_offset=12,
                   end_lineno=3,
                   end_col_offset=15),
                 'ljust',
-                Load(),
                 lineno=3,
                 col_offset=12,
                 end_lineno=3,
@@ -535,7 +507,6 @@ Module(
                 Call(
                   Name(
                     'len',
-                    Load(),
                     lineno=3,
                     col_offset=22,
                     end_lineno=3,
@@ -544,7 +515,6 @@ Module(
                     Call(
                       Name(
                         'max',
-                        Load(),
                         lineno=3,
                         col_offset=26,
                         end_lineno=3,
@@ -552,7 +522,6 @@ Module(
                       [
                         Name(
                           'placeholder_2',
-                          Load(),
                           lineno=3,
                           col_offset=30,
                           end_lineno=3,
@@ -562,7 +531,6 @@ Module(
                           'placeholder_5',
                           Name(
                             'len',
-                            Load(),
                             lineno=3,
                             col_offset=40,
                             end_lineno=3,
@@ -594,7 +562,6 @@ Module(
                   end_col_offset=54),
                 Name(
                   'placeholder_2',
-                  Load(),
                   lineno=3,
                   col_offset=58,
                   end_lineno=3,
@@ -628,7 +595,6 @@ Module(
                   end_lineno=4,
                   end_col_offset=14),
                 'join',
-                Load(),
                 lineno=4,
                 col_offset=12,
                 end_lineno=4,
@@ -636,7 +602,6 @@ Module(
               [
                 Name(
                   'placeholder_3',
-                  Load(),
                   lineno=4,
                   col_offset=20,
                   end_lineno=4,
@@ -657,7 +622,6 @@ Module(
                 Call(
                   Name(
                     'zip',
-                    Load(),
                     lineno=4,
                     col_offset=36,
                     end_lineno=4,
@@ -666,12 +630,10 @@ Module(
                     Starred(
                       Name(
                         'placeholder_2',
-                        Load(),
                         lineno=4,
                         col_offset=41,
                         end_lineno=4,
                         end_col_offset=45),
-                      Load(),
                       lineno=4,
                       col_offset=40,
                       end_lineno=4,
@@ -706,13 +668,11 @@ Module(
                   Attribute(
                     Name(
                       'placeholder_3',
-                      Load(),
                       lineno=5,
                       col_offset=12,
                       end_lineno=5,
                       end_col_offset=15),
                     'rstrip',
-                    Load(),
                     lineno=5,
                     col_offset=12,
                     end_lineno=5,
@@ -722,7 +682,6 @@ Module(
                   end_lineno=5,
                   end_col_offset=24),
                 'replace',
-                Load(),
                 lineno=5,
                 col_offset=12,
                 end_lineno=5,
@@ -755,7 +714,6 @@ Module(
                   end_col_offset=50),
                 Name(
                   'placeholder_2',
-                  Load(),
                   lineno=5,
                   col_offset=54,
                   end_lineno=5,
@@ -780,7 +738,6 @@ Module(
                 end_lineno=6,
                 end_col_offset=15),
               'join',
-              Load(),
               lineno=6,
               col_offset=11,
               end_lineno=6,
@@ -788,7 +745,6 @@ Module(
             [
               Name(
                 'placeholder_2',
-                Load(),
                 lineno=6,
                 col_offset=21,
                 end_lineno=6,

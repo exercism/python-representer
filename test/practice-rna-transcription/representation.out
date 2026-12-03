@@ -23,13 +23,11 @@ Module(
         Attribute(
           Name(
             'str',
-            Load(),
             lineno=1,
             col_offset=13,
             end_lineno=1,
             end_col_offset=16),
           'maketrans',
-          Load(),
           lineno=1,
           col_offset=13,
           end_lineno=1,
@@ -72,13 +70,11 @@ Module(
             Attribute(
               Name(
                 'dna_strand',
-                Load(),
                 lineno=4,
                 col_offset=11,
                 end_lineno=4,
                 end_col_offset=21),
               'translate',
-              Load(),
               lineno=4,
               col_offset=11,
               end_lineno=4,
@@ -86,7 +82,6 @@ Module(
             [
               Name(
                 'DNA_TO_RNA',
-                Load(),
                 lineno=4,
                 col_offset=32,
                 end_lineno=4,
@@ -121,13 +116,11 @@ Module(
         Attribute(
           Name(
             'str',
-            Load(),
             lineno=1,
             col_offset=13,
             end_lineno=1,
             end_col_offset=16),
           'maketrans',
-          Load(),
           lineno=1,
           col_offset=13,
           end_lineno=1,
@@ -170,13 +163,11 @@ Module(
             Attribute(
               Name(
                 'placeholder_2',
-                Load(),
                 lineno=4,
                 col_offset=11,
                 end_lineno=4,
                 end_col_offset=21),
               'translate',
-              Load(),
               lineno=4,
               col_offset=11,
               end_lineno=4,
@@ -184,7 +175,6 @@ Module(
             [
               Name(
                 'placeholder_0',
-                Load(),
                 lineno=4,
                 col_offset=32,
                 end_lineno=4,

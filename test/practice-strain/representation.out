@@ -39,7 +39,6 @@ Module(
           ListComp(
             Name(
               'element',
-              Load(),
               lineno=2,
               col_offset=12,
               end_lineno=2,
@@ -55,7 +54,6 @@ Module(
                   end_col_offset=31),
                 Name(
                   'sequence',
-                  Load(),
                   lineno=2,
                   col_offset=35,
                   end_lineno=2,
@@ -64,7 +62,6 @@ Module(
                   Call(
                     Name(
                       'predicate',
-                      Load(),
                       lineno=2,
                       col_offset=47,
                       end_lineno=2,
@@ -72,7 +69,6 @@ Module(
                     [
                       Name(
                         'element',
-                        Load(),
                         lineno=2,
                         col_offset=57,
                         end_lineno=2,
@@ -116,7 +112,6 @@ Module(
           ListComp(
             Name(
               'element',
-              Load(),
               lineno=5,
               col_offset=12,
               end_lineno=5,
@@ -132,7 +127,6 @@ Module(
                   end_col_offset=31),
                 Name(
                   'sequence',
-                  Load(),
                   lineno=5,
                   col_offset=35,
                   end_lineno=5,
@@ -143,7 +137,6 @@ Module(
                     Call(
                       Name(
                         'predicate',
-                        Load(),
                         lineno=5,
                         col_offset=51,
                         end_lineno=5,
@@ -151,7 +144,6 @@ Module(
                       [
                         Name(
                           'element',
-                          Load(),
                           lineno=5,
                           col_offset=61,
                           end_lineno=5,
@@ -204,7 +196,6 @@ Module(
           ListComp(
             Name(
               'placeholder_3',
-              Load(),
               lineno=2,
               col_offset=12,
               end_lineno=2,
@@ -220,7 +211,6 @@ Module(
                   end_col_offset=31),
                 Name(
                   'placeholder_1',
-                  Load(),
                   lineno=2,
                   col_offset=35,
                   end_lineno=2,
@@ -229,7 +219,6 @@ Module(
                   Call(
                     Name(
                       'placeholder_2',
-                      Load(),
                       lineno=2,
                       col_offset=47,
                       end_lineno=2,
@@ -237,7 +226,6 @@ Module(
                     [
                       Name(
                         'placeholder_3',
-                        Load(),
                         lineno=2,
                         col_offset=57,
                         end_lineno=2,
@@ -281,7 +269,6 @@ Module(
           ListComp(
             Name(
               'placeholder_3',
-              Load(),
               lineno=5,
               col_offset=12,
               end_lineno=5,
@@ -297,7 +284,6 @@ Module(
                   end_col_offset=31),
                 Name(
                   'placeholder_1',
-                  Load(),
                   lineno=5,
                   col_offset=35,
                   end_lineno=5,
@@ -308,7 +294,6 @@ Module(
                     Call(
                       Name(
                         'placeholder_2',
-                        Load(),
                         lineno=5,
                         col_offset=51,
                         end_lineno=5,
@@ -316,7 +301,6 @@ Module(
                       [
                         Name(
                           'placeholder_3',
-                          Load(),
                           lineno=5,
                           col_offset=61,
                           end_lineno=5,

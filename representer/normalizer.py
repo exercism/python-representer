@@ -1,10 +1,10 @@
 """
 Representer for Python.
 
-The following features have been deprecated in documentation since
-Python 3.8, now cause a DeprecationWarning to be emitted at runtime
-when they are accessed or used, and
-***will be removed in Python 3.14***:
+The following features were deprecated in documentation since
+Python 3.8, and they now cause an Error to be emitted at runtime
+when they are imported, accessed or used, since they were removed
+entirely in Python 3.14:
 
 ast.Num
 ast.Str
@@ -12,8 +12,10 @@ ast.Bytes
 ast.NameConstant
 ast.Ellipsis
 
-Use ast.Constant instead.
+ast.Constant is used instead.
 """
+
+
 import builtins
 from itertools import count
 from typing import Dict, Optional, overload
@@ -33,7 +35,6 @@ from ast import (
     Eq,
     ExceptHandler,
     Expr,
-    Ellipsis, # <-- deprecated in 3.14
     FunctionDef,
     GeneratorExp,
     Global,
@@ -47,7 +48,6 @@ from ast import (
     Nonlocal,
     Pass,
     SetComp,
-    Str, # <-- deprecated in 3.14
     Store,
     UnaryOp,
     Yield,

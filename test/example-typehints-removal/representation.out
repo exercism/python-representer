@@ -55,7 +55,6 @@ Module(
             BinOp(
               Name(
                 'int',
-                Load(),
                 lineno=5,
                 col_offset=21,
                 end_lineno=5,
@@ -63,7 +62,6 @@ Module(
               BitOr(),
               Name(
                 'float',
-                Load(),
                 lineno=5,
                 col_offset=27,
                 end_lineno=5,
@@ -81,7 +79,6 @@ Module(
             BinOp(
               Name(
                 'int',
-                Load(),
                 lineno=6,
                 col_offset=26,
                 end_lineno=6,
@@ -89,7 +86,6 @@ Module(
               BitOr(),
               Name(
                 'float',
-                Load(),
                 lineno=6,
                 col_offset=32,
                 end_lineno=6,
@@ -121,7 +117,6 @@ Module(
               Compare(
                 Name(
                   'temperature',
-                  Load(),
                   lineno=20,
                   col_offset=11,
                   end_lineno=20,
@@ -142,7 +137,6 @@ Module(
               Compare(
                 Name(
                   'neutrons_emitted',
-                  Load(),
                   lineno=20,
                   col_offset=33,
                   end_lineno=20,
@@ -164,7 +158,6 @@ Module(
                 BinOp(
                   Name(
                     'temperature',
-                    Load(),
                     lineno=20,
                     col_offset=62,
                     end_lineno=20,
@@ -172,7 +165,6 @@ Module(
                   Mult(),
                   Name(
                     'neutrons_emitted',
-                    Load(),
                     lineno=20,
                     col_offset=76,
                     end_lineno=20,
@@ -205,7 +197,6 @@ Module(
       [],
       Name(
         'bool',
-        Load(),
         lineno=7,
         col_offset=5,
         end_lineno=7,
@@ -224,7 +215,6 @@ Module(
             BinOp(
               Name(
                 'int',
-                Load(),
                 lineno=24,
                 col_offset=17,
                 end_lineno=24,
@@ -232,7 +222,6 @@ Module(
               BitOr(),
               Name(
                 'float',
-                Load(),
                 lineno=24,
                 col_offset=23,
                 end_lineno=24,
@@ -250,7 +239,6 @@ Module(
             BinOp(
               Name(
                 'int',
-                Load(),
                 lineno=25,
                 col_offset=17,
                 end_lineno=25,
@@ -258,7 +246,6 @@ Module(
               BitOr(),
               Name(
                 'float',
-                Load(),
                 lineno=25,
                 col_offset=23,
                 end_lineno=25,
@@ -276,7 +263,6 @@ Module(
             BinOp(
               Name(
                 'int',
-                Load(),
                 lineno=26,
                 col_offset=31,
                 end_lineno=26,
@@ -284,7 +270,6 @@ Module(
               BitOr(),
               Name(
                 'float',
-                Load(),
                 lineno=26,
                 col_offset=37,
                 end_lineno=26,
@@ -320,7 +305,6 @@ Module(
           BinOp(
             Name(
               'int',
-              Load(),
               lineno=47,
               col_offset=12,
               end_lineno=47,
@@ -328,7 +312,6 @@ Module(
             BitOr(),
             Name(
               'float',
-              Load(),
               lineno=47,
               col_offset=18,
               end_lineno=47,
@@ -340,7 +323,6 @@ Module(
           BinOp(
             Name(
               'voltage',
-              Load(),
               lineno=47,
               col_offset=26,
               end_lineno=47,
@@ -348,7 +330,6 @@ Module(
             Mult(),
             Name(
               'current',
-              Load(),
               lineno=47,
               col_offset=36,
               end_lineno=47,
@@ -372,7 +353,6 @@ Module(
             end_col_offset=14),
           Name(
             'float',
-            Load(),
             lineno=48,
             col_offset=17,
             end_lineno=48,
@@ -381,7 +361,6 @@ Module(
             BinOp(
               Name(
                 'power',
-                Load(),
                 lineno=48,
                 col_offset=26,
                 end_lineno=48,
@@ -389,7 +368,6 @@ Module(
               Div(),
               Name(
                 'theoretical_max_power',
-                Load(),
                 lineno=48,
                 col_offset=34,
                 end_lineno=48,
@@ -418,7 +396,6 @@ Module(
           Compare(
             Name(
               'efficiency',
-              Load(),
               lineno=50,
               col_offset=7,
               end_lineno=50,
@@ -456,7 +433,6 @@ Module(
           Compare(
             Name(
               'efficiency',
-              Load(),
               lineno=52,
               col_offset=7,
               end_lineno=52,
@@ -494,7 +470,6 @@ Module(
           Compare(
             Name(
               'efficiency',
-              Load(),
               lineno=54,
               col_offset=7,
               end_lineno=54,
@@ -517,7 +492,6 @@ Module(
               Call(
                 Name(
                   'print',
-                  Load(),
                   lineno=55,
                   col_offset=8,
                   end_lineno=55,
@@ -525,7 +499,6 @@ Module(
                 [
                   Name(
                     'efficiency',
-                    Load(),
                     lineno=55,
                     col_offset=14,
                     end_lineno=55,
@@ -567,7 +540,6 @@ Module(
       [],
       Name(
         'str',
-        Load(),
         lineno=27,
         col_offset=5,
         end_lineno=27,
@@ -586,7 +558,6 @@ Module(
             BinOp(
               Name(
                 'int',
-                Load(),
                 lineno=61,
                 col_offset=21,
                 end_lineno=61,
@@ -594,7 +565,6 @@ Module(
               BitOr(),
               Name(
                 'float',
-                Load(),
                 lineno=61,
                 col_offset=27,
                 end_lineno=61,
@@ -612,7 +582,6 @@ Module(
             BinOp(
               Name(
                 'int',
-                Load(),
                 lineno=62,
                 col_offset=38,
                 end_lineno=62,
@@ -620,7 +589,6 @@ Module(
               BitOr(),
               Name(
                 'float',
-                Load(),
                 lineno=62,
                 col_offset=44,
                 end_lineno=62,
@@ -638,7 +606,6 @@ Module(
             BinOp(
               Name(
                 'int',
-                Load(),
                 lineno=63,
                 col_offset=19,
                 end_lineno=63,
@@ -646,7 +613,6 @@ Module(
               BitOr(),
               Name(
                 'float',
-                Load(),
                 lineno=63,
                 col_offset=25,
                 end_lineno=63,
@@ -682,7 +648,6 @@ Module(
           BinOp(
             Name(
               'int',
-              Load(),
               lineno=76,
               col_offset=18,
               end_lineno=76,
@@ -690,7 +655,6 @@ Module(
             BitOr(),
             Name(
               'float',
-              Load(),
               lineno=76,
               col_offset=24,
               end_lineno=76,
@@ -702,7 +666,6 @@ Module(
           BinOp(
             Name(
               'temperature',
-              Load(),
               lineno=76,
               col_offset=32,
               end_lineno=76,
@@ -710,7 +673,6 @@ Module(
             Mult(),
             Name(
               'neutrons_produced_per_second',
-              Load(),
               lineno=76,
               col_offset=46,
               end_lineno=76,
@@ -727,7 +689,6 @@ Module(
         Match(
           Name(
             'criticality',
-            Load(),
             lineno=78,
             col_offset=10,
             end_lineno=78,
@@ -743,7 +704,6 @@ Module(
               Compare(
                 Name(
                   'n',
-                  Load(),
                   lineno=79,
                   col_offset=18,
                   end_lineno=79,
@@ -754,7 +714,6 @@ Module(
                   BinOp(
                     Name(
                       'threshold',
-                      Load(),
                       lineno=79,
                       col_offset=22,
                       end_lineno=79,
@@ -796,7 +755,6 @@ Module(
               Compare(
                 Name(
                   'n',
-                  Load(),
                   lineno=81,
                   col_offset=18,
                   end_lineno=81,
@@ -807,7 +765,6 @@ Module(
                   BinOp(
                     Name(
                       'threshold',
-                      Load(),
                       lineno=81,
                       col_offset=22,
                       end_lineno=81,
@@ -864,7 +821,6 @@ Module(
       [],
       Name(
         'str',
-        Load(),
         lineno=64,
         col_offset=5,
         end_lineno=64,
@@ -903,7 +859,6 @@ Module(
               Compare(
                 Name(
                   'placeholder_1',
-                  Load(),
                   lineno=20,
                   col_offset=11,
                   end_lineno=20,
@@ -924,7 +879,6 @@ Module(
               Compare(
                 Name(
                   'placeholder_2',
-                  Load(),
                   lineno=20,
                   col_offset=33,
                   end_lineno=20,
@@ -946,7 +900,6 @@ Module(
                 BinOp(
                   Name(
                     'placeholder_1',
-                    Load(),
                     lineno=20,
                     col_offset=62,
                     end_lineno=20,
@@ -954,7 +907,6 @@ Module(
                   Mult(),
                   Name(
                     'placeholder_2',
-                    Load(),
                     lineno=20,
                     col_offset=76,
                     end_lineno=20,
@@ -1024,7 +976,6 @@ Module(
           BinOp(
             Name(
               'placeholder_4',
-              Load(),
               lineno=47,
               col_offset=26,
               end_lineno=47,
@@ -1032,7 +983,6 @@ Module(
             Mult(),
             Name(
               'placeholder_5',
-              Load(),
               lineno=47,
               col_offset=36,
               end_lineno=47,
@@ -1055,7 +1005,6 @@ Module(
             BinOp(
               Name(
                 'placeholder_7',
-                Load(),
                 lineno=48,
                 col_offset=26,
                 end_lineno=48,
@@ -1063,7 +1012,6 @@ Module(
               Div(),
               Name(
                 'placeholder_6',
-                Load(),
                 lineno=48,
                 col_offset=34,
                 end_lineno=48,
@@ -1088,7 +1036,6 @@ Module(
           Compare(
             Name(
               'placeholder_8',
-              Load(),
               lineno=50,
               col_offset=7,
               end_lineno=50,
@@ -1126,7 +1073,6 @@ Module(
           Compare(
             Name(
               'placeholder_8',
-              Load(),
               lineno=52,
               col_offset=7,
               end_lineno=52,
@@ -1164,7 +1110,6 @@ Module(
           Compare(
             Name(
               'placeholder_8',
-              Load(),
               lineno=54,
               col_offset=7,
               end_lineno=54,
@@ -1249,7 +1194,6 @@ Module(
           BinOp(
             Name(
               'placeholder_1',
-              Load(),
               lineno=76,
               col_offset=32,
               end_lineno=76,
@@ -1257,7 +1201,6 @@ Module(
             Mult(),
             Name(
               'placeholder_10',
-              Load(),
               lineno=76,
               col_offset=46,
               end_lineno=76,
@@ -1270,7 +1213,6 @@ Module(
         Match(
           Name(
             'placeholder_12',
-            Load(),
             lineno=78,
             col_offset=10,
             end_lineno=78,
@@ -1286,7 +1228,6 @@ Module(
               Compare(
                 Name(
                   'n',
-                  Load(),
                   lineno=79,
                   col_offset=18,
                   end_lineno=79,
@@ -1297,7 +1238,6 @@ Module(
                   BinOp(
                     Name(
                       'placeholder_11',
-                      Load(),
                       lineno=79,
                       col_offset=22,
                       end_lineno=79,
@@ -1339,7 +1279,6 @@ Module(
               Compare(
                 Name(
                   'n',
-                  Load(),
                   lineno=81,
                   col_offset=18,
                   end_lineno=81,
@@ -1350,7 +1289,6 @@ Module(
                   BinOp(
                     Name(
                       'placeholder_11',
-                      Load(),
                       lineno=81,
                       col_offset=22,
                       end_lineno=81,

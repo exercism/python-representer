@@ -63,7 +63,6 @@ Module(
           Call(
             Name(
               'list',
-              Load(),
               lineno=11,
               col_offset=11,
               end_lineno=11,
@@ -71,7 +70,6 @@ Module(
             [
               Name(
                 'args',
-                Load(),
                 lineno=11,
                 col_offset=16,
                 end_lineno=11,
@@ -162,7 +160,6 @@ Module(
               end_col_offset=36)],
           Name(
             'each_wagons_id',
-            Load(),
             lineno=22,
             col_offset=39,
             end_lineno=22,
@@ -176,7 +173,6 @@ Module(
             [
               Name(
                 'locomotive',
-                Load(),
                 lineno=24,
                 col_offset=12,
                 end_lineno=24,
@@ -184,12 +180,10 @@ Module(
               Starred(
                 Name(
                   'missing_wagons',
-                  Load(),
                   lineno=24,
                   col_offset=25,
                   end_lineno=24,
                   end_col_offset=39),
-                Load(),
                 lineno=24,
                 col_offset=24,
                 end_lineno=24,
@@ -197,31 +191,26 @@ Module(
               Starred(
                 Name(
                   'rest',
-                  Load(),
                   lineno=24,
                   col_offset=42,
                   end_lineno=24,
                   end_col_offset=46),
-                Load(),
                 lineno=24,
                 col_offset=41,
                 end_lineno=24,
                 end_col_offset=46),
               Name(
                 'first',
-                Load(),
                 lineno=24,
                 col_offset=48,
                 end_lineno=24,
                 end_col_offset=53),
               Name(
                 'second',
-                Load(),
                 lineno=24,
                 col_offset=55,
                 end_lineno=24,
                 end_col_offset=61)],
-            Load(),
             lineno=24,
             col_offset=11,
             end_lineno=24,
@@ -276,7 +265,6 @@ Module(
             [
               Name(
                 'route',
-                Load(),
                 lineno=35,
                 col_offset=14,
                 end_lineno=35,
@@ -284,7 +272,6 @@ Module(
               Call(
                 Name(
                   'list',
-                  Load(),
                   lineno=35,
                   col_offset=30,
                   end_lineno=35,
@@ -294,13 +281,11 @@ Module(
                     Attribute(
                       Name(
                         'kwargs',
-                        Load(),
                         lineno=35,
                         col_offset=35,
                         end_lineno=35,
                         end_col_offset=41),
                       'values',
-                      Load(),
                       lineno=35,
                       col_offset=35,
                       end_lineno=35,
@@ -362,14 +347,12 @@ Module(
             [
               Name(
                 'route',
-                Load(),
                 lineno=46,
                 col_offset=14,
                 end_lineno=46,
                 end_col_offset=19),
               Name(
                 'more_route_information',
-                Load(),
                 lineno=46,
                 col_offset=23,
                 end_lineno=46,
@@ -481,7 +464,6 @@ Module(
           Call(
             Name(
               'zip',
-              Load(),
               lineno=56,
               col_offset=43,
               end_lineno=56,
@@ -490,12 +472,10 @@ Module(
               Starred(
                 Name(
                   'wagons_rows',
-                  Load(),
                   lineno=56,
                   col_offset=48,
                   end_lineno=56,
                   end_col_offset=59),
-                Load(),
                 lineno=56,
                 col_offset=47,
                 end_lineno=56,
@@ -513,26 +493,22 @@ Module(
             [
               Name(
                 'row_one',
-                Load(),
                 lineno=58,
                 col_offset=12,
                 end_lineno=58,
                 end_col_offset=19),
               Name(
                 'row_two',
-                Load(),
                 lineno=58,
                 col_offset=21,
                 end_lineno=58,
                 end_col_offset=28),
               Name(
                 'row_three',
-                Load(),
                 lineno=58,
                 col_offset=30,
                 end_lineno=58,
                 end_col_offset=39)],
-            Load(),
             lineno=58,
             col_offset=11,
             end_lineno=58,
@@ -566,7 +542,6 @@ Module(
           Call(
             Name(
               'list',
-              Load(),
               lineno=11,
               col_offset=11,
               end_lineno=11,
@@ -574,7 +549,6 @@ Module(
             [
               Name(
                 'placeholder_1',
-                Load(),
                 lineno=11,
                 col_offset=16,
                 end_lineno=11,
@@ -654,7 +628,6 @@ Module(
               end_col_offset=36)],
           Name(
             'placeholder_3',
-            Load(),
             lineno=22,
             col_offset=39,
             end_lineno=22,
@@ -668,7 +641,6 @@ Module(
             [
               Name(
                 'placeholder_7',
-                Load(),
                 lineno=24,
                 col_offset=12,
                 end_lineno=24,
@@ -676,12 +648,10 @@ Module(
               Starred(
                 Name(
                   'placeholder_4',
-                  Load(),
                   lineno=24,
                   col_offset=25,
                   end_lineno=24,
                   end_col_offset=39),
-                Load(),
                 lineno=24,
                 col_offset=24,
                 end_lineno=24,
@@ -689,31 +659,26 @@ Module(
               Starred(
                 Name(
                   'placeholder_8',
-                  Load(),
                   lineno=24,
                   col_offset=42,
                   end_lineno=24,
                   end_col_offset=46),
-                Load(),
                 lineno=24,
                 col_offset=41,
                 end_lineno=24,
                 end_col_offset=46),
               Name(
                 'placeholder_5',
-                Load(),
                 lineno=24,
                 col_offset=48,
                 end_lineno=24,
                 end_col_offset=53),
               Name(
                 'placeholder_6',
-                Load(),
                 lineno=24,
                 col_offset=55,
                 end_lineno=24,
                 end_col_offset=61)],
-            Load(),
             lineno=24,
             col_offset=11,
             end_lineno=24,
@@ -757,7 +722,6 @@ Module(
             [
               Name(
                 'placeholder_10',
-                Load(),
                 lineno=35,
                 col_offset=14,
                 end_lineno=35,
@@ -765,7 +729,6 @@ Module(
               Call(
                 Name(
                   'list',
-                  Load(),
                   lineno=35,
                   col_offset=30,
                   end_lineno=35,
@@ -775,13 +738,11 @@ Module(
                     Attribute(
                       Name(
                         'placeholder_11',
-                        Load(),
                         lineno=35,
                         col_offset=35,
                         end_lineno=35,
                         end_col_offset=41),
                       'values',
-                      Load(),
                       lineno=35,
                       col_offset=35,
                       end_lineno=35,
@@ -832,14 +793,12 @@ Module(
             [
               Name(
                 'placeholder_10',
-                Load(),
                 lineno=46,
                 col_offset=14,
                 end_lineno=46,
                 end_col_offset=19),
               Name(
                 'placeholder_13',
-                Load(),
                 lineno=46,
                 col_offset=23,
                 end_lineno=46,
@@ -940,7 +899,6 @@ Module(
           Call(
             Name(
               'zip',
-              Load(),
               lineno=56,
               col_offset=43,
               end_lineno=56,
@@ -949,12 +907,10 @@ Module(
               Starred(
                 Name(
                   'placeholder_15',
-                  Load(),
                   lineno=56,
                   col_offset=48,
                   end_lineno=56,
                   end_col_offset=59),
-                Load(),
                 lineno=56,
                 col_offset=47,
                 end_lineno=56,
@@ -972,26 +928,22 @@ Module(
             [
               Name(
                 'placeholder_16',
-                Load(),
                 lineno=58,
                 col_offset=12,
                 end_lineno=58,
                 end_col_offset=19),
               Name(
                 'placeholder_17',
-                Load(),
                 lineno=58,
                 col_offset=21,
                 end_lineno=58,
                 end_col_offset=28),
               Name(
                 'placeholder_18',
-                Load(),
                 lineno=58,
                 col_offset=30,
                 end_lineno=58,
                 end_col_offset=39)],
-            Load(),
             lineno=58,
             col_offset=11,
             end_lineno=58,
